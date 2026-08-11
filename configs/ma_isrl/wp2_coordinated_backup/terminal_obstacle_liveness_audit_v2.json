@@ -1,0 +1,26 @@
+{
+  "protocol": "wp2_terminal_obstacle_liveness_development_v2",
+  "frozen_date": "2026-07-29",
+  "protected_seeds_accessed": false,
+  "protected_seed_range": [60000, 64999],
+  "development_scenario_seeds": [70040, 70099],
+  "noise_seed_offset": 1000,
+  "case_count": 60,
+  "duration_seconds": 35.0,
+  "sample_period_seconds": 0.02,
+  "route_center_clearance_m": 0.25,
+  "terminal_construction_slack_m": 0.02,
+  "terminal_guidance_slack_m": 0.02,
+  "uncertainty": {
+    "position_error_inf_m": 0.005,
+    "velocity_error_inf_mps": 0.01,
+    "process_acceleration_inf_mps2": 0.03
+  },
+  "controller": {
+    "mission_prefix_steps": 25,
+    "handoff_lead_steps": 25,
+    "expansion_quota_per_sample": 16,
+    "measurement_suffix_tube_reset_enabled": true
+  },
+  "purpose": "Complete a 100-case fresh-development liveness audit after V1 observed no failures in its first 40 analogues."
+}

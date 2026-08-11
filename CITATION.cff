@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite the archived release."
+title: "Retained-Backup Runtime Assurance: Code and Reproducibility Package"
+type: software
+authors:
+  - family-names: "Akgün"
+    given-names: "Onur"
+    orcid: "https://orcid.org/0000-0002-3392-5523"
+    affiliation: "Mechatronics Engineering, Faculty of Engineering, Turkish-German University"
+    email: "akgun@tau.edu.tr"
+version: "1.0.0-rc1"
+license: "BSD-3-Clause"
+keywords:
+  - "runtime assurance"
+  - "multi-robot systems"
+  - "sampled-data safety"
+  - "backup trajectories"
+  - "collision avoidance"

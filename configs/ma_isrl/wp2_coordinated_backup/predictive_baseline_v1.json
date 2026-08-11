@@ -1,0 +1,102 @@
+{
+  "protocol": "wp2_predictive_baseline_v1",
+  "tier": "ablations",
+  "seed_domain": "ablations",
+  "frozen_date": "2026-08-04",
+  "configuration_status": "frozen_before_execution",
+  "purpose": "Compare the retained-backup architecture against the strongest predictive-safe baseline the repository supports: a centralised receding-horizon robust tube predictive controller with a terminal safe set.",
+  "baseline_selection": {
+    "considered": [
+      "centralized robust MPC",
+      "finite-horizon CBF planning",
+      "safety-filtered finite-horizon predictive control"
+    ],
+    "selected": "centralized robust tube MPC with a terminal safe set, in receding-horizon form",
+    "rationale": "The repository already certifies finite-horizon plans with whole-interval robust tubes, pairwise and obstacle geometry, a component velocity envelope, acceleration magnitude and slew limits, and a robust invariant terminal set. Reusing that stack maximises matching and isolates the architectural variable (how long the controller commits before re-solving). Finite-horizon CBF comparators already exist in the frozen campaign as L_DR and L_CE.",
+    "not_a_nominal_mpc": "The baseline enforces every safety and actuation constraint the proposed method enforces, including the command-slew limit carried through the certificate. It is not a nominal predictive controller with the hard constraints removed."
+  },
+  "tuning_policy": "Frozen before execution. The holdout seeds are used once. No parameter is adjusted after any row has run.",
+  "uncertainty": {
+    "position_error_inf_m": 0.005,
+    "velocity_error_inf_mps": 0.01,
+    "process_acceleration_inf_mps2": 0.03,
+    "sample_period_seconds": 0.02
+  },
+  "controller": {
+    "mission_prefix_steps": 25,
+    "handoff_lead_steps": 25,
+    "maximum_plan_steps": 300,
+    "expansion_quota_per_sample": 16,
+    "terminal_guidance_slack_m": 0.02,
+    "route_center_clearance_m": 0.25,
+    "terminal_construction_slack_m": 0.02,
+    "braking_gain": 3.0,
+    "hocbf_robust_margin": 0.01
+  },
+  "receding_horizon": {
+    "prefix_steps": 2,
+    "replan_period_samples": 2,
+    "replan_period_ms": 40.0,
+    "note": "Two samples is the minimum commitment horizon the frozen simulator admits; the prefix length is the replanning period."
+  },
+  "reporting": {
+    "control_threshold_ms": 20.0,
+    "duration_multiplier": 2.0,
+    "duration_rationale": "The protected durations were chosen for the proposed controller. A pre-execution probe found the receding-horizon variant reaching its goals about 1.7 times slower, so every arm receives twice the protected duration and no arm is truncated by a horizon tuned to its competitor."
+  },
+  "arms": ["P", "P_NORESET", "RH_RMPC", "RH_RMPC_UNBOUNDED"],
+  "proposed_arms": ["P", "P_NORESET"],
+  "predictive_arms": ["RH_RMPC", "RH_RMPC_UNBOUNDED"],
+  "randomized_blocks": [
+    {
+      "agents": 2,
+      "scenario_seed_start": 77000,
+      "scenario_seed_end": 77005,
+      "noise_seed_offset": 500,
+      "families_by_parity": ["crossing", "terminal_admissible_obstacle"],
+      "duration_seconds": 70.0
+    },
+    {
+      "agents": 4,
+      "scenario_seed_start": 77100,
+      "scenario_seed_end": 77105,
+      "noise_seed_offset": 500,
+      "families_by_parity": ["rrs_intersection", "obstacle"],
+      "duration_seconds": 100.0
+    },
+    {
+      "agents": 6,
+      "scenario_seed_start": 77200,
+      "scenario_seed_end": 77203,
+      "noise_seed_offset": 500,
+      "families_by_parity": ["radial_intersection", "radial_obstacle"],
+      "duration_seconds": 150.0
+    }
+  ],
+  "expected_counts": {
+    "cases": 16,
+    "arms": 4,
+    "rows": 64
+  },
+  "preflight": {
+    "minimum_route_clearance_m": 0.25,
+    "record_every_attempt": true,
+    "rejected_cases_are_reported_not_replaced": true
+  },
+  "comparison_axes": [
+    "safety_certification",
+    "fallback_availability",
+    "dense_scenario_completion",
+    "deadline_tail_behaviour",
+    "computation",
+    "path_efficiency",
+    "failure_categories"
+  ],
+  "interpretation_rules": [
+    "A strong baseline may reduce the apparent advantage of the proposed architecture; report that honestly.",
+    "Claim a direction only when the whole 95% paired interval excludes zero.",
+    "Fallback availability is 1.0 by construction in every arm and cannot distinguish them; report the counterfactual uncertified-sample count instead.",
+    "Do not describe the baseline as an independently implemented MPC; it shares the proposed method's certification stack by design.",
+    "If the baseline is better on some metric, retain that result and explain the architectural trade-off."
+  ]
+}

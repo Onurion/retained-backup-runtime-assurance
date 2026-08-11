@@ -1,0 +1,3286 @@
+{
+  "protocol": "wp2_handoff_tolerance_sensitivity_v1",
+  "provenance": {
+    "provenance_version": 1,
+    "tier": "sensitivity",
+    "campaign": "handoff_tolerance_v1",
+    "seed_domain": {
+      "tier": "sensitivity",
+      "scenario_seeds": [
+        75000,
+        75499
+      ],
+      "noise_seeds": [
+        75500,
+        75999
+      ]
+    },
+    "protected": false,
+    "created_utc": "2026-08-04T10:32:17+00:00",
+    "git_commit": "9600cc1c06ade71d817c780d84ae5dab64f8eb2e",
+    "implementation_sha256": "77f4738bca214e3721f3c78381c328014e60bbb754d8b7f5dc2678e0d7acddeb",
+    "environment": {
+      "python": "3.12.4",
+      "implementation": "CPython",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "machine": "AMD64",
+      "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "numpy": "1.26.4",
+      "scipy": "1.11.4",
+      "matplotlib": "3.8.2"
+    },
+    "notes": "Predefined handoff-tolerance audit and sensitivity sweep.",
+    "configuration_sha256": "6b8278b311b9674eb8d6931c7446feaaaa8bd0c80220917b286be3bc12ed4c04"
+  },
+  "specification": {
+    "kind": "absolute componentwise (numpy.allclose with rtol=0.0)",
+    "applies_to": [
+      "first tube centre state",
+      "first tube P-radii",
+      "first nominal command"
+    ],
+    "code_reference": "wp2_backup_plan.py:144 CertifiedBackupHandoff.valid",
+    "manuscript_value_reported": 1e-10,
+    "code_value": 1e-12,
+    "discrepancy": "The manuscript reports 1e-10 for the handoff command match; the code uses 1e-12 for alignment and 1e-10 as the separate certificate arithmetic slack. The manuscript text must be corrected to distinguish the two.",
+    "theorem_requirement": "The theorem assumes exact identity of the handed-over state and command. The implementation's tolerance only makes the floating-point comparison well posed.",
+    "included_in_slew_reserve": "No. The inherited slew clearance is passed through as certified_first_slew_clearance and is not reduced by the alignment tolerance; the tolerance is a comparison threshold, not a reserved margin."
+  },
+  "route_generation_summary": {
+    "attempts": 6,
+    "admitted": 6,
+    "rejected": 0,
+    "admission_fraction": 1.0,
+    "rejection_reasons": {},
+    "generator_failures": 0,
+    "terminal_preflight_failures": 0,
+    "route_clearance_failures": 0,
+    "manual_exclusions": 0,
+    "note": "Every attempted seed appears in the denominator. No seed is discarded, replaced, reordered, or hand-selected."
+  },
+  "handoffs": [
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 10,
+      "source_horizon": 95,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 1.5264502819349859,
+        "minimum_obstacle_clearance_m": Infinity,
+        "minimum_velocity_clearance_mps": 1.2793012739834744,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": -1.6653345369377348e-16,
+        "horizon_steps": 98,
+        "valid": true,
+        "reason": "certified"
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 25,
+      "source_horizon": 95,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 1.3804348130057502,
+        "minimum_obstacle_clearance_m": Infinity,
+        "minimum_velocity_clearance_mps": 1.1160578958612937,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": -5.551115123125783e-17,
+        "horizon_steps": 94,
+        "valid": true,
+        "reason": "certified"
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 40,
+      "source_horizon": 95,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 1.4808271160076873,
+        "minimum_obstacle_clearance_m": Infinity,
+        "minimum_velocity_clearance_mps": 1.2120680429409278,
+        "minimum_action_clearance_mps2": 0.0016569000493755759,
+        "minimum_slew_clearance_mps2": -5.551115123125783e-17,
+        "horizon_steps": 92,
+        "valid": true,
+        "reason": "certified"
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 10,
+      "source_horizon": 67,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 0.27858071696165365,
+        "minimum_obstacle_clearance_m": 1.0517587663780075,
+        "minimum_velocity_clearance_mps": 2.131048654396629,
+        "minimum_action_clearance_mps2": 0.8752056884504111,
+        "minimum_slew_clearance_mps2": -5.551115123125783e-17,
+        "horizon_steps": 69,
+        "valid": true,
+        "reason": "certified"
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 25,
+      "source_horizon": 67,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 0.2933283083441234,
+        "minimum_obstacle_clearance_m": 0.8851379705148785,
+        "minimum_velocity_clearance_mps": 2.0542594013729363,
+        "minimum_action_clearance_mps2": 1.2411621895987444,
+        "minimum_slew_clearance_mps2": 0.0,
+        "horizon_steps": 70,
+        "valid": true,
+        "reason": "certified"
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 40,
+      "source_horizon": 67,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 0.3432206888588649,
+        "minimum_obstacle_clearance_m": 0.9178995089405482,
+        "minimum_velocity_clearance_mps": 2.2571410271165013,
+        "minimum_action_clearance_mps2": 1.6088190990908875,
+        "minimum_slew_clearance_mps2": -5.551115123125783e-17,
+        "horizon_steps": 68,
+        "valid": true,
+        "reason": "certified"
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 10,
+      "source_horizon": 72,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 2.0270020961572186,
+        "minimum_obstacle_clearance_m": Infinity,
+        "minimum_velocity_clearance_mps": 2.125584213109748,
+        "minimum_action_clearance_mps2": 1.0250492848919086,
+        "minimum_slew_clearance_mps2": -2.7755575615628914e-17,
+        "horizon_steps": 75,
+        "valid": true,
+        "reason": "certified"
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 25,
+      "source_horizon": 72,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 1.7836297280780804,
+        "minimum_obstacle_clearance_m": Infinity,
+        "minimum_velocity_clearance_mps": 2.0419567257815054,
+        "minimum_action_clearance_mps2": 0.9776958149582882,
+        "minimum_slew_clearance_mps2": -2.7755575615628914e-17,
+        "horizon_steps": 77,
+        "valid": true,
+        "reason": "certified"
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 40,
+      "source_horizon": 72,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 1.8297192337326544,
+        "minimum_obstacle_clearance_m": Infinity,
+        "minimum_velocity_clearance_mps": 2.251113646035549,
+        "minimum_action_clearance_mps2": 1.346345262521527,
+        "minimum_slew_clearance_mps2": -2.7755575615628914e-17,
+        "horizon_steps": 74,
+        "valid": true,
+        "reason": "certified"
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 10,
+      "source_horizon": 75,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 1.7170017445197203,
+        "minimum_obstacle_clearance_m": 1.107355621919666,
+        "minimum_velocity_clearance_mps": 1.9343492905711392,
+        "minimum_action_clearance_mps2": 0.6937827871493893,
+        "minimum_slew_clearance_mps2": -2.7755575615628914e-17,
+        "horizon_steps": 78,
+        "valid": true,
+        "reason": "certified"
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 25,
+      "source_horizon": 75,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 1.4657390161148673,
+        "minimum_obstacle_clearance_m": 0.917810801907259,
+        "minimum_velocity_clearance_mps": 1.8628661047406,
+        "minimum_action_clearance_mps2": 0.8489387520870679,
+        "minimum_slew_clearance_mps2": -2.7755575615628914e-17,
+        "horizon_steps": 80,
+        "valid": true,
+        "reason": "certified"
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 40,
+      "source_horizon": 75,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 1.481662221646634,
+        "minimum_obstacle_clearance_m": 0.9293214761753896,
+        "minimum_velocity_clearance_mps": 2.101277441649048,
+        "minimum_action_clearance_mps2": 1.3007649510610269,
+        "minimum_slew_clearance_mps2": -2.7755575615628914e-17,
+        "horizon_steps": 77,
+        "valid": true,
+        "reason": "certified"
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 10,
+      "source_horizon": 80,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 1.095851263332717,
+        "minimum_obstacle_clearance_m": Infinity,
+        "minimum_velocity_clearance_mps": 1.7618050893931154,
+        "minimum_action_clearance_mps2": 0.24500762192644787,
+        "minimum_slew_clearance_mps2": -1.942890293094024e-16,
+        "horizon_steps": 80,
+        "valid": true,
+        "reason": "certified"
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 25,
+      "source_horizon": 80,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 0.9030935783583589,
+        "minimum_obstacle_clearance_m": Infinity,
+        "minimum_velocity_clearance_mps": 1.6522323294456243,
+        "minimum_action_clearance_mps2": 0.39185228223394253,
+        "minimum_slew_clearance_mps2": -1.6653345369377348e-16,
+        "horizon_steps": 80,
+        "valid": true,
+        "reason": "certified"
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 40,
+      "source_horizon": 80,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 0.8345314394571905,
+        "minimum_obstacle_clearance_m": Infinity,
+        "minimum_velocity_clearance_mps": 1.8094830489668272,
+        "minimum_action_clearance_mps2": 0.6250466072607237,
+        "minimum_slew_clearance_mps2": -1.6653345369377348e-16,
+        "horizon_steps": 78,
+        "valid": true,
+        "reason": "certified"
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 10,
+      "source_horizon": 85,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 1.0690869760984085,
+        "minimum_obstacle_clearance_m": 1.2164624587323056,
+        "minimum_velocity_clearance_mps": 1.7369316418426715,
+        "minimum_action_clearance_mps2": 0.2783892653435167,
+        "minimum_slew_clearance_mps2": -2.220446049250313e-16,
+        "horizon_steps": 86,
+        "valid": true,
+        "reason": "certified"
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 25,
+      "source_horizon": 85,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 0.8421477104676338,
+        "minimum_obstacle_clearance_m": 1.0317940122684586,
+        "minimum_velocity_clearance_mps": 1.632189752489739,
+        "minimum_action_clearance_mps2": 0.45381817101563593,
+        "minimum_slew_clearance_mps2": -8.326672684688674e-17,
+        "horizon_steps": 86,
+        "valid": true,
+        "reason": "certified"
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 40,
+      "source_horizon": 85,
+      "handoff_valid": true,
+      "residual": {
+        "state_inf": 0.0,
+        "radii_inf": 0.0,
+        "action_inf": 0.0,
+        "worst_inf": 0.0
+      },
+      "accepted_at_implemented_atol": true,
+      "exactly_aligned": true,
+      "certificate_margins": {
+        "minimum_pairwise_clearance_m": 0.7485861690541629,
+        "minimum_obstacle_clearance_m": 1.0348832407149462,
+        "minimum_velocity_clearance_mps": 1.7912344644914189,
+        "minimum_action_clearance_mps2": 0.7099609663201591,
+        "minimum_slew_clearance_mps2": -1.1102230246251565e-16,
+        "horizon_steps": 85,
+        "valid": true,
+        "reason": "certified"
+      }
+    }
+  ],
+  "acceptance_by_tolerance": [
+    {
+      "alignment_atol": 0.0,
+      "handoffs": 18,
+      "accepted": 18,
+      "rejected": 0,
+      "acceptance_fraction": 1.0,
+      "false_rejection_indicator": false
+    },
+    {
+      "alignment_atol": 1e-15,
+      "handoffs": 18,
+      "accepted": 18,
+      "rejected": 0,
+      "acceptance_fraction": 1.0,
+      "false_rejection_indicator": false
+    },
+    {
+      "alignment_atol": 1e-14,
+      "handoffs": 18,
+      "accepted": 18,
+      "rejected": 0,
+      "acceptance_fraction": 1.0,
+      "false_rejection_indicator": false
+    },
+    {
+      "alignment_atol": 1e-12,
+      "handoffs": 18,
+      "accepted": 18,
+      "rejected": 0,
+      "acceptance_fraction": 1.0,
+      "false_rejection_indicator": false
+    },
+    {
+      "alignment_atol": 1e-10,
+      "handoffs": 18,
+      "accepted": 18,
+      "rejected": 0,
+      "acceptance_fraction": 1.0,
+      "false_rejection_indicator": false
+    },
+    {
+      "alignment_atol": 1e-08,
+      "handoffs": 18,
+      "accepted": 18,
+      "rejected": 0,
+      "acceptance_fraction": 1.0,
+      "false_rejection_indicator": false
+    },
+    {
+      "alignment_atol": 1e-07,
+      "handoffs": 18,
+      "accepted": 18,
+      "rejected": 0,
+      "acceptance_fraction": 1.0,
+      "false_rejection_indicator": false
+    },
+    {
+      "alignment_atol": 1e-06,
+      "handoffs": 18,
+      "accepted": 18,
+      "rejected": 0,
+      "acceptance_fraction": 1.0,
+      "false_rejection_indicator": false
+    }
+  ],
+  "perturbation_sensitivity": [
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 3.597122599785507e-13,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -2.964295475749168e-13,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 3.5991654101508175e-11,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -2.964428702512123e-11,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 3.5995659786181022e-09,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -2.9644324772704067e-09,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 3.599567310885732e-07,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -2.96443244174327e-07,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 1.1102230246251565e-16
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 3.5996051273023966e-05,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -2.9644324416322476e-05,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 1.1102230246251565e-16
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 4.098943406916078e-13,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.468336728928989e-13,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 4.1020964403060134e-11,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.465117082157576e-11,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 4.101875283879508e-09,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.4651070901503545e-09,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 4.101872752571012e-07,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.4651070834890163e-07,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 4.101906727349558e-05,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.465107081490615e-05,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 6.039613253960852e-14,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -2.184918912462308e-13,
+        "minimum_action_clearance_mps2": 9.445777493510832e-13,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 6.154188270102168e-12,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -2.1831425556229078e-11,
+        "minimum_action_clearance_mps2": 9.433653858081925e-11,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 6.15548501059493e-10,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -2.1830848240256273e-09,
+        "minimum_action_clearance_mps2": 9.433633874067482e-09,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 6.155483278647012e-08,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -2.1830846685944039e-07,
+        "minimum_action_clearance_mps2": 9.433633336719538e-07,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_crossing_75000",
+      "agents": 2,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 6.155569491905766e-06,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -2.1830846661075043e-05,
+        "minimum_action_clearance_mps2": 9.433633322819546e-05,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": 0.0,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -5.10702591327572e-15,
+        "minimum_obstacle_clearance_m": 9.765521724602877e-13,
+        "minimum_velocity_clearance_mps": -3.743672039036028e-13,
+        "minimum_action_clearance_mps2": -1.2891909761947318e-12,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -4.809486142676178e-13,
+        "minimum_obstacle_clearance_m": 9.740341866404378e-11,
+        "minimum_velocity_clearance_mps": -3.7352343440488767e-11,
+        "minimum_action_clearance_mps2": -1.2889023182083292e-10,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -4.807154674324465e-11,
+        "minimum_obstacle_clearance_m": 9.740436901495286e-09,
+        "minimum_velocity_clearance_mps": -3.7352316795136176e-09,
+        "minimum_action_clearance_mps2": -1.2889006306693318e-08,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -4.807129361239504e-09,
+        "minimum_obstacle_clearance_m": 9.740439050887062e-07,
+        "minimum_velocity_clearance_mps": -3.735231617341128e-07,
+        "minimum_action_clearance_mps2": -1.2889006386629376e-06,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -4.8072055469639e-07,
+        "minimum_obstacle_clearance_m": 9.740643338451704e-05,
+        "minimum_velocity_clearance_mps": -3.735231612900236e-05,
+        "minimum_action_clearance_mps2": -0.00012889006384186885,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": 0.0,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 6.661338147750939e-16,
+        "minimum_obstacle_clearance_m": 1.0196288258157438e-12,
+        "minimum_velocity_clearance_mps": -3.494982081519993e-13,
+        "minimum_action_clearance_mps2": -1.3025136524902337e-12,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 5.240252676230739e-14,
+        "minimum_obstacle_clearance_m": 1.0187828358709794e-10,
+        "minimum_velocity_clearance_mps": -3.501865464272669e-11,
+        "minimum_action_clearance_mps2": -1.3043477409269144e-10,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 5.244027434514464e-12,
+        "minimum_obstacle_clearance_m": 1.0187827026442164e-08,
+        "minimum_velocity_clearance_mps": -3.5019316335649364e-09,
+        "minimum_action_clearance_mps2": -1.3043552016256399e-08,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 5.244003009607923e-10,
+        "minimum_obstacle_clearance_m": 1.0187828549668154e-06,
+        "minimum_velocity_clearance_mps": -3.501932144267528e-07,
+        "minimum_action_clearance_mps2": -1.3043551294611433e-06,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 5.241888234586156e-08,
+        "minimum_obstacle_clearance_m": 0.00010188037150804519,
+        "minimum_velocity_clearance_mps": -3.501932150218323e-05,
+        "minimum_action_clearance_mps2": -0.00013043551301095135,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": 0.0,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 2.220446049250313e-16,
+        "minimum_obstacle_clearance_m": 1.2236878177418475e-12,
+        "minimum_velocity_clearance_mps": -1.3322676295501878e-13,
+        "minimum_action_clearance_mps2": -9.64117674584486e-13,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 1.5765166949677223e-14,
+        "minimum_obstacle_clearance_m": 1.2230039203586784e-10,
+        "minimum_velocity_clearance_mps": -1.333644306100723e-11,
+        "minimum_action_clearance_mps2": -9.643064124986722e-11,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 1.5651924201165457e-12,
+        "minimum_obstacle_clearance_m": 1.2229970147714653e-08,
+        "minimum_velocity_clearance_mps": -1.3335927917523804e-09,
+        "minimum_action_clearance_mps2": -9.643047915730563e-09,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 1.5650014617563102e-10,
+        "minimum_obstacle_clearance_m": 1.222997317862351e-06,
+        "minimum_velocity_clearance_mps": -1.333592813956841e-07,
+        "minimum_action_clearance_mps2": -9.64304861961196e-07,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n2_obstacle_75001",
+      "agents": 2,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 1.5593595970031515e-08,
+        "minimum_obstacle_clearance_m": 0.0001223016941704902,
+        "minimum_velocity_clearance_mps": -1.3335928137792052e-05,
+        "minimum_action_clearance_mps2": -9.643048619656369e-05,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -3.1885605267234496e-13,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.3795188869589765e-13,
+        "minimum_action_clearance_mps2": -1.000088900582341e-12,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -3.172173634879982e-11,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.384226232583387e-11,
+        "minimum_action_clearance_mps2": -1.000000082740371e-10,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -3.1721114623906033e-09,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.3842750823964707e-09,
+        "minimum_action_clearance_mps2": -9.99999993922529e-09,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -3.1721114179816823e-07,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.3842756552715514e-07,
+        "minimum_action_clearance_mps2": -9.999999999177334e-07,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -3.172092287018202e-05,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.3842756585578115e-05,
+        "minimum_action_clearance_mps2": -9.999999999998899e-05,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -3.0331293032759277e-13,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.3439917501709715e-13,
+        "minimum_action_clearance_mps2": 5.10480546722647e-13,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -3.015188099197985e-11,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.341948939805661e-11,
+        "minimum_action_clearance_mps2": 5.099609623471224e-11,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -3.0153142205335826e-09,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.3419955691726955e-09,
+        "minimum_action_clearance_mps2": 5.099521693807674e-09,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -3.0153162899893005e-07,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.341995640226969e-07,
+        "minimum_action_clearance_mps2": 5.099520667961599e-07,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -3.015294834218807e-05,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.3419956466662626e-05,
+        "minimum_action_clearance_mps2": 5.099520660967194e-05,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -6.750155989720952e-14,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -9.015010959956271e-14,
+        "minimum_action_clearance_mps2": -1.000088900582341e-12,
+        "minimum_slew_clearance_mps2": -2.7755575615628914e-17
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -6.80921985463101e-12,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -9.018563673635072e-12,
+        "minimum_action_clearance_mps2": -1.000000082740371e-10,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -6.810036978777134e-10,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -9.018559232742973e-10,
+        "minimum_action_clearance_mps2": -9.99999993922529e-09,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -6.810053321260057e-08,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -9.01855727875045e-08,
+        "minimum_action_clearance_mps2": -9.999999999177334e-07,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_intersection_75002",
+      "agents": 4,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -6.8099424499479255e-06,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -9.018557249440562e-06,
+        "minimum_action_clearance_mps2": -9.999999999998899e-05,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": 0.0,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -2.0383694732117874e-13,
+        "minimum_obstacle_clearance_m": 1.0260681193585697e-12,
+        "minimum_velocity_clearance_mps": 3.5837999234900053e-13,
+        "minimum_action_clearance_mps2": -1.3513634655737405e-12,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -2.057509718156325e-11,
+        "minimum_obstacle_clearance_m": 1.0257994453866104e-10,
+        "minimum_velocity_clearance_mps": 3.5767833139743743e-11,
+        "minimum_action_clearance_mps2": -1.351936340654447e-10,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -2.057571890645704e-09,
+        "minimum_obstacle_clearance_m": 1.0258085492154123e-08,
+        "minimum_velocity_clearance_mps": 3.576734242116686e-09,
+        "minimum_action_clearance_mps2": -1.3519418473606493e-08,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -2.0575732140315495e-07,
+        "minimum_obstacle_clearance_m": 1.025808813004403e-06,
+        "minimum_velocity_clearance_mps": 3.576733844656843e-07,
+        "minimum_action_clearance_mps2": -1.351941886884589e-06,
+        "minimum_slew_clearance_mps2": -1.942890293094024e-16
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -2.057546181122305e-05,
+        "minimum_obstacle_clearance_m": 0.00010258277087049628,
+        "minimum_velocity_clearance_mps": 3.576733839460999e-05,
+        "minimum_action_clearance_mps2": -0.00013519418874663458,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": 0.0,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -2.1227464230832993e-13,
+        "minimum_obstacle_clearance_m": 1.0456080445919724e-12,
+        "minimum_velocity_clearance_mps": 3.6903813338540203e-13,
+        "minimum_action_clearance_mps2": -4.078959392472825e-13,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -2.1310508913074955e-11,
+        "minimum_obstacle_clearance_m": 1.0458811594560302e-10,
+        "minimum_velocity_clearance_mps": 3.6850966722568046e-11,
+        "minimum_action_clearance_mps2": -4.07909261923578e-11,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -2.131114840153714e-09,
+        "minimum_obstacle_clearance_m": 1.0458761190434984e-08,
+        "minimum_velocity_clearance_mps": 3.685074911885522e-09,
+        "minimum_action_clearance_mps2": -4.079134141576901e-09,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -2.1311163633797037e-07,
+        "minimum_obstacle_clearance_m": 1.0458762931264687e-06,
+        "minimum_velocity_clearance_mps": 3.6850750317896086e-07,
+        "minimum_action_clearance_mps2": -4.079133875123375e-07,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -2.131087124634945e-05,
+        "minimum_obstacle_clearance_m": 0.00010458963019610579,
+        "minimum_velocity_clearance_mps": 3.685075035853025e-05,
+        "minimum_action_clearance_mps2": -4.0791338763890295e-05,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": 0.0,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 1.3322676295501878e-15,
+        "minimum_obstacle_clearance_m": 1.2239098623467726e-12,
+        "minimum_velocity_clearance_mps": 8.881784197001252e-14,
+        "minimum_action_clearance_mps2": -1.4164225348167747e-12,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 1.9539925233402755e-13,
+        "minimum_obstacle_clearance_m": 1.22430288129749e-10,
+        "minimum_velocity_clearance_mps": 8.901768211444505e-12,
+        "minimum_action_clearance_mps2": -1.4173240359127703e-10,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 1.9395152150991635e-11,
+        "minimum_obstacle_clearance_m": 1.2243016600521628e-08,
+        "minimum_velocity_clearance_mps": 8.902367731877803e-10,
+        "minimum_action_clearance_mps2": -1.4173330509237303e-08,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 1.9394388317550693e-09,
+        "minimum_obstacle_clearance_m": 1.2243018101543157e-06,
+        "minimum_velocity_clearance_mps": 8.902370929320114e-08,
+        "minimum_action_clearance_mps2": -1.417333093778339e-06,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n4_obstacle_75003",
+      "agents": 4,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 1.9412694651776974e-07,
+        "minimum_obstacle_clearance_m": 0.00012243209090767593,
+        "minimum_velocity_clearance_mps": 8.902370927987846e-06,
+        "minimum_action_clearance_mps2": -0.00014173330946665175,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -7.149836278586008e-14,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.4061642395499803e-13,
+        "minimum_action_clearance_mps2": -1.4974688156144111e-12,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -7.219336239927543e-12,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.408495707901693e-11,
+        "minimum_action_clearance_mps2": -1.4974599338302141e-10,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -7.218676767450916e-10,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.4085867461897124e-09,
+        "minimum_action_clearance_mps2": -1.4974609996443178e-08,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -7.218691910892971e-08,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.408586999320562e-07,
+        "minimum_action_clearance_mps2": -1.4974611302065455e-06,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -7.21868263831027e-06,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.408586998410179e-05,
+        "minimum_action_clearance_mps2": -0.0001497461129646993,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -1.1945999744966684e-13,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.637090628672013e-13,
+        "minimum_action_clearance_mps2": 1.375788372115494e-12,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -1.1926237775128357e-11,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.639732959470621e-11,
+        "minimum_action_clearance_mps2": 1.3759526851231385e-10,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -1.1924699006016226e-09,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.6397571623325575e-09,
+        "minimum_action_clearance_mps2": 1.3759493100451436e-08,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -1.1924690523912318e-07,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.639757508722141e-07,
+        "minimum_action_clearance_mps2": 1.3759491870324325e-06,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -1.1924676092789355e-05,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -3.639757505191632e-05,
+        "minimum_action_clearance_mps2": 0.0001375949186481762,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 5.440092820663267e-14,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -1.5165646516379638e-13,
+        "minimum_action_clearance_mps2": -1.1586287484988134e-12,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 5.466960217859196e-12,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -1.5179191237280065e-11,
+        "minimum_action_clearance_mps2": -1.1586154258225179e-10,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 5.466072039439496e-10,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -1.5179508761065108e-09,
+        "minimum_action_clearance_mps2": -1.1586027692800371e-08,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 5.466059982417448e-08,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -1.5179511181351302e-07,
+        "minimum_action_clearance_mps2": -1.15860282390301e-06,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_intersection_75004",
+      "agents": 6,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 5.4660581416676735e-06,
+        "minimum_obstacle_clearance_m": NaN,
+        "minimum_velocity_clearance_mps": -1.5179511146490299e-05,
+        "minimum_action_clearance_mps2": -0.00011586028241161728,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": 0.0,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -2.375877272697835e-14,
+        "minimum_obstacle_clearance_m": 8.202327705930657e-13,
+        "minimum_velocity_clearance_mps": -3.4350300381902343e-13,
+        "minimum_action_clearance_mps2": -1.5027978861326119e-12,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -2.561728607020086e-12,
+        "minimum_obstacle_clearance_m": 8.20696843817359e-11,
+        "minimum_velocity_clearance_mps": -3.44004824626154e-11,
+        "minimum_action_clearance_mps2": -1.5027756816721194e-10,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -2.563058654203587e-10,
+        "minimum_obstacle_clearance_m": 8.206975987690157e-09,
+        "minimum_velocity_clearance_mps": -3.4400711168558473e-09,
+        "minimum_action_clearance_mps2": -1.502765378802451e-08,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -2.5630728872627628e-08,
+        "minimum_obstacle_clearance_m": 8.206977535341053e-07,
+        "minimum_velocity_clearance_mps": -3.4400709814086383e-07,
+        "minimum_action_clearance_mps2": -1.5027653263999241e-06,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 10,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -2.5630720905667204e-06,
+        "minimum_obstacle_clearance_m": 8.207214540356667e-05,
+        "minimum_velocity_clearance_mps": -3.4400709796766904e-05,
+        "minimum_action_clearance_mps2": -0.00015027653245747175,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": 0.0,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -3.064215547965432e-14,
+        "minimum_obstacle_clearance_m": 8.777423232686488e-13,
+        "minimum_velocity_clearance_mps": -3.581579477440755e-13,
+        "minimum_action_clearance_mps2": 4.3209880118411093e-13,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -3.4205971388701073e-12,
+        "minimum_obstacle_clearance_m": 8.773559656560792e-11,
+        "minimum_velocity_clearance_mps": -3.582978358451783e-11,
+        "minimum_action_clearance_mps2": 4.325828584228475e-11,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -3.4200131615591545e-10,
+        "minimum_obstacle_clearance_m": 8.773652027116441e-09,
+        "minimum_velocity_clearance_mps": -3.582974139604289e-09,
+        "minimum_action_clearance_mps2": 4.3258090443032415e-09,
+        "minimum_slew_clearance_mps2": -2.7755575615628914e-17
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -3.4200282605922894e-08,
+        "minimum_obstacle_clearance_m": 8.773653774607482e-07,
+        "minimum_velocity_clearance_mps": -3.5829747946358736e-07,
+        "minimum_action_clearance_mps2": 4.3258104875931735e-07,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 25,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": -3.420028231060357e-06,
+        "minimum_obstacle_clearance_m": 8.773888006219366e-05,
+        "minimum_velocity_clearance_mps": -3.582974795990346e-05,
+        "minimum_action_clearance_mps2": 4.325810484573367e-05,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 0.0,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": true,
+        "1e-15": true,
+        "1e-14": true,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 0.0,
+        "minimum_obstacle_clearance_m": 0.0,
+        "minimum_velocity_clearance_mps": 0.0,
+        "minimum_action_clearance_mps2": 0.0,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-12,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": true,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 8.859579736508749e-14,
+        "minimum_obstacle_clearance_m": 1.028066520802895e-13,
+        "minimum_velocity_clearance_mps": -1.5587531265737198e-13,
+        "minimum_action_clearance_mps2": 1.0733636202076013e-12,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-10,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": true,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 8.901324122234655e-12,
+        "minimum_obstacle_clearance_m": 1.0269785022387623e-11,
+        "minimum_velocity_clearance_mps": -1.564015583710443e-11,
+        "minimum_action_clearance_mps2": 1.074202948814218e-10,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-08,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": true,
+        "1e-07": true,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 8.901328563126754e-10,
+        "minimum_obstacle_clearance_m": 1.0270457817540546e-09,
+        "minimum_velocity_clearance_mps": -1.564027796163714e-09,
+        "minimum_action_clearance_mps2": 1.0742124967322297e-08,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 1e-06,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": true
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 8.901332693156405e-08,
+        "minimum_obstacle_clearance_m": 1.0270512507126739e-07,
+        "minimum_velocity_clearance_mps": -1.5640278760997717e-07,
+        "minimum_action_clearance_mps2": 1.0742125451379536e-06,
+        "minimum_slew_clearance_mps2": 0.0
+      }
+    },
+    {
+      "case_id": "s_n6_obstacle_75005",
+      "agents": 6,
+      "handoff_step": 40,
+      "perturbation_m_and_mps2": 0.0001,
+      "replacement_valid": true,
+      "replacement_reason": "certified",
+      "accepted_at_atol": {
+        "0": false,
+        "1e-15": false,
+        "1e-14": false,
+        "1e-12": false,
+        "1e-10": false,
+        "1e-08": false,
+        "1e-07": false,
+        "1e-06": false
+      },
+      "margin_delta": {
+        "minimum_pairwise_clearance_m": 8.901372501313176e-06,
+        "minimum_obstacle_clearance_m": 1.0275953052252262e-05,
+        "minimum_velocity_clearance_mps": -1.5640278761441806e-05,
+        "minimum_action_clearance_mps2": 0.00010742125459728413,
+        "minimum_slew_clearance_mps2": 2.7755575615628914e-17
+      }
+    }
+  ],
+  "observed": {
+    "handoffs_constructed": 18,
+    "worst_observed_residual": 0.0,
+    "exactly_aligned_fraction": 1.0
+  }
+}

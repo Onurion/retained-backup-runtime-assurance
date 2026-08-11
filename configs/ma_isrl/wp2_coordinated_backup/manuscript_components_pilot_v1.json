@@ -1,0 +1,58 @@
+{
+  "protocol": "wp2_manuscript_components_pilot_v1",
+  "frozen_date": "2026-07-29",
+  "protected_seeds_accessed": false,
+  "development_seed_range": [55960, 55963],
+  "protected_seed_range": [60000, 64999],
+  "sample_period_seconds": 0.02,
+  "control_deadline_ms": 20.0,
+  "uncertainty": {
+    "position_error_inf_m": 0.005,
+    "velocity_error_inf_mps": 0.01,
+    "process_acceleration_inf_mps2": 0.03
+  },
+  "cases": [
+    {"case_id": "n2_terminal_obstacle_55960", "agents": 2, "family": "terminal_admissible_obstacle", "seed": 55960, "duration_seconds": 35.0},
+    {"case_id": "n4_obstacle_55961", "agents": 4, "family": "obstacle", "seed": 55961, "duration_seconds": 50.0},
+    {"case_id": "n6_radial_obstacle_55962", "agents": 6, "family": "radial_obstacle", "seed": 55962, "duration_seconds": 75.0},
+    {"case_id": "n8_radial_obstacle_55963", "agents": 8, "family": "radial_obstacle", "seed": 55963, "duration_seconds": 100.0}
+  ],
+  "conditions": [
+    {"id": "N", "kind": "nominal_no_safety", "scope_agents": [2, 4, 6, 8]},
+    {"id": "L_DR", "kind": "equal_responsibility_robust_hocbf", "scope_agents": [2, 4, 6, 8]},
+    {"id": "P", "kind": "complete_v6_hybrid", "scope_agents": [2, 4, 6, 8]},
+    {"id": "A_RESET", "kind": "proposed_without_measurement_reset", "scope_agents": [2, 4, 6, 8]},
+    {"id": "A_PREFIX", "kind": "independent_stopping", "scope_agents": [6, 8]},
+    {"id": "A_ROUTE", "kind": "proposed_with_legacy_point_mass_obstacle_route", "scope_agents": [2, 4]},
+    {"id": "A_SYNC", "kind": "synchronous_full_horizon_coordinated", "scope_agents": [2]},
+    {"id": "A_Q8", "kind": "proposed_quota_8", "scope_agents": [6, 8]},
+    {"id": "A_Q32", "kind": "proposed_quota_32", "scope_agents": [6, 8]}
+  ],
+  "proposed": {
+    "mission_prefix_steps": 25,
+    "handoff_lead_steps": 25,
+    "maximum_plan_steps": 300,
+    "expansion_quota_per_sample": 16,
+    "terminal_guidance_slack_m": 0.02,
+    "route_center_clearance_m": 0.25,
+    "measurement_suffix_tube_reset_enabled": true
+  },
+  "proposed_hard_rules": {
+    "true_pairwise_violation_count": 0,
+    "true_obstacle_violation_count": 0,
+    "fallback_count": 0,
+    "deadline_miss_count": 0,
+    "backup_availability_fraction": 1.0,
+    "goal_success_fraction": 1.0,
+    "waypoint_success_fraction": 1.0,
+    "deadlock_count": 0,
+    "maximum_case_p99_control_ms": 20.0,
+    "maximum_case_max_control_ms": 20.0,
+    "maximum_incremental_expansions_per_sample": 16
+  },
+  "interpretation": {
+    "baseline": "L_DR is a matched equal-responsibility DRCBF baseline, not the 2026 sign-consistency FECBF method.",
+    "ablations": "Ablations are mechanism diagnostics. An ablation pass makes that mechanism inconclusive; it does not invalidate P.",
+    "protected_execution": "This pilot cannot authorize or access protected seeds."
+  }
+}

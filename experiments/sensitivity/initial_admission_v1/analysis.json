@@ -1,0 +1,441 @@
+{
+  "stages": {
+    "initial_admission_v1": {
+      "1": {
+        "attempted": 96,
+        "not_offered": 0,
+        "offered": 96,
+        "admitted": 96,
+        "admission_rate": {
+          "successes": 96,
+          "cases": 96,
+          "proportion": 1.0,
+          "ci_lower": 0.9623030783764125,
+          "ci_upper": 1.0,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "gates": {},
+        "startup_plan_ms": {
+          "count": 96,
+          "mean": 22.76245937658435,
+          "median": 12.076150014763698,
+          "p75": 37.387824995676056,
+          "p95": 45.96517499885522,
+          "p99": 47.43122500658501,
+          "max": 48.5451000276953,
+          "min": 6.264799972996116
+        }
+      },
+      "1.5": {
+        "attempted": 96,
+        "not_offered": 0,
+        "offered": 96,
+        "admitted": 96,
+        "admission_rate": {
+          "successes": 96,
+          "cases": 96,
+          "proportion": 1.0,
+          "ci_lower": 0.9623030783764125,
+          "ci_upper": 1.0,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "gates": {},
+        "startup_plan_ms": {
+          "count": 96,
+          "mean": 22.675703120815644,
+          "median": 12.039699970046058,
+          "p75": 39.21682498184964,
+          "p95": 45.59584999515209,
+          "p99": 46.791999993729405,
+          "max": 46.828099992126226,
+          "min": 6.051200034562498
+        }
+      },
+      "2": {
+        "attempted": 96,
+        "not_offered": 0,
+        "offered": 96,
+        "admitted": 96,
+        "admission_rate": {
+          "successes": 96,
+          "cases": 96,
+          "proportion": 1.0,
+          "ci_lower": 0.9623030783764125,
+          "ci_upper": 1.0,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "gates": {},
+        "startup_plan_ms": {
+          "count": 96,
+          "mean": 24.515931249576777,
+          "median": 12.362699984805658,
+          "p75": 40.93365000153426,
+          "p95": 50.48932501813397,
+          "p99": 57.16930498601868,
+          "max": 58.75399999786168,
+          "min": 6.713800015859306
+        }
+      },
+      "3": {
+        "attempted": 96,
+        "not_offered": 0,
+        "offered": 96,
+        "admitted": 96,
+        "admission_rate": {
+          "successes": 96,
+          "cases": 96,
+          "proportion": 1.0,
+          "ci_lower": 0.9623030783764125,
+          "ci_upper": 1.0,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "gates": {},
+        "startup_plan_ms": {
+          "count": 96,
+          "mean": 27.13569062386038,
+          "median": 13.794099999358878,
+          "p75": 42.767625011038035,
+          "p95": 58.21980000473559,
+          "p99": 63.631905036163516,
+          "max": 63.837199995759875,
+          "min": 5.793999996967614
+        }
+      },
+      "4": {
+        "attempted": 96,
+        "not_offered": 12,
+        "offered": 84,
+        "admitted": 0,
+        "admission_rate": {
+          "successes": 0,
+          "cases": 84,
+          "proportion": 0.0,
+          "ci_lower": 0.0,
+          "ci_upper": 0.04296491962956506,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "gates": {
+          "terminal_set_inadmissible": 84
+        },
+        "startup_plan_ms": {
+          "count": 0
+        }
+      },
+      "6": {
+        "attempted": 96,
+        "not_offered": 12,
+        "offered": 84,
+        "admitted": 0,
+        "admission_rate": {
+          "successes": 0,
+          "cases": 84,
+          "proportion": 0.0,
+          "ci_lower": 0.0,
+          "ci_upper": 0.04296491962956506,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "gates": {
+          "terminal_set_inadmissible": 84
+        },
+        "startup_plan_ms": {
+          "count": 0
+        }
+      }
+    },
+    "initial_admission_refinement_v1": {
+      "3": {
+        "attempted": 96,
+        "not_offered": 0,
+        "offered": 96,
+        "admitted": 96,
+        "admission_rate": {
+          "successes": 96,
+          "cases": 96,
+          "proportion": 1.0,
+          "ci_lower": 0.9623030783764125,
+          "ci_upper": 1.0,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "gates": {},
+        "startup_plan_ms": {
+          "count": 96,
+          "mean": 24.990092710747074,
+          "median": 14.266249985666946,
+          "p75": 42.124475017772056,
+          "p95": 59.02507501014043,
+          "p99": 62.73763999633957,
+          "max": 63.2020000484772,
+          "min": 6.099599995650351
+        }
+      },
+      "3.2": {
+        "attempted": 96,
+        "not_offered": 0,
+        "offered": 96,
+        "admitted": 96,
+        "admission_rate": {
+          "successes": 96,
+          "cases": 96,
+          "proportion": 1.0,
+          "ci_lower": 0.9623030783764125,
+          "ci_upper": 1.0,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "gates": {},
+        "startup_plan_ms": {
+          "count": 96,
+          "mean": 26.5732989597988,
+          "median": 16.13929998711683,
+          "p75": 46.326025025337,
+          "p95": 56.38477501634043,
+          "p99": 70.15292998694342,
+          "max": 91.85340005205944,
+          "min": 5.639599985443056
+        }
+      },
+      "3.4": {
+        "attempted": 96,
+        "not_offered": 12,
+        "offered": 84,
+        "admitted": 0,
+        "admission_rate": {
+          "successes": 0,
+          "cases": 84,
+          "proportion": 0.0,
+          "ci_lower": 0.0,
+          "ci_upper": 0.04296491962956506,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "gates": {
+          "terminal_set_inadmissible": 84
+        },
+        "startup_plan_ms": {
+          "count": 0
+        }
+      },
+      "3.6": {
+        "attempted": 96,
+        "not_offered": 12,
+        "offered": 84,
+        "admitted": 0,
+        "admission_rate": {
+          "successes": 0,
+          "cases": 84,
+          "proportion": 0.0,
+          "ci_lower": 0.0,
+          "ci_upper": 0.04296491962956506,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "gates": {
+          "terminal_set_inadmissible": 84
+        },
+        "startup_plan_ms": {
+          "count": 0
+        }
+      },
+      "3.8": {
+        "attempted": 96,
+        "not_offered": 12,
+        "offered": 84,
+        "admitted": 0,
+        "admission_rate": {
+          "successes": 0,
+          "cases": 84,
+          "proportion": 0.0,
+          "ci_lower": 0.0,
+          "ci_upper": 0.04296491962956506,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "gates": {
+          "terminal_set_inadmissible": 84
+        },
+        "startup_plan_ms": {
+          "count": 0
+        }
+      },
+      "4": {
+        "attempted": 96,
+        "not_offered": 12,
+        "offered": 84,
+        "admitted": 0,
+        "admission_rate": {
+          "successes": 0,
+          "cases": 84,
+          "proportion": 0.0,
+          "ci_lower": 0.0,
+          "ci_upper": 0.04296491962956506,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "gates": {
+          "terminal_set_inadmissible": 84
+        },
+        "startup_plan_ms": {
+          "count": 0
+        }
+      }
+    }
+  },
+  "pooling_policy": "The two ladders are separate campaigns and are never pooled. The first was pre-registered; the second was declared afterwards solely to narrow the boundary the first located.",
+  "deployed_scale": 1.0,
+  "deployed_admission": {
+    "successes": 96,
+    "cases": 96,
+    "proportion": 1.0,
+    "ci_lower": 0.9623030783764125,
+    "ci_upper": 1.0,
+    "confidence": 0.95,
+    "interval": "exact_clopper_pearson",
+    "experimental_unit": "case",
+    "exposure_control_samples": 0,
+    "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+  },
+  "boundary": {
+    "largest_fully_admitted_scale": 3.2,
+    "smallest_fully_rejected_scale": 3.4,
+    "boundary_is_bracketed": true
+  },
+  "startup_plan_ms_by_team_size": {
+    "2": {
+      "count": 96,
+      "mean": 7.75440625147894,
+      "median": 7.55320000462234,
+      "p75": 8.269200028735213,
+      "p95": 9.51710001390893,
+      "p99": 9.850149977137335,
+      "max": 10.139900026842952,
+      "min": 5.793999996967614
+    },
+    "4": {
+      "count": 96,
+      "mean": 10.477133330520397,
+      "median": 10.336400009691715,
+      "p75": 11.3567249791231,
+      "p95": 13.065799998003058,
+      "p99": 14.316325006075203,
+      "max": 14.55809996696189,
+      "min": 7.812800002284348
+    },
+    "6": {
+      "count": 96,
+      "mean": 31.658184373857996,
+      "median": 34.853349992772564,
+      "p75": 37.24382500513457,
+      "p95": 41.171599965309724,
+      "p99": 42.00669004349038,
+      "max": 42.35040000639856,
+      "min": 11.010000016540289
+    },
+    "8": {
+      "count": 96,
+      "mean": 47.200060414979816,
+      "median": 45.67329998826608,
+      "p75": 49.1415500146104,
+      "p95": 58.97062500298489,
+      "p99": 63.631905036163516,
+      "max": 63.837199995759875,
+      "min": 37.057099980302155
+    }
+  },
+  "scenario_dependence": {
+    "blocks_with_mixed_outcomes": [],
+    "outcome_is_scenario_independent_within_blocks": true
+  },
+  "gates_declared": {
+    "terminal_set_inadmissible": "the goal hover terminal set cannot be certified under the declared uncertainty: the terminal dynamics or the actuator bounds fail, so there is no invariant set for a stopping continuation to end in",
+    "measurement_outside_certified_set": "the initial measurement, inflated by the measurement-error bound, does not lie inside the robust certified set",
+    "input_polytope_infeasible": "no command satisfies the barrier rows together with the magnitude and rate boxes at the initial state",
+    "outside_predecessor_set": "no admissible command keeps the successor inside the certified set for one sample",
+    "no_stopping_plan": "no finite-horizon stopping continuation exists from the initial state; this is the plan the coordinated prefix is later built on",
+    "no_backup_plan": "the non-coordinated backup configuration could not build its startup plan",
+    "no_coordinated_plan": "a stopping continuation exists but no coordinated prefix could be certified on top of it, usually because the terminal hover geometry cannot be separated"
+  },
+  "gates_observed": [
+    "terminal_set_inadmissible"
+  ],
+  "tier": "sensitivity",
+  "source_summary_sha256": {
+    "initial_admission_v1": "342ae252538402fd4ad4e6042c04b0166a1181d088b1a0caa7ce55b6b0712c75",
+    "initial_admission_refinement_v1": "57deb7fb59b5e6a46cc94020a4bebf5f96f704e04e322a366056b1696aaac317"
+  },
+  "provenance": {
+    "provenance_version": 1,
+    "tier": "sensitivity",
+    "campaign": "initial_admission_v1",
+    "seed_domain": {
+      "tier": "ablations",
+      "scenario_seeds": [
+        77000,
+        77499
+      ],
+      "noise_seeds": [
+        77500,
+        77999
+      ]
+    },
+    "protected": false,
+    "created_utc": "2026-08-05T06:22:20+00:00",
+    "git_commit": "849805abe829e15808f11bebd6fc02854dc9493a",
+    "implementation_sha256": "77f4738bca214e3721f3c78381c328014e60bbb754d8b7f5dc2678e0d7acddeb",
+    "environment": {
+      "python": "3.12.4",
+      "implementation": "CPython",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "machine": "AMD64",
+      "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "numpy": "1.26.4",
+      "scipy": "1.11.4",
+      "matplotlib": "3.8.2"
+    },
+    "notes": "Pre-takeoff admission rate, construction timing and fail-closed behaviour over an uncertainty ladder.",
+    "configuration_sha256": "bb5dd4df1d214855a002feb115d1a1e4f28a77e327c68e1a42a0d8a7e4cadc63"
+  },
+  "gate_documentation": "Pre-takeoff admission gates, in the order the simulator applies them:\n1. terminal_set_inadmissible (multi_uav.py:3024): the goal hover terminal set cannot be certified under the declared uncertainty: the terminal dynamics or the actuator bounds fail, so there is no invariant set for a stopping continuation to end in.\n2. measurement_outside_certified_set (multi_uav.py:3238): the initial measurement, inflated by the measurement-error bound, does not lie inside the robust certified set.\n3. input_polytope_infeasible (multi_uav.py:3504): no command satisfies the barrier rows together with the magnitude and rate boxes at the initial state.\n4. outside_predecessor_set (multi_uav.py:3519): no admissible command keeps the successor inside the certified set for one sample.\n5. no_stopping_plan (multi_uav.py:3411): no finite-horizon stopping continuation exists from the initial state; this is the plan the coordinated prefix is later built on.\n6. no_backup_plan (multi_uav.py:3547): the non-coordinated backup configuration could not build its startup plan.\n7. no_coordinated_plan (multi_uav.py:3438): a stopping continuation exists but no coordinated prefix could be certified on top of it, usually because the terminal hover geometry cannot be separated.\nAll seven reject before any command is applied, so a rejected initial state yields no trajectory rather than an uncertified one. Six raise RobustAdmissionError; the terminal-set gate raises a plain ValueError from a separate site and is matched by message."
+}

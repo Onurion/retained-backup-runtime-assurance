@@ -1,0 +1,396 @@
+{
+  "protocol": "wp2_public_replication_v1",
+  "relationship_to_protected": {
+    "protected_campaign": "wp2_safety_manuscript_protected_v3",
+    "protected_is_rerun": false,
+    "conditions": "imported verbatim from the frozen protected runner, not reimplemented",
+    "controller_settings": "identical",
+    "uncertainty": "identical",
+    "durations": "identical",
+    "only_difference": "independently drawn scenario and noise seeds from a disjoint public domain",
+    "reporting": "Protected and replication results are reported side by side and are never pooled. A discrepancy is explained, not suppressed."
+  },
+  "conditions": {
+    "P": {
+      "label": "Proposed retained-backup architecture",
+      "safety_enabled": true,
+      "simulate_kwargs": {
+        "successor_feasibility_enabled": true,
+        "terminal_hover_backup_enabled": true,
+        "coordinated_backup_enabled": true,
+        "coordinated_prefix_steps": 25,
+        "coordinated_terminal_guidance_slack": 0.02,
+        "coordinated_incremental_planner_enabled": true,
+        "coordinated_measurement_tube_reset_enabled": true,
+        "coordinated_handoff_lead_steps": 25,
+        "coordinated_planner_expansion_quota": 16
+      }
+    },
+    "N": {
+      "label": "Nominal route tracking, safety disabled",
+      "safety_enabled": false,
+      "simulate_kwargs": {}
+    },
+    "D0": {
+      "label": "Independent one-command stopping backup",
+      "safety_enabled": true,
+      "simulate_kwargs": {
+        "successor_feasibility_enabled": true,
+        "terminal_hover_backup_enabled": true,
+        "finite_horizon_backup_enabled": true
+      }
+    },
+    "L_DR": {
+      "label": "Equal-responsibility robust HOCBF",
+      "safety_enabled": true,
+      "simulate_kwargs": {
+        "safety_filter_kind": "equal_responsibility"
+      }
+    },
+    "L_CE": {
+      "label": "Adapted acceleration-level circulation HOCBF",
+      "safety_enabled": true,
+      "simulate_kwargs": {
+        "safety_filter_kind": "circulation_embedded"
+      }
+    }
+  },
+  "conditions_source": "imported verbatim from run_wp2_manuscript_protected.py::_condition_kwargs",
+  "archived_arrays": {
+    "states": "true simulated state; recompute separation independently",
+    "measured_states": "what the controller saw",
+    "actions_applied": "recompute magnitude and slew feasibility",
+    "pairwise_barriers": "simulator's own pairwise barrier values",
+    "obstacle_barriers": "simulator's own obstacle barrier values",
+    "safety_solve_ms": "raw per-sample online control time",
+    "backup_plan_build_ms": "raw per-sample planning work",
+    "backup_plan_available": "per-sample retained-continuation record",
+    "safety_fallback": "per-sample uncertified-fallback record",
+    "safety_deadline_miss": "per-sample deadline record",
+    "mission_action_admitted": "per-sample candidate installation record",
+    "mission_action_plan_certified": "per-sample candidate certification record"
+  },
+  "cases": [
+    {
+      "case_id": "rp_n2_crossing_80000",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 80000,
+      "noise_seed": 82500,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "rp_n2_terminal_admissible_obstacle_80001",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 80001,
+      "noise_seed": 82501,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "rp_n2_crossing_80002",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 80002,
+      "noise_seed": 82502,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "rp_n2_terminal_admissible_obstacle_80003",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 80003,
+      "noise_seed": 82503,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "rp_n2_crossing_80004",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 80004,
+      "noise_seed": 82504,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "rp_n2_terminal_admissible_obstacle_80005",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 80005,
+      "noise_seed": 82505,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "rp_n2_crossing_80006",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 80006,
+      "noise_seed": 82506,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "rp_n2_terminal_admissible_obstacle_80007",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 80007,
+      "noise_seed": 82507,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "rp_n2_crossing_80008",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 80008,
+      "noise_seed": 82508,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "rp_n2_terminal_admissible_obstacle_80009",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 80009,
+      "noise_seed": 82509,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "rp_n4_rrs_intersection_80100",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 80100,
+      "noise_seed": 82600,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "rp_n4_obstacle_80101",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 80101,
+      "noise_seed": 82601,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "rp_n4_rrs_intersection_80102",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 80102,
+      "noise_seed": 82602,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "rp_n4_obstacle_80103",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 80103,
+      "noise_seed": 82603,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "rp_n4_rrs_intersection_80104",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 80104,
+      "noise_seed": 82604,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "rp_n4_obstacle_80105",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 80105,
+      "noise_seed": 82605,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "rp_n4_rrs_intersection_80106",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 80106,
+      "noise_seed": 82606,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "rp_n4_obstacle_80107",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 80107,
+      "noise_seed": 82607,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "rp_n4_rrs_intersection_80108",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 80108,
+      "noise_seed": 82608,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "rp_n4_obstacle_80109",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 80109,
+      "noise_seed": 82609,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "rp_n6_radial_intersection_80200",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 80200,
+      "noise_seed": 82700,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "rp_n6_radial_obstacle_80201",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 80201,
+      "noise_seed": 82701,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "rp_n6_radial_intersection_80202",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 80202,
+      "noise_seed": 82702,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "rp_n6_radial_obstacle_80203",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 80203,
+      "noise_seed": 82703,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "rp_n6_radial_intersection_80204",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 80204,
+      "noise_seed": 82704,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "rp_n6_radial_obstacle_80205",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 80205,
+      "noise_seed": 82705,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "rp_n6_radial_intersection_80206",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 80206,
+      "noise_seed": 82706,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "rp_n6_radial_obstacle_80207",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 80207,
+      "noise_seed": 82707,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "rp_n6_radial_intersection_80208",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 80208,
+      "noise_seed": 82708,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "rp_n6_radial_obstacle_80209",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 80209,
+      "noise_seed": 82709,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "rp_n8_radial_intersection_80300",
+      "agents": 8,
+      "family": "radial_intersection",
+      "scenario_seed": 80300,
+      "noise_seed": 82800,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "rp_n8_radial_obstacle_80301",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 80301,
+      "noise_seed": 82801,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "rp_n8_radial_intersection_80302",
+      "agents": 8,
+      "family": "radial_intersection",
+      "scenario_seed": 80302,
+      "noise_seed": 82802,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "rp_n8_radial_obstacle_80303",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 80303,
+      "noise_seed": 82803,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "rp_n8_radial_intersection_80304",
+      "agents": 8,
+      "family": "radial_intersection",
+      "scenario_seed": 80304,
+      "noise_seed": 82804,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "rp_n8_radial_obstacle_80305",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 80305,
+      "noise_seed": 82805,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "rp_n8_radial_intersection_80306",
+      "agents": 8,
+      "family": "radial_intersection",
+      "scenario_seed": 80306,
+      "noise_seed": 82806,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "rp_n8_radial_obstacle_80307",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 80307,
+      "noise_seed": 82807,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "rp_n8_radial_intersection_80308",
+      "agents": 8,
+      "family": "radial_intersection",
+      "scenario_seed": 80308,
+      "noise_seed": 82808,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "rp_n8_radial_obstacle_80309",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 80309,
+      "noise_seed": 82809,
+      "duration_seconds": 100.0
+    }
+  ],
+  "expected_rows": 200
+}

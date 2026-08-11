@@ -1,0 +1,53 @@
+{
+  "protocol": "wp2_replacement_required_v1",
+  "tier": "ablations",
+  "seed_domain": "replacement_ablation",
+  "status": "frozen_before_execution",
+  "frozen_date": "2026-08-06",
+  "scientific_question": "Does retained, state-action-aligned replacement enable completion of a staged mission whose initial certified plan ends at an intermediate hover, while also preserving a command at a later unavailable planning opportunity?",
+  "scenario_seeds": [85000, 85001, 85002, 85003, 85004, 85005, 85006, 85007],
+  "noise_seeds": [85500, 85501, 85502, 85503, 85504, 85505, 85506, 85507],
+  "agent_counts": [2, 2, 2, 2, 4, 4, 4, 4],
+  "sample_period_seconds": 0.02,
+  "uncertainty": {
+    "position_error_inf_m": 0.005,
+    "velocity_error_inf_mps": 0.01,
+    "process_acceleration_inf_mps2": 0.03
+  },
+  "controller": {
+    "initial_prefix_steps": 100,
+    "replacement_prefix_steps": 200,
+    "maximum_plan_steps": 400,
+    "maximum_execution_steps": 360,
+    "goal_release_step": 5,
+    "handoff_step": 25,
+    "later_unavailability_step": 60,
+    "expansion_quota_per_sample": 16,
+    "braking_gain": 3.0,
+    "terminal_guidance_slack_m": 0.02,
+    "goal_tolerance_m": 0.20
+  },
+  "arms": {
+    "retained_replacement": {
+      "install_candidate": true,
+      "carry_suffix_at_later_unavailability": true
+    },
+    "solve_dependent": {
+      "install_candidate": true,
+      "carry_suffix_at_later_unavailability": false
+    },
+    "retained_no_replacement": {
+      "install_candidate": false,
+      "carry_suffix_at_later_unavailability": true
+    }
+  },
+  "matching_rule": "retained_replacement and solve_dependent differ only in carry_suffix_at_later_unavailability; all arms share scenario, plant, initial plan, released goal, candidate construction, and event time.",
+  "interpretation_rules": [
+    "The initial plan must end outside the final-goal tolerance; otherwise the case is invalid.",
+    "The retained_replacement arm must install at least one exact aligned replacement for completion to count.",
+    "Loss of a certified command stops a run and is not relabeled as a collision.",
+    "The retained_no_replacement arm is a mechanism control showing whether the initial plan alone can complete the released mission.",
+    "No protected or holdout seed may be read for tuning, and no protected artifact may be written.",
+    "All construction failures and unfavorable outcomes remain in the denominator."
+  ]
+}

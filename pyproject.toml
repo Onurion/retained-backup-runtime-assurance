@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retained-backup-runtime-assurance"
+version = "1.0.0rc1"
+description = "Reproducibility package for retained-backup runtime assurance in sampled-data multi-robot systems"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.4"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+# The temporary and cache directories are kept inside the repository. On some
+# managed Windows hosts the user-wide %TEMP% tree and an inherited read-only
+# .pytest_cache both deny directory creation, which made every tmp_path test
+# error out for environmental reasons rather than code defects.
+addopts = "-q --basetemp=.pytest_tmp/base"
+cache_dir = ".pytest_tmp/cache"

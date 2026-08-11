@@ -1,0 +1,193 @@
+{
+  "protocol": "wp2_route_sensitivity_v1",
+  "design": "one factor at a time from the baseline contract",
+  "settings": [
+    {
+      "id": "baseline",
+      "factor": "baseline",
+      "label": "Contract as generated (0.25 m route clearance)",
+      "clearance": 0.25
+    },
+    {
+      "id": "clearance_legacy",
+      "factor": "clearance",
+      "label": "Legacy point-mass waypoints (vehicle radius omitted)",
+      "clearance": null
+    },
+    {
+      "id": "clearance_015",
+      "factor": "clearance",
+      "label": "Route clearance 0.15 m",
+      "clearance": 0.15
+    },
+    {
+      "id": "clearance_035",
+      "factor": "clearance",
+      "label": "Route clearance 0.35 m",
+      "clearance": 0.35
+    },
+    {
+      "id": "cohorts_singleton",
+      "factor": "cohorts",
+      "label": "All singleton cohorts (maximally sequential)",
+      "clearance": 0.25,
+      "cohorts": "singleton"
+    },
+    {
+      "id": "cohorts_single_team",
+      "factor": "cohorts",
+      "label": "One cohort containing the whole team (maximally simultaneous)",
+      "clearance": 0.25,
+      "cohorts": "single_team"
+    },
+    {
+      "id": "priority_reversed",
+      "factor": "priority",
+      "label": "Reversed engagement order",
+      "clearance": 0.25,
+      "priority": "reversed"
+    },
+    {
+      "id": "priority_uniform",
+      "factor": "priority",
+      "label": "Uniform zero start delay (staggering removed)",
+      "clearance": 0.25,
+      "priority": "uniform"
+    },
+    {
+      "id": "waypoints_coarse",
+      "factor": "waypoints",
+      "label": "Coarsened route: first waypoint per vehicle only",
+      "clearance": 0.25,
+      "waypoints": "coarse"
+    },
+    {
+      "id": "waypoints_direct",
+      "factor": "waypoints",
+      "label": "Route-free: only goals and the map are supplied",
+      "clearance": 0.25,
+      "waypoints": "direct"
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "rs_n4_obstacle_77400",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 77400,
+      "noise_seed": 77900,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "rs_n4_obstacle_77401",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 77401,
+      "noise_seed": 77901,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "rs_n4_obstacle_77402",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 77402,
+      "noise_seed": 77902,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "rs_n4_obstacle_77403",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 77403,
+      "noise_seed": 77903,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "rs_n4_obstacle_77404",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 77404,
+      "noise_seed": 77904,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "rs_n6_radial_obstacle_77410",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 77410,
+      "noise_seed": 77910,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "rs_n6_radial_obstacle_77411",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 77411,
+      "noise_seed": 77911,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "rs_n6_radial_obstacle_77412",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 77412,
+      "noise_seed": 77912,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "rs_n6_radial_obstacle_77413",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 77413,
+      "noise_seed": 77913,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "rs_n6_radial_obstacle_77414",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 77414,
+      "noise_seed": 77914,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "rs_n8_radial_obstacle_77420",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 77420,
+      "noise_seed": 77920,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "rs_n8_radial_obstacle_77421",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 77421,
+      "noise_seed": 77921,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "rs_n8_radial_obstacle_77422",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 77422,
+      "noise_seed": 77922,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "rs_n8_radial_obstacle_77423",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 77423,
+      "noise_seed": 77923,
+      "duration_seconds": 100.0
+    }
+  ],
+  "expected_rows": 113,
+  "denominator_policy": "Every attempted contract is recorded with its admission outcome. A setting that cannot produce an admissible contract is reported as such; it is not replaced by one that can.",
+  "interpretation_rules": [
+    "If progress depends strongly on the contract, state the supported route class explicitly rather than hiding the dependence.",
+    "A setting that degrades performance is reported, not dropped.",
+    "The route-free setting is a stress test, not a claim that the architecture is route-free."
+  ]
+}

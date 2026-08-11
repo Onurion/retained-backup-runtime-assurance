@@ -1,0 +1,129 @@
+{
+  "protocol": "wp2_independent_stop_fairness_v1",
+  "diagnosis": {
+    "filter_respects_rate_box": "_dynamic_bounds returns previous +/- rate*T intersected with the magnitude box, and the emergency path projects through project_action against the same previous command.",
+    "executed_commands_respect_rate_box": "Over the surviving prefix of a failing case, zero applied-command steps exceed the rate box and the largest observed step is exactly 1.0000 of the allowance.",
+    "not_compute_starvation": "The failure reproduces identically with an effectively unbounded planning budget, with the same clearance value.",
+    "originating_path": "Neither the terminal-hover path nor the emergency fallback is active at the failure. The observed overshoot is about 2.6 times the single-step allowance, consistent with an action that is rate-feasible with respect to the predicted next command rather than the command being applied now.",
+    "characterisation": "A baseline-construction defect in how the reactive filter is composed with the one-command admission plan, not evidence that slew-feasible independent stopping is impossible. It occurs before execution, so it never produces an unsafe or actuation-infeasible trajectory.",
+    "repair_blocked_because": "The composition lives inside simulate_multi_uav, and src/ma_isrl is frozen because the protected campaign binds its implementation identity to the SHA-256 of that directory."
+  },
+  "arms": {
+    "D0": {
+      "label": "Independent stopping, deployed 20 ms budget (as in the campaigns)",
+      "family": "baseline",
+      "qp_deadline_ms": 20.0
+    },
+    "D0_UNBOUNDED": {
+      "label": "Independent stopping, unbounded planning budget (fair variant)",
+      "family": "baseline",
+      "qp_deadline_ms": 1000000.0
+    },
+    "P": {
+      "label": "Proposed retained-backup architecture (determinism control)",
+      "family": "proposed",
+      "qp_deadline_ms": 20.0
+    }
+  },
+  "repeats": 3,
+  "cases": [
+    {
+      "case_id": "is_n4_rrs_intersection_77300",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 77300,
+      "noise_seed": 77800,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "is_n4_obstacle_77301",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 77301,
+      "noise_seed": 77801,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "is_n4_rrs_intersection_77302",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 77302,
+      "noise_seed": 77802,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "is_n4_obstacle_77303",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 77303,
+      "noise_seed": 77803,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "is_n6_radial_intersection_77310",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 77310,
+      "noise_seed": 77810,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "is_n6_radial_obstacle_77311",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 77311,
+      "noise_seed": 77811,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "is_n6_radial_intersection_77312",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 77312,
+      "noise_seed": 77812,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "is_n6_radial_obstacle_77313",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 77313,
+      "noise_seed": 77813,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "is_n8_radial_intersection_77320",
+      "agents": 8,
+      "family": "radial_intersection",
+      "scenario_seed": 77320,
+      "noise_seed": 77820,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "is_n8_radial_obstacle_77321",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 77321,
+      "noise_seed": 77821,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "is_n8_radial_intersection_77322",
+      "agents": 8,
+      "family": "radial_intersection",
+      "scenario_seed": 77322,
+      "noise_seed": 77822,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "is_n8_radial_obstacle_77323",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 77323,
+      "noise_seed": 77823,
+      "duration_seconds": 100.0
+    }
+  ],
+  "expected_rows": 108,
+  "why_repeats": "The deployed D0 configuration derives its planning budget from a measured solve time, so its behaviour can depend on wall-clock jitter. Repeating every run measures that instead of assuming it away, and P at the same budget acts as a control."
+}

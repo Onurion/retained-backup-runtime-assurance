@@ -1,0 +1,165 @@
+{
+  "protocol": "wp2_team_size_scaling_v1",
+  "team_sizes": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    16
+  ],
+  "replicates_per_size": 2,
+  "cases": [
+    {
+      "case_id": "sc_n2_crossing_76000",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 76000,
+      "noise_seed": 76500,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "sc_n2_terminal_admissible_obstacle_76001",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 76001,
+      "noise_seed": 76501,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "sc_n4_rrs_intersection_76010",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 76010,
+      "noise_seed": 76510,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "sc_n4_obstacle_76011",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 76011,
+      "noise_seed": 76511,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "sc_n6_radial_intersection_76020",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 76020,
+      "noise_seed": 76520,
+      "duration_seconds": 60.0
+    },
+    {
+      "case_id": "sc_n6_radial_obstacle_76021",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 76021,
+      "noise_seed": 76521,
+      "duration_seconds": 60.0
+    },
+    {
+      "case_id": "sc_n8_radial_intersection_76030",
+      "agents": 8,
+      "family": "radial_intersection",
+      "scenario_seed": 76030,
+      "noise_seed": 76530,
+      "duration_seconds": 60.0
+    },
+    {
+      "case_id": "sc_n8_radial_obstacle_76031",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 76031,
+      "noise_seed": 76531,
+      "duration_seconds": 60.0
+    },
+    {
+      "case_id": "sc_n10_radial_intersection_76040",
+      "agents": 10,
+      "family": "radial_intersection",
+      "scenario_seed": 76040,
+      "noise_seed": 76540,
+      "duration_seconds": 60.0
+    },
+    {
+      "case_id": "sc_n10_radial_obstacle_76041",
+      "agents": 10,
+      "family": "radial_obstacle",
+      "scenario_seed": 76041,
+      "noise_seed": 76541,
+      "duration_seconds": 60.0
+    },
+    {
+      "case_id": "sc_n12_radial_intersection_76050",
+      "agents": 12,
+      "family": "radial_intersection",
+      "scenario_seed": 76050,
+      "noise_seed": 76550,
+      "duration_seconds": 60.0
+    },
+    {
+      "case_id": "sc_n12_radial_obstacle_76051",
+      "agents": 12,
+      "family": "radial_obstacle",
+      "scenario_seed": 76051,
+      "noise_seed": 76551,
+      "duration_seconds": 60.0
+    },
+    {
+      "case_id": "sc_n16_radial_intersection_76060",
+      "agents": 16,
+      "family": "radial_intersection",
+      "scenario_seed": 76060,
+      "noise_seed": 76560,
+      "duration_seconds": 60.0
+    },
+    {
+      "case_id": "sc_n16_radial_obstacle_76061",
+      "agents": 16,
+      "family": "radial_obstacle",
+      "scenario_seed": 76061,
+      "noise_seed": 76561,
+      "duration_seconds": 60.0
+    }
+  ],
+  "analytic_work_model": {
+    "2": {
+      "per_expansion_pairwise_entries": 4,
+      "certification_pairwise_checks_per_100_steps": 100,
+      "retained_planner_state_bytes": 86544
+    },
+    "4": {
+      "per_expansion_pairwise_entries": 16,
+      "certification_pairwise_checks_per_100_steps": 600,
+      "retained_planner_state_bytes": 173088
+    },
+    "6": {
+      "per_expansion_pairwise_entries": 36,
+      "certification_pairwise_checks_per_100_steps": 1500,
+      "retained_planner_state_bytes": 259632
+    },
+    "8": {
+      "per_expansion_pairwise_entries": 64,
+      "certification_pairwise_checks_per_100_steps": 2800,
+      "retained_planner_state_bytes": 346176
+    },
+    "10": {
+      "per_expansion_pairwise_entries": 100,
+      "certification_pairwise_checks_per_100_steps": 4500,
+      "retained_planner_state_bytes": 432720
+    },
+    "12": {
+      "per_expansion_pairwise_entries": 144,
+      "certification_pairwise_checks_per_100_steps": 6600,
+      "retained_planner_state_bytes": 519264
+    },
+    "16": {
+      "per_expansion_pairwise_entries": 256,
+      "certification_pairwise_checks_per_100_steps": 12000,
+      "retained_planner_state_bytes": 692352
+    }
+  },
+  "claim_policy": "Scalability is not claimed merely because the code runs. Only the measured operating envelope is described, and mission success is reported per team size without extrapolation."
+}

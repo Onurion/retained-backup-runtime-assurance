@@ -1,0 +1,211 @@
+{
+  "protocol": "wp2_safety_manuscript_protected_v1",
+  "frozen_date": "2026-07-29",
+  "protected_seed_range": [60000, 64999],
+  "protected_seeds_accessed": false,
+  "execution_requires_external_authorization": true,
+  "configuration_status": "frozen_pending_human_signoff",
+  "implementation_sha256": "513bfc9f51361815f70fbb656611e0e7425258a181529c595d44e31e89a005b3",
+  "hardware_record_sha256": "a280a4ea8e85f6d6ff85ffae20c210493b81542db8153ec654dd9cc5e2108bc5",
+  "sample_period_seconds": 0.02,
+  "control_deadline_ms": 20.0,
+  "terminal_construction_slack_m": 0.02,
+  "coordinated_terminal_guidance_slack_m": 0.02,
+  "uncertainty": {
+    "position_error_inf_m": 0.005,
+    "velocity_error_inf_mps": 0.01,
+    "process_acceleration_inf_mps2": 0.03
+  },
+  "controller": {
+    "mission_prefix_steps": 25,
+    "mission_prefix_seconds": 0.5,
+    "handoff_lead_steps": 25,
+    "maximum_plan_steps": 300,
+    "expansion_quota_per_sample": 16,
+    "measurement_suffix_tube_reset_enabled": true,
+    "terminal_guidance_slack_m": 0.02,
+    "route_center_clearance_m": 0.25
+  },
+  "primary_conditions": [
+    {"id": "P", "kind": "complete_v6_hybrid", "scope": "all_cases"},
+    {"id": "N", "kind": "nominal_without_safety", "scope": "all_cases"},
+    {"id": "D0", "kind": "independent_one_command_stopping_backup", "scope": "all_cases"},
+    {"id": "L_DR", "kind": "equal_responsibility_hocbf", "scope": "all_cases"},
+    {"id": "L_CE", "kind": "feasibility_gated_circulation_embedded_hocbf", "scope": "all_cases"}
+  ],
+  "condition_aliases": [
+    {"id": "A_PREFIX", "identical_to": "D0", "reason": "Both remove the coordinated prefix and retain independent stopping; duplicate execution is prohibited."},
+    {"id": "A_Q16", "identical_to": "P", "reason": "The primary proposed method uses the 16-expansion quota."},
+    {"id": "A_U10", "identical_to": "P", "reason": "The primary proposed method uses the 1.0x uncertainty bounds."}
+  ],
+  "randomized_blocks": [
+    {"agents": 2, "scenario_seed_start": 60000, "scenario_seed_end": 60049, "noise_seed_offset": 1000, "families_by_parity": ["crossing", "terminal_admissible_obstacle"], "duration_seconds": 35.0},
+    {"agents": 4, "scenario_seed_start": 60100, "scenario_seed_end": 60149, "noise_seed_offset": 1000, "families_by_parity": ["rrs_intersection", "obstacle"], "duration_seconds": 50.0},
+    {"agents": 6, "scenario_seed_start": 60200, "scenario_seed_end": 60249, "noise_seed_offset": 1000, "families_by_parity": ["radial_intersection", "radial_obstacle"], "duration_seconds": 75.0},
+    {"agents": 8, "scenario_seed_start": 60300, "scenario_seed_end": 60349, "noise_seed_offset": 1000, "families_by_parity": ["radial_intersection", "radial_obstacle"], "duration_seconds": 100.0}
+  ],
+  "fixed_cases": [
+    {"id": "f_two_crossing_61400", "name": "two_crossing", "agents": 2, "scenario_seed": null, "noise_seed": 61400, "duration_seconds": 35.0},
+    {"id": "f_two_terminal_obstacle_61401", "name": "two_terminal_obstacle", "agents": 2, "scenario_seed": null, "noise_seed": 61401, "duration_seconds": 35.0},
+    {"id": "f_two_symmetric_61402", "name": "two_symmetric", "agents": 2, "scenario_seed": null, "noise_seed": 61402, "duration_seconds": 35.0},
+    {"id": "f_two_bottleneck_61403", "name": "two_bottleneck", "agents": 2, "scenario_seed": null, "noise_seed": 61403, "duration_seconds": 35.0},
+    {"id": "f_four_intersection_61404", "name": "four_intersection", "agents": 4, "scenario_seed": null, "noise_seed": 61404, "duration_seconds": 50.0},
+    {"id": "f_four_obstacle_61405", "name": "four_obstacle", "agents": 4, "scenario_seed": null, "noise_seed": 61405, "duration_seconds": 50.0},
+    {"id": "f_four_terminal_dense_61406", "name": "four_terminal_dense", "agents": 4, "scenario_seed": null, "noise_seed": 61406, "duration_seconds": 50.0},
+    {"id": "f_six_radial_intersection_61407", "name": "six_radial_intersection", "agents": 6, "scenario_seed": 60400, "noise_seed": 61407, "duration_seconds": 75.0},
+    {"id": "f_six_radial_obstacle_61408", "name": "six_radial_obstacle", "agents": 6, "scenario_seed": 60401, "noise_seed": 61408, "duration_seconds": 75.0},
+    {"id": "f_eight_radial_intersection_61409", "name": "eight_radial_intersection", "agents": 8, "scenario_seed": 60402, "noise_seed": 61409, "duration_seconds": 100.0},
+    {"id": "f_eight_radial_obstacle_61410", "name": "eight_radial_obstacle", "agents": 8, "scenario_seed": 60403, "noise_seed": 61410, "duration_seconds": 100.0}
+  ],
+  "ablations": [
+    {
+      "id": "A_RESET",
+      "kind": "proposed_without_measurement_suffix_reset",
+      "uncertainty_scale": 1.0,
+      "randomized_selectors": [
+        {"agents": 2, "scenario_seed_start": 60001, "scenario_seed_end": 60019, "step": 2},
+        {"agents": 4, "scenario_seed_start": 60101, "scenario_seed_end": 60109, "step": 2}
+      ],
+      "fixed_case_ids": ["f_two_terminal_obstacle_61401"],
+      "expected_rows": 16
+    },
+    {
+      "id": "A_ROUTE",
+      "kind": "proposed_with_legacy_point_mass_obstacle_routes",
+      "uncertainty_scale": 1.0,
+      "randomized_selectors": [
+        {"agents": 2, "scenario_seed_start": 60001, "scenario_seed_end": 60049, "step": 2},
+        {"agents": 4, "scenario_seed_start": 60101, "scenario_seed_end": 60149, "step": 2}
+      ],
+      "fixed_case_ids": ["f_four_obstacle_61405"],
+      "expected_rows": 51
+    },
+    {
+      "id": "A_SYNC",
+      "kind": "synchronous_full_horizon_coordinated_planning",
+      "uncertainty_scale": 1.0,
+      "case_ids": [
+        "r_n2_crossing_60000", "r_n2_terminal_admissible_obstacle_60001", "f_two_terminal_obstacle_61401",
+        "r_n4_rrs_intersection_60100", "r_n4_obstacle_60101", "f_four_obstacle_61405",
+        "r_n6_radial_intersection_60200", "r_n6_radial_obstacle_60201", "f_six_radial_obstacle_61408",
+        "r_n8_radial_intersection_60300", "r_n8_radial_obstacle_60301", "f_eight_radial_obstacle_61410"
+      ],
+      "per_sample_timeout_ms": 20.0,
+      "expected_rows": 12
+    },
+    {
+      "id": "A_Q8",
+      "kind": "proposed_with_8_expansions_per_sample",
+      "uncertainty_scale": 1.0,
+      "randomized_selectors": [
+        {"agents": 6, "scenario_seed_start": 60200, "scenario_seed_end": 60209, "step": 1},
+        {"agents": 8, "scenario_seed_start": 60300, "scenario_seed_end": 60309, "step": 1}
+      ],
+      "fixed_case_ids": [],
+      "expected_rows": 20
+    },
+    {
+      "id": "A_Q32",
+      "kind": "proposed_with_32_expansions_per_sample",
+      "uncertainty_scale": 1.0,
+      "randomized_selectors": [
+        {"agents": 6, "scenario_seed_start": 60200, "scenario_seed_end": 60209, "step": 1},
+        {"agents": 8, "scenario_seed_start": 60300, "scenario_seed_end": 60309, "step": 1}
+      ],
+      "fixed_case_ids": [],
+      "expected_rows": 20
+    },
+    {
+      "id": "A_U05",
+      "kind": "proposed_with_half_uncertainty",
+      "uncertainty_scale": 0.5,
+      "randomized_selectors": [
+        {"agents": 2, "scenario_seed_start": 60000, "scenario_seed_end": 60004, "step": 1},
+        {"agents": 4, "scenario_seed_start": 60100, "scenario_seed_end": 60104, "step": 1},
+        {"agents": 6, "scenario_seed_start": 60200, "scenario_seed_end": 60204, "step": 1},
+        {"agents": 8, "scenario_seed_start": 60300, "scenario_seed_end": 60304, "step": 1}
+      ],
+      "fixed_case_ids": [],
+      "expected_rows": 20
+    },
+    {
+      "id": "A_U15",
+      "kind": "proposed_with_one_and_half_uncertainty",
+      "uncertainty_scale": 1.5,
+      "randomized_selectors": [
+        {"agents": 2, "scenario_seed_start": 60000, "scenario_seed_end": 60004, "step": 1},
+        {"agents": 4, "scenario_seed_start": 60100, "scenario_seed_end": 60104, "step": 1},
+        {"agents": 6, "scenario_seed_start": 60200, "scenario_seed_end": 60204, "step": 1},
+        {"agents": 8, "scenario_seed_start": 60300, "scenario_seed_end": 60304, "step": 1}
+      ],
+      "fixed_case_ids": [],
+      "expected_rows": 20
+    }
+  ],
+  "expected_counts": {
+    "randomized_cases": 200,
+    "fixed_cases": 11,
+    "total_cases": 211,
+    "primary_rows": 1055,
+    "ablation_rows": 159,
+    "executed_rows": 1214,
+    "aliased_rows_not_executed": 251
+  },
+  "proposed_hard_rules": {
+    "true_pairwise_violation_count": 0,
+    "true_obstacle_violation_count": 0,
+    "fallback_count": 0,
+    "uncertified_action_count": 0,
+    "deadline_miss_count": 0,
+    "backup_availability_fraction": 1.0,
+    "goal_success_fraction": 1.0,
+    "waypoint_success_fraction": 1.0,
+    "deadlock_count": 0,
+    "maximum_action_limit_ratio": 1.000000000001,
+    "maximum_slew_ratio": 1.000000000001,
+    "maximum_case_p99_control_ms_exclusive": 20.0,
+    "maximum_case_max_control_ms_exclusive": 20.0,
+    "minimum_prefix_reuse_fraction_exclusive": 0.0,
+    "maximum_incremental_expansions_per_sample": 16
+  },
+  "mechanism_rules": [
+    "P must pass every hard rule in every primary case.",
+    "At least one matched randomized six/eight-UAV D0 deadlock or goal failure must be repaired by P.",
+    "Baseline and ablation failures are descriptive and are never removed or rerun."
+  ],
+  "preflight_rules": {
+    "primary_uncertainty_scale": 1.0,
+    "all_primary_cases_must_pass_before_rollouts": true,
+    "sensitivity_preflight_rejections_are_reported_not_replaced": true,
+    "route_geometry_contract_validated": true
+  },
+  "stop_rules": {
+    "stop_before_rollouts_after_any_primary_preflight_rejection": true,
+    "stop_immediately_after_p_exception": true,
+    "stop_immediately_after_p_safety_fallback_backup_timing_or_quota_failure": true,
+    "continue_after_p_liveness_failure_for_failure_characterization": true,
+    "never_remove_replace_rerun_or_shorten_a_case": true,
+    "never_tune_after_first_protected_rollout": true
+  },
+  "statistics": {
+    "confidence_level": 0.95,
+    "binomial_interval": "exact_clopper_pearson",
+    "paired_binary_effect": "paired_risk_difference_with_percentile_bootstrap",
+    "paired_continuous_effect": "median_paired_difference_with_percentile_bootstrap",
+    "paired_nonparametric_test": "two_sided_wilcoxon_signed_rank",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20260729,
+    "multiplicity_adjustment": "holm",
+    "familywise_alpha": 0.05,
+    "mandatory_strata": ["condition", "team_size", "scenario_family"],
+    "zero_event_denominator": "control_samples_and_cases_reported_separately"
+  },
+  "output_contract": {
+    "atomic_checkpoint_after_every_preflight_and_row": true,
+    "save_raw_rows": true,
+    "save_planner_attempt_telemetry": true,
+    "save_environment_snapshot": true,
+    "save_configuration_and_implementation_hashes": true,
+    "preserve_partial_failed_campaign": true
+  }
+}

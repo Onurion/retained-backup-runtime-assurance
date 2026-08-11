@@ -1,0 +1,3242 @@
+[
+  {
+    "step": 0,
+    "time_s": 0.0,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.945721560309166,
+    "remaining_transit_steps": 129,
+    "candidate_expansions": 0
+  },
+  {
+    "step": 1,
+    "time_s": 0.02,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.9460105476079055,
+    "remaining_transit_steps": 128,
+    "candidate_expansions": 0
+  },
+  {
+    "step": 2,
+    "time_s": 0.04,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.946190011342664,
+    "remaining_transit_steps": 127,
+    "candidate_expansions": 0
+  },
+  {
+    "step": 3,
+    "time_s": 0.06,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.9461980268050847,
+    "remaining_transit_steps": 126,
+    "candidate_expansions": 0
+  },
+  {
+    "step": 4,
+    "time_s": 0.08,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.945972941252779,
+    "remaining_transit_steps": 125,
+    "candidate_expansions": 0
+  },
+  {
+    "step": 5,
+    "time_s": 0.1,
+    "event": "candidate_construction",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.9454533727091663,
+    "remaining_transit_steps": 124,
+    "candidate_expansions": 16
+  },
+  {
+    "step": 6,
+    "time_s": 0.12,
+    "event": "candidate_construction",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.944578208768784,
+    "remaining_transit_steps": 123,
+    "candidate_expansions": 32
+  },
+  {
+    "step": 7,
+    "time_s": 0.14,
+    "event": "candidate_construction",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.9433012534918577,
+    "remaining_transit_steps": 122,
+    "candidate_expansions": 48
+  },
+  {
+    "step": 8,
+    "time_s": 0.16,
+    "event": "candidate_construction",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.9416156815168866,
+    "remaining_transit_steps": 121,
+    "candidate_expansions": 64
+  },
+  {
+    "step": 9,
+    "time_s": 0.18,
+    "event": "candidate_construction",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.9395389703551618,
+    "remaining_transit_steps": 120,
+    "candidate_expansions": 80
+  },
+  {
+    "step": 10,
+    "time_s": 0.2,
+    "event": "candidate_construction",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.9370880626002838,
+    "remaining_transit_steps": 119,
+    "candidate_expansions": 96
+  },
+  {
+    "step": 11,
+    "time_s": 0.22,
+    "event": "candidate_construction",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.9342793800163354,
+    "remaining_transit_steps": 118,
+    "candidate_expansions": 112
+  },
+  {
+    "step": 12,
+    "time_s": 0.24,
+    "event": "candidate_construction",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.931128837289414,
+    "remaining_transit_steps": 117,
+    "candidate_expansions": 128
+  },
+  {
+    "step": 13,
+    "time_s": 0.26,
+    "event": "candidate_construction",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.9276518554499695,
+    "remaining_transit_steps": 116,
+    "candidate_expansions": 144
+  },
+  {
+    "step": 14,
+    "time_s": 0.28,
+    "event": "candidate_construction",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.9238633749732057,
+    "remaining_transit_steps": 115,
+    "candidate_expansions": 160
+  },
+  {
+    "step": 15,
+    "time_s": 0.3,
+    "event": "candidate_construction",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.91977786856469,
+    "remaining_transit_steps": 114,
+    "candidate_expansions": 176
+  },
+  {
+    "step": 16,
+    "time_s": 0.32,
+    "event": "candidate_construction",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.9154093536381493,
+    "remaining_transit_steps": 113,
+    "candidate_expansions": 192
+  },
+  {
+    "step": 17,
+    "time_s": 0.34,
+    "event": "candidate_construction",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.910771404492293,
+    "remaining_transit_steps": 112,
+    "candidate_expansions": 208
+  },
+  {
+    "step": 18,
+    "time_s": 0.36,
+    "event": "candidate_construction",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.905877164193369,
+    "remaining_transit_steps": 111,
+    "candidate_expansions": 224
+  },
+  {
+    "step": 19,
+    "time_s": 0.38,
+    "event": "candidate_construction",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.900739356170016,
+    "remaining_transit_steps": 110,
+    "candidate_expansions": 240
+  },
+  {
+    "step": 20,
+    "time_s": 0.4,
+    "event": "candidate_construction",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.8953702955268352,
+    "remaining_transit_steps": 109,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 21,
+    "time_s": 0.42,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.8897819000829896,
+    "remaining_transit_steps": 108,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 22,
+    "time_s": 0.44,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.8839857011419796,
+    "remaining_transit_steps": 107,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 23,
+    "time_s": 0.46,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.877992853998653,
+    "remaining_transit_steps": 106,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 24,
+    "time_s": 0.48,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.871814148189343,
+    "remaining_transit_steps": 105,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 25,
+    "time_s": 0.5,
+    "event": "valid_replacement_withheld",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.8654600174909395,
+    "remaining_transit_steps": 104,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 26,
+    "time_s": 0.52,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.858940549674547,
+    "remaining_transit_steps": 103,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 27,
+    "time_s": 0.54,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.852265496019296,
+    "remaining_transit_steps": 102,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 28,
+    "time_s": 0.56,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.8454442805917237,
+    "remaining_transit_steps": 101,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 29,
+    "time_s": 0.58,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.8384860092960578,
+    "remaining_transit_steps": 100,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 30,
+    "time_s": 0.6,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.8313994787006056,
+    "remaining_transit_steps": 99,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 31,
+    "time_s": 0.62,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.824193184645341,
+    "remaining_transit_steps": 98,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 32,
+    "time_s": 0.64,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.8168753306356913,
+    "remaining_transit_steps": 97,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 33,
+    "time_s": 0.66,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.8094538360273984,
+    "remaining_transit_steps": 96,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 34,
+    "time_s": 0.68,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.8019363440072373,
+    "remaining_transit_steps": 95,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 35,
+    "time_s": 0.7000000000000001,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.7943302293742773,
+    "remaining_transit_steps": 94,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 36,
+    "time_s": 0.72,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.7866426061262595,
+    "remaining_transit_steps": 93,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 37,
+    "time_s": 0.74,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.7788803348555753,
+    "remaining_transit_steps": 92,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 38,
+    "time_s": 0.76,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.7710500299592313,
+    "remaining_transit_steps": 91,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 39,
+    "time_s": 0.78,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.7631580666671,
+    "remaining_transit_steps": 90,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 40,
+    "time_s": 0.8,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.7552105878926447,
+    "remaining_transit_steps": 89,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 41,
+    "time_s": 0.8200000000000001,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.7472135109102465,
+    "remaining_transit_steps": 88,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 42,
+    "time_s": 0.84,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.739172533863137,
+    "remaining_transit_steps": 87,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 43,
+    "time_s": 0.86,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.7310931421058915,
+    "remaining_transit_steps": 86,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 44,
+    "time_s": 0.88,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.7229806143853152,
+    "remaining_transit_steps": 85,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 45,
+    "time_s": 0.9,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.7148400288635117,
+    "remaining_transit_steps": 84,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 46,
+    "time_s": 0.92,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.7066762689867963,
+    "remaining_transit_steps": 83,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 47,
+    "time_s": 0.9400000000000001,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.6984940292040824,
+    "remaining_transit_steps": 82,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 48,
+    "time_s": 0.96,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.6902978205382544,
+    "remaining_transit_steps": 81,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 49,
+    "time_s": 0.98,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.6820919760139854,
+    "remaining_transit_steps": 80,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 50,
+    "time_s": 1.0,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.6738806559453803,
+    "remaining_transit_steps": 79,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 51,
+    "time_s": 1.02,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.6656678530867315,
+    "remaining_transit_steps": 78,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 52,
+    "time_s": 1.04,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.6574573976496363,
+    "remaining_transit_steps": 77,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 53,
+    "time_s": 1.06,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.6492529621896272,
+    "remaining_transit_steps": 76,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 54,
+    "time_s": 1.08,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.641058066365405,
+    "remaining_transit_steps": 75,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 55,
+    "time_s": 1.1,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.632876081573698,
+    "remaining_transit_steps": 74,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 56,
+    "time_s": 1.12,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.6247102354627105,
+    "remaining_transit_steps": 73,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 57,
+    "time_s": 1.1400000000000001,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.6165636163270394,
+    "remaining_transit_steps": 72,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 58,
+    "time_s": 1.16,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.6084391773869013,
+    "remaining_transit_steps": 71,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 59,
+    "time_s": 1.18,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.6003397409544218,
+    "remaining_transit_steps": 70,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 60,
+    "time_s": 1.2,
+    "event": "later_unavailability_absorbed",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.5922680024897007,
+    "remaining_transit_steps": 69,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 61,
+    "time_s": 1.22,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.5842265345492934,
+    "remaining_transit_steps": 68,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 62,
+    "time_s": 1.24,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.57621779062969,
+    "remaining_transit_steps": 67,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 63,
+    "time_s": 1.26,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.56824410890833,
+    "remaining_transit_steps": 66,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 64,
+    "time_s": 1.28,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.5603077158846133,
+    "remaining_transit_steps": 65,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 65,
+    "time_s": 1.3,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.5524107299233325,
+    "remaining_transit_steps": 64,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 66,
+    "time_s": 1.32,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.5445551647028823,
+    "remaining_transit_steps": 63,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 67,
+    "time_s": 1.34,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.5367429325705606,
+    "remaining_transit_steps": 62,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 68,
+    "time_s": 1.36,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.5289758478072177,
+    "remaining_transit_steps": 61,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 69,
+    "time_s": 1.3800000000000001,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.5212556298034623,
+    "remaining_transit_steps": 60,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 70,
+    "time_s": 1.4000000000000001,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.513583906149574,
+    "remaining_transit_steps": 59,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 71,
+    "time_s": 1.42,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.5059622156412424,
+    "remaining_transit_steps": 58,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 72,
+    "time_s": 1.44,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.4983920112031917,
+    "remaining_transit_steps": 57,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 73,
+    "time_s": 1.46,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.4908746627326965,
+    "remaining_transit_steps": 56,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 74,
+    "time_s": 1.48,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.4834114598649704,
+    "remaining_transit_steps": 55,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 75,
+    "time_s": 1.5,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.4760036146623436,
+    "remaining_transit_steps": 54,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 76,
+    "time_s": 1.52,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.4686522642291147,
+    "remaining_transit_steps": 53,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 77,
+    "time_s": 1.54,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.461358473253915,
+    "remaining_transit_steps": 52,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 78,
+    "time_s": 1.56,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.454123236481375,
+    "remaining_transit_steps": 51,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 79,
+    "time_s": 1.58,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.4469474811148615,
+    "remaining_transit_steps": 50,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 80,
+    "time_s": 1.6,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.4398320691519855,
+    "remaining_transit_steps": 49,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 81,
+    "time_s": 1.62,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.432777799654568,
+    "remaining_transit_steps": 48,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 82,
+    "time_s": 1.6400000000000001,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.425785410954697,
+    "remaining_transit_steps": 47,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 83,
+    "time_s": 1.6600000000000001,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.4188555827984737,
+    "remaining_transit_steps": 46,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 84,
+    "time_s": 1.68,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.411988938429018,
+    "remaining_transit_steps": 45,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 85,
+    "time_s": 1.7,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.40518604661025,
+    "remaining_transit_steps": 44,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 86,
+    "time_s": 1.72,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.3984474235929487,
+    "remaining_transit_steps": 43,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 87,
+    "time_s": 1.74,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.391773535024541,
+    "remaining_transit_steps": 42,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 88,
+    "time_s": 1.76,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.385164797804046,
+    "remaining_transit_steps": 41,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 89,
+    "time_s": 1.78,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.378621581883563,
+    "remaining_transit_steps": 40,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 90,
+    "time_s": 1.8,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.3721442120176643,
+    "remaining_transit_steps": 39,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 91,
+    "time_s": 1.82,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.3657329694620195,
+    "remaining_transit_steps": 38,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 92,
+    "time_s": 1.84,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.3593880936225413,
+    "remaining_transit_steps": 37,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 93,
+    "time_s": 1.86,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.353109783656331,
+    "remaining_transit_steps": 36,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 94,
+    "time_s": 1.8800000000000001,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.3468982000256404,
+    "remaining_transit_steps": 35,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 95,
+    "time_s": 1.9000000000000001,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.3407534660060803,
+    "remaining_transit_steps": 34,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 96,
+    "time_s": 1.92,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.3346756691502324,
+    "remaining_transit_steps": 33,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 97,
+    "time_s": 1.94,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.328664862707832,
+    "remaining_transit_steps": 32,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 98,
+    "time_s": 1.96,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.322721067003632,
+    "remaining_transit_steps": 31,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 99,
+    "time_s": 1.98,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.316844270774059,
+    "remaining_transit_steps": 30,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 100,
+    "time_s": 2.0,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.311065539160516,
+    "remaining_transit_steps": 29,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 101,
+    "time_s": 2.02,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.305446846572754,
+    "remaining_transit_steps": 28,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 102,
+    "time_s": 2.04,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.3000498947715604,
+    "remaining_transit_steps": 27,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 103,
+    "time_s": 2.06,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2949359406338337,
+    "remaining_transit_steps": 26,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 104,
+    "time_s": 2.08,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.290126108741123,
+    "remaining_transit_steps": 25,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 105,
+    "time_s": 2.1,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.285602313211268,
+    "remaining_transit_steps": 24,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 106,
+    "time_s": 2.12,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2813475437143182,
+    "remaining_transit_steps": 23,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 107,
+    "time_s": 2.14,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2773458015102674,
+    "remaining_transit_steps": 22,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 108,
+    "time_s": 2.16,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.273582039290575,
+    "remaining_transit_steps": 21,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 109,
+    "time_s": 2.18,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2700421045972905,
+    "remaining_transit_steps": 20,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 110,
+    "time_s": 2.2,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.266712686606987,
+    "remaining_transit_steps": 19,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 111,
+    "time_s": 2.22,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.263581266079432,
+    "remaining_transit_steps": 18,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 112,
+    "time_s": 2.24,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2606360682827713,
+    "remaining_transit_steps": 17,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 113,
+    "time_s": 2.2600000000000002,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2578660187182193,
+    "remaining_transit_steps": 16,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 114,
+    "time_s": 2.2800000000000002,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2552607014777717,
+    "remaining_transit_steps": 15,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 115,
+    "time_s": 2.3000000000000003,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.252810320078356,
+    "remaining_transit_steps": 14,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 116,
+    "time_s": 2.32,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.250505660625143,
+    "remaining_transit_steps": 13,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 117,
+    "time_s": 2.34,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2483380571655123,
+    "remaining_transit_steps": 12,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 118,
+    "time_s": 2.36,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2462993591033906,
+    "remaining_transit_steps": 11,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 119,
+    "time_s": 2.38,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2443819005514327,
+    "remaining_transit_steps": 10,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 120,
+    "time_s": 2.4,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2425784715058055,
+    "remaining_transit_steps": 9,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 121,
+    "time_s": 2.42,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2408822907351866,
+    "remaining_transit_steps": 8,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 122,
+    "time_s": 2.44,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.239286980282032,
+    "remaining_transit_steps": 7,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 123,
+    "time_s": 2.46,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2377865414802285,
+    "remaining_transit_steps": 6,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 124,
+    "time_s": 2.48,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.236375332398966,
+    "remaining_transit_steps": 5,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 125,
+    "time_s": 2.5,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.235048046627996,
+    "remaining_transit_steps": 4,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 126,
+    "time_s": 2.52,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2337996933245194,
+    "remaining_transit_steps": 3,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 127,
+    "time_s": 2.54,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.232625578446664,
+    "remaining_transit_steps": 2,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 128,
+    "time_s": 2.56,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.231521287102996,
+    "remaining_transit_steps": 1,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 129,
+    "time_s": 2.58,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2304826669516893,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 130,
+    "time_s": 2.6,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2294965634724684,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 131,
+    "time_s": 2.62,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2285513605688188,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 132,
+    "time_s": 2.64,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2276460859868803,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 133,
+    "time_s": 2.66,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2267797777622467,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 134,
+    "time_s": 2.68,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.225951484507193,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 135,
+    "time_s": 2.7,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.225160265678439,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 136,
+    "time_s": 2.72,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2244051918260377,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 137,
+    "time_s": 2.74,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.223685344823975,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 138,
+    "time_s": 2.7600000000000002,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.222999818083058,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 139,
+    "time_s": 2.7800000000000002,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2223477167466608,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 140,
+    "time_s": 2.8000000000000003,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2217281578698755,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 141,
+    "time_s": 2.82,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.221140270582619,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 142,
+    "time_s": 2.84,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.220583196237223,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 143,
+    "time_s": 2.86,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2200560885410363,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 144,
+    "time_s": 2.88,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.219558113674558,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 145,
+    "time_s": 2.9,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.219088450395584,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 146,
+    "time_s": 2.92,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2186462901298905,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 147,
+    "time_s": 2.94,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.218230837048901,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 148,
+    "time_s": 2.96,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2178413081348447,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 149,
+    "time_s": 2.98,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2174769332338458,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 150,
+    "time_s": 3.0,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2171369550974007,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 151,
+    "time_s": 3.02,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2168206294126915,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 152,
+    "time_s": 3.04,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.216527224822162,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 153,
+    "time_s": 3.06,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.216256022932785,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 154,
+    "time_s": 3.08,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.216006318315429,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 155,
+    "time_s": 3.1,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2157774184947288,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 156,
+    "time_s": 3.12,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2155686439298603,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 157,
+    "time_s": 3.14,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2153793279865974,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 158,
+    "time_s": 3.16,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.215208816901024,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 159,
+    "time_s": 3.18,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.215056469735283,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 160,
+    "time_s": 3.2,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2149216583256996,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 161,
+    "time_s": 3.22,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2148037672236445,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 162,
+    "time_s": 3.24,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.21470219362946,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 163,
+    "time_s": 3.2600000000000002,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2146163473198,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 164,
+    "time_s": 3.2800000000000002,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2145456505686814,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 165,
+    "time_s": 3.3000000000000003,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.21448953806259,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 166,
+    "time_s": 3.3200000000000003,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.214447456809914,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 167,
+    "time_s": 3.34,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.214418866045029,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 168,
+    "time_s": 3.36,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2144032371273075,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 169,
+    "time_s": 3.38,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.214400053435341,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 170,
+    "time_s": 3.4,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2144088102566433,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 171,
+    "time_s": 3.42,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.214429014673103,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 172,
+    "time_s": 3.44,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.214460185442442,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 173,
+    "time_s": 3.46,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.214501852875924,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 174,
+    "time_s": 3.48,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2145535587125695,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 175,
+    "time_s": 3.5,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2146148559900976,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 176,
+    "time_s": 3.52,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2146853089128276,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 177,
+    "time_s": 3.54,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.214764492716766,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 178,
+    "time_s": 3.56,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.214851993532083,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 179,
+    "time_s": 3.58,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.214947408243203,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 180,
+    "time_s": 3.6,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.215050344346679,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 181,
+    "time_s": 3.62,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2151604198070847,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 182,
+    "time_s": 3.64,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2152772629110755,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 183,
+    "time_s": 3.66,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2154005121198215,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 184,
+    "time_s": 3.68,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2155298159199797,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 185,
+    "time_s": 3.7,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.215664832673376,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 186,
+    "time_s": 3.72,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2158052304655564,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 187,
+    "time_s": 3.74,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2159506869533723,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 188,
+    "time_s": 3.7600000000000002,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2161008892117464,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 189,
+    "time_s": 3.7800000000000002,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2162555335797545,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 190,
+    "time_s": 3.8000000000000003,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.216414325506194,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 191,
+    "time_s": 3.8200000000000003,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2165769793947363,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 192,
+    "time_s": 3.84,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.216743218448825,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 193,
+    "time_s": 3.86,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.216912774516419,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 194,
+    "time_s": 3.88,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.217085387934724,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 195,
+    "time_s": 3.9,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2172608073750095,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 196,
+    "time_s": 3.92,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.217438789687629,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 197,
+    "time_s": 3.94,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.217619099747346,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 198,
+    "time_s": 3.96,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2178015102990747,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 199,
+    "time_s": 3.98,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2179858018041188,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 200,
+    "time_s": 4.0,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2181717622870134,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 201,
+    "time_s": 4.0200000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2183591871830504,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 202,
+    "time_s": 4.04,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2185478791865734,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 203,
+    "time_s": 4.0600000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.218737648100124,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 204,
+    "time_s": 4.08,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2189283106845132,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 205,
+    "time_s": 4.1,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.21911969050989,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 206,
+    "time_s": 4.12,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2193116178078807,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 207,
+    "time_s": 4.14,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2195039293248566,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 208,
+    "time_s": 4.16,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.219696468176399,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 209,
+    "time_s": 4.18,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2198890837030105,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 210,
+    "time_s": 4.2,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.220081631327145,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 211,
+    "time_s": 4.22,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.22027397241158,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 212,
+    "time_s": 4.24,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.220465974119211,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 213,
+    "time_s": 4.26,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2206575092742904,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 214,
+    "time_s": 4.28,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.220848456225169,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 215,
+    "time_s": 4.3,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2210386987085626,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 216,
+    "time_s": 4.32,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2212281257154034,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 217,
+    "time_s": 4.34,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2214166313582897,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 218,
+    "time_s": 4.36,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2216041147405803,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 219,
+    "time_s": 4.38,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2217904798271535,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 220,
+    "time_s": 4.4,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.221975635316863,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 221,
+    "time_s": 4.42,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.222159494516713,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 222,
+    "time_s": 4.44,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.222341975217778,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 223,
+    "time_s": 4.46,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2225229995728815,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 224,
+    "time_s": 4.48,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.222702493976057,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 225,
+    "time_s": 4.5,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2228803889438056,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 226,
+    "time_s": 4.5200000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.223056618998164,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 227,
+    "time_s": 4.54,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.223231122551594,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 228,
+    "time_s": 4.5600000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.223403841793705,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 229,
+    "time_s": 4.58,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2235747225798184,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 230,
+    "time_s": 4.6000000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.22374371432138,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 231,
+    "time_s": 4.62,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2239107698782288,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 232,
+    "time_s": 4.64,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.224075845452713,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 233,
+    "time_s": 4.66,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2242389004856786,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 234,
+    "time_s": 4.68,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.224399897554306,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 235,
+    "time_s": 4.7,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2245588022718135,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 236,
+    "time_s": 4.72,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.22471558318901,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 237,
+    "time_s": 4.74,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.224870211697713,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 238,
+    "time_s": 4.76,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2250226619359994,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 239,
+    "time_s": 4.78,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2251729106953158,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 240,
+    "time_s": 4.8,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.225320937329412,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 241,
+    "time_s": 4.82,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2254667236651122,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 242,
+    "time_s": 4.84,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.225610253914899,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 243,
+    "time_s": 4.86,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.225751514591311,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 244,
+    "time_s": 4.88,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.225890494423139,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 245,
+    "time_s": 4.9,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2260271842734034,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 246,
+    "time_s": 4.92,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.226161577059113,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 247,
+    "time_s": 4.94,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2262936676727825,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 248,
+    "time_s": 4.96,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.226423452905695,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 249,
+    "time_s": 4.98,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2265509313728984,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 250,
+    "time_s": 5.0,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.226676103439916,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 251,
+    "time_s": 5.0200000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2267989711511604,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 252,
+    "time_s": 5.04,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2269195381600313,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 253,
+    "time_s": 5.0600000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2270378096606755,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 254,
+    "time_s": 5.08,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2271537923214,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 255,
+    "time_s": 5.1000000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2272674942197126,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 256,
+    "time_s": 5.12,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.227378924778978,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 257,
+    "time_s": 5.14,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2274880947066595,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 258,
+    "time_s": 5.16,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.227595015934144,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 259,
+    "time_s": 5.18,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2276997015581097,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 260,
+    "time_s": 5.2,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2278021657834293,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 261,
+    "time_s": 5.22,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2279024238675924,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 262,
+    "time_s": 5.24,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2280004920666143,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 263,
+    "time_s": 5.26,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.22809638758241,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 264,
+    "time_s": 5.28,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2281901285116286,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 265,
+    "time_s": 5.3,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2282817337959058,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 266,
+    "time_s": 5.32,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.228371223173529,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 267,
+    "time_s": 5.34,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.228458617132483,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 268,
+    "time_s": 5.36,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2285439368648605,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 269,
+    "time_s": 5.38,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.22862720422261,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 270,
+    "time_s": 5.4,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2287084416746055,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 271,
+    "time_s": 5.42,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2287876722650086,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 272,
+    "time_s": 5.44,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2288649195729104,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 273,
+    "time_s": 5.46,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.228940207673217,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 274,
+    "time_s": 5.48,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2290135610987702,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 275,
+    "time_s": 5.5,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2290850048036734,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 276,
+    "time_s": 5.5200000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2291545641278026,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 277,
+    "time_s": 5.54,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.22922226476248,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 278,
+    "time_s": 5.5600000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.229288132717286,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 279,
+    "time_s": 5.58,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2293521942879955,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 280,
+    "time_s": 5.6000000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2294144760256023,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 281,
+    "time_s": 5.62,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2294750047064236,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 282,
+    "time_s": 5.64,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2295338073032585,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 283,
+    "time_s": 5.66,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2295909109575693,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 284,
+    "time_s": 5.68,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2296463429526816,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 285,
+    "time_s": 5.7,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.229700130687967,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 286,
+    "time_s": 5.72,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.22975230165399,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 287,
+    "time_s": 5.74,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2298028834086114,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 288,
+    "time_s": 5.76,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.229851903554001,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 289,
+    "time_s": 5.78,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2298993897145656,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 290,
+    "time_s": 5.8,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2299453695157556,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 291,
+    "time_s": 5.82,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2299898705637333,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 292,
+    "time_s": 5.84,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230032920425889,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 293,
+    "time_s": 5.86,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2300745466121703,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 294,
+    "time_s": 5.88,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230114776557223,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 295,
+    "time_s": 5.9,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2301536376033133,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 296,
+    "time_s": 5.92,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2301911569840067,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 297,
+    "time_s": 5.94,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230227361808601,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 298,
+    "time_s": 5.96,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230262279047279,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 299,
+    "time_s": 5.98,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230295935516971,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 300,
+    "time_s": 6.0,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2303283578679034,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 301,
+    "time_s": 6.0200000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.23035957257082,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 302,
+    "time_s": 6.04,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2303896059048545,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 303,
+    "time_s": 6.0600000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.23041848394604,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 304,
+    "time_s": 6.08,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230446232556431,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 305,
+    "time_s": 6.1000000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230472877373832,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 306,
+    "time_s": 6.12,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230498443802102,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 307,
+    "time_s": 6.140000000000001,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230522957002034,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 308,
+    "time_s": 6.16,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230546441882779,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 309,
+    "time_s": 6.18,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2305689230938057,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 310,
+    "time_s": 6.2,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230590425017375,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 311,
+    "time_s": 6.22,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2306109717615277,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 312,
+    "time_s": 6.24,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2306305871535477,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 313,
+    "time_s": 6.26,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2306492947339027,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 314,
+    "time_s": 6.28,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2306671177506425,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 315,
+    "time_s": 6.3,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230684079154243,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 316,
+    "time_s": 6.32,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2307002015928687,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 317,
+    "time_s": 6.34,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2307155074080653,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 318,
+    "time_s": 6.36,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230730018630837,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 319,
+    "time_s": 6.38,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230743756978127,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 320,
+    "time_s": 6.4,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2307567438496605,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 321,
+    "time_s": 6.42,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2307690003251524,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 322,
+    "time_s": 6.44,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2307805471618676,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 323,
+    "time_s": 6.46,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230791404792512,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 324,
+    "time_s": 6.48,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308015933234544,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 325,
+    "time_s": 6.5,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230811132533252,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 326,
+    "time_s": 6.5200000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230820041871484,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 327,
+    "time_s": 6.54,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308283404578706,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 328,
+    "time_s": 6.5600000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308360470816706,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 329,
+    "time_s": 6.58,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230843180201348,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 330,
+    "time_s": 6.6000000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230849757944495,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 331,
+    "time_s": 6.62,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308557981079944,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 332,
+    "time_s": 6.640000000000001,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230861318158431,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 333,
+    "time_s": 6.66,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308663352327174,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 334,
+    "time_s": 6.68,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308708661389414,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 335,
+    "time_s": 6.7,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230874927357418,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 336,
+    "time_s": 6.72,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308785350419456,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 337,
+    "time_s": 6.74,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308817050212415,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 338,
+    "time_s": 6.76,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308844528005625,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 339,
+    "time_s": 6.78,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230886793563501,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 340,
+    "time_s": 6.8,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230888742173933,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 341,
+    "time_s": 6.82,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308903131781355,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 342,
+    "time_s": 6.84,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308915208070386,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 343,
+    "time_s": 6.86,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308923789786244,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 344,
+    "time_s": 6.88,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230892901300457,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 345,
+    "time_s": 6.9,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308931010723345,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 346,
+    "time_s": 6.92,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308929912890636,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 347,
+    "time_s": 6.94,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230892584643341,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 348,
+    "time_s": 6.96,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.23089189352874,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 349,
+    "time_s": 6.98,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230890930042799,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 350,
+    "time_s": 7.0,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308897059901938,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 351,
+    "time_s": 7.0200000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308882328860054,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 352,
+    "time_s": 7.04,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230886521959059,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 353,
+    "time_s": 7.0600000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230884584155342,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 354,
+    "time_s": 7.08,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308824301414885,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 355,
+    "time_s": 7.1000000000000005,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308800703083267,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 356,
+    "time_s": 7.12,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308775147744884,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 357,
+    "time_s": 7.140000000000001,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.2308747733900622,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 358,
+    "time_s": 7.16,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230871855740307,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  },
+  {
+    "step": 359,
+    "time_s": 7.18,
+    "event": "execute_retained",
+    "command_available": true,
+    "maximum_goal_distance_m": 3.230868771149399,
+    "remaining_transit_steps": 0,
+    "candidate_expansions": 244
+  }
+]

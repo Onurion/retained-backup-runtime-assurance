@@ -1,0 +1,45 @@
+{
+  "status": "frozen_before_execution",
+  "frozen_date": "2026-07-26",
+  "duration_seconds": 35.0,
+  "safety_distance_buffer_m": 0.04,
+  "noise": {
+    "position_measurement_bound_m": 0.005,
+    "velocity_measurement_bound_mps": 0.01,
+    "process_acceleration_bound_mps2": 0.03,
+    "noise_seed_offset": 9000000
+  },
+  "randomized_families": {
+    "two_uav_crossing": {"first_seed": 30000, "count": 20},
+    "two_uav_obstacle": {"first_seed": 31000, "count": 20},
+    "four_uav_intersection": {"first_seed": 32000, "count": 20},
+    "four_uav_obstacle": {"first_seed": 33000, "count": 20}
+  },
+  "fixed_cases": [
+    "two_uav_symmetric",
+    "two_uav_swap",
+    "two_uav_bottleneck",
+    "four_uav_intersection",
+    "four_uav_obstacle",
+    "four_uav_dense_start"
+  ],
+  "thresholds": {
+    "minimum_unfiltered_randomized_failure_fraction": 0.5,
+    "barrier_violation_tolerance": -1e-6,
+    "maximum_filtered_violation_cases": 0,
+    "maximum_filtered_fallback_cases": 0,
+    "maximum_filtered_deadlock_cases": 0,
+    "minimum_filtered_goal_success_fraction": 1.0,
+    "minimum_filtered_intervention_case_fraction": 1.0,
+    "maximum_filtered_case_p99_solve_ms": 20.0,
+    "maximum_filtered_deadline_miss_fraction": 0.0,
+    "minimum_filtered_constraint_residual": -2e-6,
+    "maximum_four_to_two_p99_ratio": 4.0
+  },
+  "notes": [
+    "All randomized seed ranges are untouched by WP2 mechanism development.",
+    "Safety is judged from true states; controllers and the QP receive noisy measurements.",
+    "Safety-off and safety-on matches use identical bounded noise sequences.",
+    "No seed may be removed, replaced, or rerun with changed settings."
+  ]
+}

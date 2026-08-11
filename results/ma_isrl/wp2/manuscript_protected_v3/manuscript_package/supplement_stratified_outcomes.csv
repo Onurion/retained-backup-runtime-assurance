@@ -1,0 +1,96 @@
+condition,condition_label,agents,family,cases,exceptions,unsafe_cases,fallback_cases,goal_complete_cases,deadlock_cases,safe_goal_cases,deadline_miss_samples,median_case_p99_ms,worst_case_p99_ms
+P,Proposed,2,crossing,25,0,0,0,25,0,25,0,2.7530280081555247,3.259411081671715
+P,Proposed,2,terminal_admissible_obstacle,25,0,0,0,25,0,25,0,3.3170909387990832,4.131210022605956
+P,Proposed,2,two_bottleneck,1,0,0,0,1,0,1,0,1.367617934010923,1.367617934010923
+P,Proposed,2,two_crossing,1,0,0,0,1,0,1,0,0.9719508932903409,0.9719508932903409
+P,Proposed,2,two_symmetric,1,0,0,0,1,0,1,0,0.9960549604147673,0.9960549604147673
+P,Proposed,2,two_terminal_obstacle,1,0,0,0,1,0,1,0,1.3896080991253257,1.3896080991253257
+P,Proposed,4,four_intersection,1,0,0,0,1,0,1,0,1.1067503876984108,1.1067503876984108
+P,Proposed,4,four_obstacle,1,0,0,0,1,0,1,0,1.416075071319936,1.416075071319936
+P,Proposed,4,four_terminal_dense,1,0,0,0,1,0,1,0,1.0894486820325244,1.0894486820325244
+P,Proposed,4,obstacle,25,0,0,0,25,0,25,0,1.4337698603048905,3.6617080587893724
+P,Proposed,4,rrs_intersection,25,0,0,0,25,0,25,0,1.1760431062430132,3.0604750197380763
+P,Proposed,6,radial_intersection,25,0,0,0,25,0,25,0,1.5224481793120492,3.19243903737515
+P,Proposed,6,radial_obstacle,25,0,0,0,25,0,25,0,1.841593226417898,3.7414280837401743
+P,Proposed,6,six_radial_intersection,1,0,0,0,1,0,1,0,1.1593651538714762,1.1593651538714762
+P,Proposed,6,six_radial_obstacle,1,0,0,0,1,0,1,0,1.3661160459741946,1.3661160459741946
+P,Proposed,8,eight_radial_intersection,1,0,0,0,1,0,1,0,1.288010026328266,1.288010026328266
+P,Proposed,8,eight_radial_obstacle,1,0,0,0,1,0,1,0,1.4935220777988438,1.4935220777988438
+P,Proposed,8,radial_intersection,25,0,0,0,25,0,25,0,1.2947159633040433,3.3711149403825407
+P,Proposed,8,radial_obstacle,25,0,0,0,25,0,25,0,1.484325011260808,3.8726243795827036
+N,Nominal,2,crossing,25,0,22,0,25,0,3,0,0.0,0.0
+N,Nominal,2,terminal_admissible_obstacle,25,0,0,0,25,0,25,0,0.0,0.0
+N,Nominal,2,two_bottleneck,1,0,0,0,1,0,1,0,0.0,0.0
+N,Nominal,2,two_crossing,1,0,1,0,1,0,0,0,0.0,0.0
+N,Nominal,2,two_symmetric,1,0,1,0,1,0,0,0,0.0,0.0
+N,Nominal,2,two_terminal_obstacle,1,0,1,0,1,0,0,0,0.0,0.0
+N,Nominal,4,four_intersection,1,0,0,0,1,0,1,0,0.0,0.0
+N,Nominal,4,four_obstacle,1,0,0,0,1,0,1,0,0.0,0.0
+N,Nominal,4,four_terminal_dense,1,0,0,0,1,0,1,0,0.0,0.0
+N,Nominal,4,obstacle,25,0,0,0,25,0,25,0,0.0,0.0
+N,Nominal,4,rrs_intersection,25,0,0,0,25,0,25,0,0.0,0.0
+N,Nominal,6,radial_intersection,25,0,1,0,25,0,24,0,0.0,0.0
+N,Nominal,6,radial_obstacle,25,0,3,0,25,0,22,0,0.0,0.0
+N,Nominal,6,six_radial_intersection,1,0,0,0,1,0,1,0,0.0,0.0
+N,Nominal,6,six_radial_obstacle,1,0,0,0,1,0,1,0,0.0,0.0
+N,Nominal,8,eight_radial_intersection,1,0,1,0,1,0,0,0,0.0,0.0
+N,Nominal,8,eight_radial_obstacle,1,0,1,0,1,0,0,0,0.0,0.0
+N,Nominal,8,radial_intersection,25,0,25,0,25,0,0,0,0.0,0.0
+N,Nominal,8,radial_obstacle,25,0,25,0,25,0,0,0,0.0,0.0
+D0,Independent stop,2,crossing,25,0,0,0,25,0,25,0,13.404282191768289,16.877546096220613
+D0,Independent stop,2,terminal_admissible_obstacle,25,0,0,0,14,9,14,2,17.348560793325305,17.566608120687306
+D0,Independent stop,2,two_bottleneck,1,0,0,0,0,1,0,0,17.329772883094847,17.329772883094847
+D0,Independent stop,2,two_crossing,1,0,0,0,1,0,1,0,4.925180249847472,4.925180249847472
+D0,Independent stop,2,two_symmetric,1,0,0,0,1,0,1,0,5.0505799241364,5.0505799241364
+D0,Independent stop,2,two_terminal_obstacle,1,0,0,0,0,1,0,0,17.23856111522764,17.23856111522764
+D0,Independent stop,4,four_intersection,1,0,0,0,0,1,0,0,17.352242455817755,17.352242455817755
+D0,Independent stop,4,four_obstacle,1,0,0,0,0,1,0,0,17.359280935488638,17.359280935488638
+D0,Independent stop,4,four_terminal_dense,1,0,0,0,0,0,0,0,17.595509220845997,17.595509220845997
+D0,Independent stop,4,obstacle,25,0,0,0,15,9,15,1,17.218109904788435,17.4218041729182
+D0,Independent stop,4,rrs_intersection,25,3,0,0,10,11,10,0,17.283763769082725,17.471354971639812
+D0,Independent stop,6,radial_intersection,25,3,0,0,9,12,9,9,17.42540273349732,17.658960008993745
+D0,Independent stop,6,radial_obstacle,25,0,0,0,13,9,13,14,18.275156980380412,18.4698317758739
+D0,Independent stop,6,six_radial_intersection,1,0,0,0,1,0,1,0,17.244714102707803,17.244714102707803
+D0,Independent stop,6,six_radial_obstacle,1,0,0,0,1,0,1,0,17.21320821903646,17.21320821903646
+D0,Independent stop,8,eight_radial_intersection,1,0,0,0,0,1,0,0,17.348103509284556,17.348103509284556
+D0,Independent stop,8,eight_radial_obstacle,1,0,0,0,0,1,0,0,17.26090776734054,17.26090776734054
+D0,Independent stop,8,radial_intersection,25,3,0,0,0,19,0,0,17.288757036440074,17.34323827084154
+D0,Independent stop,8,radial_obstacle,25,4,0,0,0,20,0,0,17.23560692742467,18.134567365050316
+L_DR,Equal-resp. HOCBF,2,crossing,25,0,0,0,25,0,25,0,2.373115080408752,3.4237681049853563
+L_DR,Equal-resp. HOCBF,2,terminal_admissible_obstacle,25,0,0,0,25,0,25,0,2.5719627365469933,3.1388081470504403
+L_DR,Equal-resp. HOCBF,2,two_bottleneck,1,0,0,0,1,0,1,0,1.4226229488849638,1.4226229488849638
+L_DR,Equal-resp. HOCBF,2,two_crossing,1,0,0,0,1,0,1,0,1.1087471153587103,1.1087471153587103
+L_DR,Equal-resp. HOCBF,2,two_symmetric,1,0,0,0,1,0,1,0,1.1367830960080025,1.1367830960080025
+L_DR,Equal-resp. HOCBF,2,two_terminal_obstacle,1,0,0,0,1,0,1,0,1.622455068863928,1.622455068863928
+L_DR,Equal-resp. HOCBF,4,four_intersection,1,0,0,0,1,0,1,0,2.010144940577444,2.010144940577444
+L_DR,Equal-resp. HOCBF,4,four_obstacle,1,0,0,0,1,0,1,0,1.819091113284228,1.819091113284228
+L_DR,Equal-resp. HOCBF,4,four_terminal_dense,1,0,0,1,1,0,0,0,1.66795300785452,1.66795300785452
+L_DR,Equal-resp. HOCBF,4,obstacle,25,0,0,1,19,6,18,0,2.085925936698913,3.992533786222338
+L_DR,Equal-resp. HOCBF,4,rrs_intersection,25,0,0,0,16,9,16,0,1.9871049933135485,3.74869824852793
+L_DR,Equal-resp. HOCBF,6,radial_intersection,25,0,0,0,25,0,25,3,4.574606139212847,5.93943828716874
+L_DR,Equal-resp. HOCBF,6,radial_obstacle,25,0,0,3,25,0,22,5,5.150171043351292,7.63233002275228
+L_DR,Equal-resp. HOCBF,6,six_radial_intersection,1,0,0,0,1,0,1,0,2.188916020095348,2.188916020095348
+L_DR,Equal-resp. HOCBF,6,six_radial_obstacle,1,0,0,0,1,0,1,0,2.497432976961127,2.497432976961127
+L_DR,Equal-resp. HOCBF,8,eight_radial_intersection,1,0,0,1,0,1,0,0,3.5537047032266855,3.5537047032266855
+L_DR,Equal-resp. HOCBF,8,eight_radial_obstacle,1,0,0,0,0,1,0,0,3.684139228425921,3.684139228425921
+L_DR,Equal-resp. HOCBF,8,radial_intersection,25,0,2,11,16,8,10,170,3.2417241204530005,26.49520334322006
+L_DR,Equal-resp. HOCBF,8,radial_obstacle,25,0,1,10,13,12,9,21,3.448951840400697,15.170705262571575
+L_CE,Circulation HOCBF,2,crossing,25,0,0,0,25,0,25,1,2.5604000547900796,4.270626860670745
+L_CE,Circulation HOCBF,2,terminal_admissible_obstacle,25,0,0,4,1,0,1,1,4.203451992943883,6.751570776104927
+L_CE,Circulation HOCBF,2,two_bottleneck,1,0,0,0,0,0,0,0,2.182159028016031,2.182159028016031
+L_CE,Circulation HOCBF,2,two_crossing,1,0,0,0,0,0,0,0,2.1651200624182807,2.1651200624182807
+L_CE,Circulation HOCBF,2,two_symmetric,1,0,0,0,1,0,1,0,1.3698507752269506,1.3698507752269506
+L_CE,Circulation HOCBF,2,two_terminal_obstacle,1,0,0,0,0,0,0,0,2.1373640932142735,2.1373640932142735
+L_CE,Circulation HOCBF,4,four_intersection,1,0,0,1,0,0,0,0,3.6436812672764045,3.6436812672764045
+L_CE,Circulation HOCBF,4,four_obstacle,1,0,0,0,1,0,1,0,2.5420700293034253,2.5420700293034253
+L_CE,Circulation HOCBF,4,four_terminal_dense,1,0,0,1,0,0,0,0,2.663427558727562,2.663427558727562
+L_CE,Circulation HOCBF,4,obstacle,25,0,0,1,16,0,16,1,2.7999627869576202,5.994345895014702
+L_CE,Circulation HOCBF,4,rrs_intersection,25,0,1,2,12,0,12,19,2.8703042026609156,17.3329950589686
+L_CE,Circulation HOCBF,6,radial_intersection,25,0,1,9,0,1,0,126,7.0727760717272625,31.552706062793632
+L_CE,Circulation HOCBF,6,radial_obstacle,25,0,1,9,1,0,1,110,7.998832017183296,25.77035312075167
+L_CE,Circulation HOCBF,6,six_radial_intersection,1,0,0,0,0,0,0,0,3.66286206059157,3.66286206059157
+L_CE,Circulation HOCBF,6,six_radial_obstacle,1,0,0,0,0,0,0,0,3.935599108226596,3.935599108226596
+L_CE,Circulation HOCBF,8,eight_radial_intersection,1,0,1,1,0,0,0,58,20.71017595473677,20.71017595473677
+L_CE,Circulation HOCBF,8,eight_radial_obstacle,1,0,0,1,0,0,0,0,6.565400934778154,6.565400934778154
+L_CE,Circulation HOCBF,8,radial_intersection,25,0,2,20,0,0,0,123,4.905799101106827,21.039891769178265
+L_CE,Circulation HOCBF,8,radial_obstacle,25,0,0,20,0,0,0,13,4.903098195791249,10.45774911530316

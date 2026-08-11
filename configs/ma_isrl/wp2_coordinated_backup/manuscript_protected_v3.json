@@ -1,0 +1,31 @@
+{
+  "protocol": "wp2_safety_manuscript_protected_v3",
+  "frozen_date": "2026-07-29",
+  "configuration_status": "frozen_pending_human_signoff",
+  "base_configuration_sha256": "3b7cdc2475e5f404a9eab4707b6980f7f9ba53a4c9d0b748fc56cfb9346677d2",
+  "implementation_sha256": "e9614b83b7c36a1a9623466c6d84e38e8f369c3cf01884ccf7dd731910df97cb",
+  "hardware_record_sha256": "50e2c13b35a9ab3439e98c415bacd87b9f0a2021327f2862cbb13bc41019f7fc",
+  "manifest_sha256": "8b6681d4ae025b33b17c6b7ae9e12a3d49607670d9af362f7b960a7e037117cb",
+  "retired_seed_roles": {
+    "v1_scenario_half_open_range": [60000, 60404],
+    "v1_noise_half_open_range": [61000, 61037],
+    "v2_scenario_half_open_range": [62000, 62404],
+    "v2_noise_half_open_range": [63000, 63136]
+  },
+  "checkpoint_contract": {
+    "writer": "fsync_then_replace_with_cooperative_lock_and_bounded_retry",
+    "monitor": "read_wp2_protected_status.py_only",
+    "replace_attempts": 80,
+    "persistent_failure": "terminate_and_preserve_temporary_checkpoint"
+  },
+  "timing_claim": {
+    "hard_online_expansion_quota": 16,
+    "wall_clock_status": "empirical_not_guaranteed",
+    "deadline_ms": 20.0,
+    "deadline_events": "retain_report_continue",
+    "startup_timing": "report_separately"
+  },
+  "protected_seeds_accessed": false,
+  "execution_requires_external_authorization": true,
+  "scientific_design": "Controller, cases, conditions, ablations, safety/liveness rules, and statistics are inherited from V1. Seed roles are disjoint and untouched. Only the invalid universal wall-clock hard-stop claim is replaced by complete empirical timing reporting, as frozen after V2 and the fresh runtime-tail audit."
+}

@@ -1,0 +1,1573 @@
+{
+  "protocol": "wp2_team_size_scaling_v1",
+  "provenance": {
+    "provenance_version": 1,
+    "tier": "scaling",
+    "campaign": "team_size_scaling_v1",
+    "seed_domain": {
+      "tier": "scaling",
+      "scenario_seeds": [
+        76000,
+        76499
+      ],
+      "noise_seeds": [
+        76500,
+        76999
+      ]
+    },
+    "protected": false,
+    "created_utc": "2026-08-04T12:38:40+00:00",
+    "git_commit": "f4755e224859ebf30037c0bff5b0cb8c7d673781",
+    "implementation_sha256": "77f4738bca214e3721f3c78381c328014e60bbb754d8b7f5dc2678e0d7acddeb",
+    "environment": {
+      "python": "3.12.4",
+      "implementation": "CPython",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "machine": "AMD64",
+      "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "numpy": "1.26.4",
+      "scipy": "1.11.4",
+      "matplotlib": "3.8.2"
+    },
+    "notes": "Team-size computational envelope and runtime decomposition. Timing and memory are measured in separate passes so that allocation tracing cannot inflate the reported timing.",
+    "configuration_sha256": "a0be9ed803c75800c25a2f4cc11a3e9bdc1431c989e69269acad261354820bac"
+  },
+  "team_sizes": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    16
+  ],
+  "analytic_work_model": {
+    "2": {
+      "per_expansion_pairwise_entries": 4,
+      "certification_pairwise_checks_per_100_steps": 100,
+      "retained_planner_state_bytes": 86544
+    },
+    "4": {
+      "per_expansion_pairwise_entries": 16,
+      "certification_pairwise_checks_per_100_steps": 600,
+      "retained_planner_state_bytes": 173088
+    },
+    "6": {
+      "per_expansion_pairwise_entries": 36,
+      "certification_pairwise_checks_per_100_steps": 1500,
+      "retained_planner_state_bytes": 259632
+    },
+    "8": {
+      "per_expansion_pairwise_entries": 64,
+      "certification_pairwise_checks_per_100_steps": 2800,
+      "retained_planner_state_bytes": 346176
+    },
+    "10": {
+      "per_expansion_pairwise_entries": 100,
+      "certification_pairwise_checks_per_100_steps": 4500,
+      "retained_planner_state_bytes": 432720
+    },
+    "12": {
+      "per_expansion_pairwise_entries": 144,
+      "certification_pairwise_checks_per_100_steps": 6600,
+      "retained_planner_state_bytes": 519264
+    },
+    "16": {
+      "per_expansion_pairwise_entries": 256,
+      "certification_pairwise_checks_per_100_steps": 12000,
+      "retained_planner_state_bytes": 692352
+    }
+  },
+  "claim_policy": "Scalability is not claimed merely because the code runs. Only the measured operating envelope is described, and mission success is reported per team size without extrapolation.",
+  "measurement_note": "Timing comes from a pass with no allocation tracing. Peak traced allocation comes from a separate 20 s pass, at a fixed duration so that peak allocation is comparable across team sizes. The two must not be measured together: tracemalloc instruments every allocation and materially slows execution.",
+  "route_generation_summary": {
+    "attempts": 14,
+    "admitted": 12,
+    "rejected": 2,
+    "admission_fraction": 0.8571428571428571,
+    "rejection_reasons": {
+      "terminal_preflight_failure": 2
+    },
+    "generator_failures": 0,
+    "terminal_preflight_failures": 2,
+    "route_clearance_failures": 0,
+    "manual_exclusions": 0,
+    "note": "Every attempted seed appears in the denominator. No seed is discarded, replaced, reordered, or hand-selected."
+  },
+  "rows": [
+    {
+      "case_id": "sc_n2_crossing_76000",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 76000,
+      "noise_seed": 76500,
+      "duration_seconds": 35.0,
+      "admitted": true,
+      "exception": null,
+      "peak_traced_bytes": 1328456,
+      "memory_pass_seconds": 20.0,
+      "retained_planner_state_bytes": 86544,
+      "control_time": {
+        "count": 1750,
+        "mean_ms": 0.07490571436937898,
+        "median_ms": 0.0,
+        "p95_ms": 0.8066400143434294,
+        "p99_ms": 1.048534007859416,
+        "p999_ms": 1.3497579818067724,
+        "max_ms": 1.8695999751798809
+      },
+      "planning_work_per_sample": {
+        "count": 1750,
+        "mean_ms": 0.07490571436937898,
+        "median_ms": 0.0,
+        "p95_ms": 0.8066400143434294,
+        "p99_ms": 1.048534007859416,
+        "p999_ms": 1.3497579818067724,
+        "max_ms": 1.8695999751798809
+      },
+      "maximum_uninterrupted_planning_block_ms": 1.8695999751798809,
+      "control_threshold_exceedances": 0,
+      "total_expansions": 2301,
+      "maximum_expansions_per_sample": 16,
+      "task_completion": 1.0,
+      "safe_plus_goal_completion": 1.0,
+      "retained_backup_availability_fraction": 1.0,
+      "failure_categories": {
+        "safety_violation": false,
+        "uncertified_fallback": false,
+        "lost_certified_continuation": false,
+        "deadlock": false,
+        "goal_incomplete": false,
+        "waypoint_incomplete": false,
+        "actuation_magnitude_infeasible": false,
+        "actuation_slew_infeasible": false
+      },
+      "maximum_backup_horizon_steps": 134,
+      "pairwise_checks_per_certification": 134,
+      "terminal_checks_per_certification": 2010,
+      "runtime_decomposition": {
+        "components_timed_by_the_simulator": {
+          "safety_filter_and_retained_command": {
+            "count": 1750,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          },
+          "planner_expansion_and_certification": {
+            "count": 1750,
+            "mean": 0.07490571436937898,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.8066400143434294,
+            "p99": 1.048534007859416,
+            "max": 1.8695999751798809,
+            "min": 0.0
+          },
+          "measurement_tube_reset": {
+            "count": 1750,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          }
+        },
+        "active_samples_only": {
+          "planner_active_fraction": 0.09085714285714286,
+          "planner_expansion_and_certification": {
+            "count": 159,
+            "mean": 0.8244339631849888,
+            "median": 0.8177999989129603,
+            "p75": 0.8810500148683786,
+            "p95": 1.1007299995981157,
+            "p99": 1.3595599826658138,
+            "max": 1.8695999751798809,
+            "min": 0.218400004087016
+          },
+          "total_online_control": {
+            "count": 159,
+            "mean": 0.8244339631849888,
+            "median": 0.8177999989129603,
+            "p75": 0.8810500148683786,
+            "p95": 1.1007299995981157,
+            "p99": 1.3595599826658138,
+            "max": 1.8695999751798809,
+            "min": 0.218400004087016
+          }
+        },
+        "total_online_control": {
+          "count": 1750,
+          "mean": 0.07490571436937898,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.8066400143434294,
+          "p99": 1.048534007859416,
+          "max": 1.8695999751798809,
+          "min": 0.0
+        },
+        "startup_plan_ms": 7.1886999940034,
+        "filter_time_is_zero": true,
+        "note": "The frozen simulator times the safety filter and the candidate planner advance as two blocks. In the retained-backup path the applied command is read from the already-certified plan, so no quadratic program is solved and the filter block is exactly zero: online control time is planning work. Finer components are not separately instrumented and are not reported as if they were."
+      }
+    },
+    {
+      "case_id": "sc_n2_terminal_admissible_obstacle_76001",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 76001,
+      "noise_seed": 76501,
+      "duration_seconds": 35.0,
+      "admitted": true,
+      "exception": null,
+      "peak_traced_bytes": 1385854,
+      "memory_pass_seconds": 20.0,
+      "retained_planner_state_bytes": 86544,
+      "control_time": {
+        "count": 1750,
+        "mean_ms": 0.29709605729606536,
+        "median_ms": 0.0,
+        "p95_ms": 1.1750099991331808,
+        "p99_ms": 1.3895230003981849,
+        "p999_ms": 2.465308383980343,
+        "max_ms": 2.7541999879758805
+      },
+      "planning_work_per_sample": {
+        "count": 1750,
+        "mean_ms": 0.29709605729606536,
+        "median_ms": 0.0,
+        "p95_ms": 1.1750099991331808,
+        "p99_ms": 1.3895230003981849,
+        "p999_ms": 2.465308383980343,
+        "max_ms": 2.7541999879758805
+      },
+      "maximum_uninterrupted_planning_block_ms": 2.7541999879758805,
+      "control_threshold_exceedances": 0,
+      "total_expansions": 7162,
+      "maximum_expansions_per_sample": 16,
+      "task_completion": 1.0,
+      "safe_plus_goal_completion": 1.0,
+      "retained_backup_availability_fraction": 1.0,
+      "failure_categories": {
+        "safety_violation": false,
+        "uncertified_fallback": false,
+        "lost_certified_continuation": false,
+        "deadlock": false,
+        "goal_incomplete": false,
+        "waypoint_incomplete": false,
+        "actuation_magnitude_infeasible": false,
+        "actuation_slew_infeasible": false
+      },
+      "maximum_backup_horizon_steps": 201,
+      "pairwise_checks_per_certification": 201,
+      "terminal_checks_per_certification": 3015,
+      "runtime_decomposition": {
+        "components_timed_by_the_simulator": {
+          "safety_filter_and_retained_command": {
+            "count": 1750,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          },
+          "planner_expansion_and_certification": {
+            "count": 1750,
+            "mean": 0.29709605729606536,
+            "median": 0.0,
+            "p75": 0.9043749960255809,
+            "p95": 1.1750099991331808,
+            "p99": 1.3895230003981849,
+            "max": 2.7541999879758805,
+            "min": 0.0
+          },
+          "measurement_tube_reset": {
+            "count": 1750,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          }
+        },
+        "active_samples_only": {
+          "planner_active_fraction": 0.27314285714285713,
+          "planner_expansion_and_certification": {
+            "count": 478,
+            "mean": 1.0876947704353856,
+            "median": 1.0865499934880063,
+            "p75": 1.14562499220483,
+            "p95": 1.3489099976141006,
+            "p99": 2.203363993612584,
+            "max": 2.7541999879758805,
+            "min": 0.26339999749325216
+          },
+          "total_online_control": {
+            "count": 478,
+            "mean": 1.0876947704353856,
+            "median": 1.0865499934880063,
+            "p75": 1.14562499220483,
+            "p95": 1.3489099976141006,
+            "p99": 2.203363993612584,
+            "max": 2.7541999879758805,
+            "min": 0.26339999749325216
+          }
+        },
+        "total_online_control": {
+          "count": 1750,
+          "mean": 0.29709605729606536,
+          "median": 0.0,
+          "p75": 0.9043749960255809,
+          "p95": 1.1750099991331808,
+          "p99": 1.3895230003981849,
+          "max": 2.7541999879758805,
+          "min": 0.0
+        },
+        "startup_plan_ms": 6.134900002507493,
+        "filter_time_is_zero": true,
+        "note": "The frozen simulator times the safety filter and the candidate planner advance as two blocks. In the retained-backup path the applied command is read from the already-certified plan, so no quadratic program is solved and the filter block is exactly zero: online control time is planning work. Finer components are not separately instrumented and are not reported as if they were."
+      }
+    },
+    {
+      "case_id": "sc_n4_rrs_intersection_76010",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 76010,
+      "noise_seed": 76510,
+      "duration_seconds": 50.0,
+      "admitted": true,
+      "exception": null,
+      "peak_traced_bytes": 2626047,
+      "memory_pass_seconds": 20.0,
+      "retained_planner_state_bytes": 173088,
+      "control_time": {
+        "count": 2500,
+        "mean_ms": 0.1932869200478308,
+        "median_ms": 0.0,
+        "p95_ms": 0.9721999827888794,
+        "p99_ms": 1.2431000068318099,
+        "p999_ms": 2.3163072005263543,
+        "max_ms": 2.510399994207546
+      },
+      "planning_work_per_sample": {
+        "count": 2500,
+        "mean_ms": 0.1932869200478308,
+        "median_ms": 0.0,
+        "p95_ms": 0.9721999827888794,
+        "p99_ms": 1.2431000068318099,
+        "p999_ms": 2.3163072005263543,
+        "max_ms": 2.510399994207546
+      },
+      "maximum_uninterrupted_planning_block_ms": 2.510399994207546,
+      "control_threshold_exceedances": 0,
+      "total_expansions": 7822,
+      "maximum_expansions_per_sample": 16,
+      "task_completion": 1.0,
+      "safe_plus_goal_completion": 1.0,
+      "retained_backup_availability_fraction": 1.0,
+      "failure_categories": {
+        "safety_violation": false,
+        "uncertified_fallback": false,
+        "lost_certified_continuation": false,
+        "deadlock": false,
+        "goal_incomplete": false,
+        "waypoint_incomplete": false,
+        "actuation_magnitude_infeasible": false,
+        "actuation_slew_infeasible": false
+      },
+      "maximum_backup_horizon_steps": 238,
+      "pairwise_checks_per_certification": 1428,
+      "terminal_checks_per_certification": 8092,
+      "runtime_decomposition": {
+        "components_timed_by_the_simulator": {
+          "safety_filter_and_retained_command": {
+            "count": 2500,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          },
+          "planner_expansion_and_certification": {
+            "count": 2500,
+            "mean": 0.1932869200478308,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.9721999827888794,
+            "p99": 1.2431000068318099,
+            "max": 2.510399994207546,
+            "min": 0.0
+          },
+          "measurement_tube_reset": {
+            "count": 2500,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          }
+        },
+        "active_samples_only": {
+          "planner_active_fraction": 0.2068,
+          "planner_expansion_and_certification": {
+            "count": 517,
+            "mean": 0.9346562864982146,
+            "median": 0.8826999983284622,
+            "p75": 0.9696999914012849,
+            "p95": 1.241739996476099,
+            "p99": 1.7048200021963547,
+            "max": 2.510399994207546,
+            "min": 0.3042000171262771
+          },
+          "total_online_control": {
+            "count": 517,
+            "mean": 0.9346562864982146,
+            "median": 0.8826999983284622,
+            "p75": 0.9696999914012849,
+            "p95": 1.241739996476099,
+            "p99": 1.7048200021963547,
+            "max": 2.510399994207546,
+            "min": 0.3042000171262771
+          }
+        },
+        "total_online_control": {
+          "count": 2500,
+          "mean": 0.1932869200478308,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.9721999827888794,
+          "p99": 1.2431000068318099,
+          "max": 2.510399994207546,
+          "min": 0.0
+        },
+        "startup_plan_ms": 10.76390000525862,
+        "filter_time_is_zero": true,
+        "note": "The frozen simulator times the safety filter and the candidate planner advance as two blocks. In the retained-backup path the applied command is read from the already-certified plan, so no quadratic program is solved and the filter block is exactly zero: online control time is planning work. Finer components are not separately instrumented and are not reported as if they were."
+      }
+    },
+    {
+      "case_id": "sc_n4_obstacle_76011",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 76011,
+      "noise_seed": 76511,
+      "duration_seconds": 50.0,
+      "admitted": true,
+      "exception": null,
+      "peak_traced_bytes": 2658841,
+      "memory_pass_seconds": 20.0,
+      "retained_planner_state_bytes": 173088,
+      "control_time": {
+        "count": 2500,
+        "mean_ms": 0.22709015996661036,
+        "median_ms": 0.0,
+        "p95_ms": 1.141854991146828,
+        "p99_ms": 1.4226320057059632,
+        "p999_ms": 1.6813289965502978,
+        "max_ms": 2.094700001180172
+      },
+      "planning_work_per_sample": {
+        "count": 2500,
+        "mean_ms": 0.22709015996661036,
+        "median_ms": 0.0,
+        "p95_ms": 1.141854991146828,
+        "p99_ms": 1.4226320057059632,
+        "p999_ms": 1.6813289965502978,
+        "max_ms": 2.094700001180172
+      },
+      "maximum_uninterrupted_planning_block_ms": 2.094700001180172,
+      "control_threshold_exceedances": 0,
+      "total_expansions": 8013,
+      "maximum_expansions_per_sample": 16,
+      "task_completion": 1.0,
+      "safe_plus_goal_completion": 1.0,
+      "retained_backup_availability_fraction": 1.0,
+      "failure_categories": {
+        "safety_violation": false,
+        "uncertified_fallback": false,
+        "lost_certified_continuation": false,
+        "deadlock": false,
+        "goal_incomplete": false,
+        "waypoint_incomplete": false,
+        "actuation_magnitude_infeasible": false,
+        "actuation_slew_infeasible": false
+      },
+      "maximum_backup_horizon_steps": 223,
+      "pairwise_checks_per_certification": 1338,
+      "terminal_checks_per_certification": 7582,
+      "runtime_decomposition": {
+        "components_timed_by_the_simulator": {
+          "safety_filter_and_retained_command": {
+            "count": 2500,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          },
+          "planner_expansion_and_certification": {
+            "count": 2500,
+            "mean": 0.22709015996661036,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 1.141854991146828,
+            "p99": 1.4226320057059632,
+            "max": 2.094700001180172,
+            "min": 0.0
+          },
+          "measurement_tube_reset": {
+            "count": 2500,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          }
+        },
+        "active_samples_only": {
+          "planner_active_fraction": 0.212,
+          "planner_expansion_and_certification": {
+            "count": 530,
+            "mean": 1.0711799998425018,
+            "median": 1.0326000046916306,
+            "p75": 1.1216499842703342,
+            "p95": 1.4177999983076006,
+            "p99": 1.5461109904572372,
+            "max": 2.094700001180172,
+            "min": 0.40940000326372683
+          },
+          "total_online_control": {
+            "count": 530,
+            "mean": 1.0711799998425018,
+            "median": 1.0326000046916306,
+            "p75": 1.1216499842703342,
+            "p95": 1.4177999983076006,
+            "p99": 1.5461109904572372,
+            "max": 2.094700001180172,
+            "min": 0.40940000326372683
+          }
+        },
+        "total_online_control": {
+          "count": 2500,
+          "mean": 0.22709015996661036,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 1.141854991146828,
+          "p99": 1.4226320057059632,
+          "max": 2.094700001180172,
+          "min": 0.0
+        },
+        "startup_plan_ms": 11.32530000177212,
+        "filter_time_is_zero": true,
+        "note": "The frozen simulator times the safety filter and the candidate planner advance as two blocks. In the retained-backup path the applied command is read from the already-certified plan, so no quadratic program is solved and the filter block is exactly zero: online control time is planning work. Finer components are not separately instrumented and are not reported as if they were."
+      }
+    },
+    {
+      "case_id": "sc_n6_radial_intersection_76020",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 76020,
+      "noise_seed": 76520,
+      "duration_seconds": 60.0,
+      "admitted": true,
+      "exception": null,
+      "peak_traced_bytes": 3828736,
+      "memory_pass_seconds": 20.0,
+      "retained_planner_state_bytes": 259632,
+      "control_time": {
+        "count": 3000,
+        "mean_ms": 0.10056956659536809,
+        "median_ms": 0.0,
+        "p95_ms": 0.9339099822682329,
+        "p99_ms": 1.334479003271552,
+        "p999_ms": 1.835822205786912,
+        "max_ms": 2.520299982279539
+      },
+      "planning_work_per_sample": {
+        "count": 3000,
+        "mean_ms": 0.10056956659536809,
+        "median_ms": 0.0,
+        "p95_ms": 0.9339099822682329,
+        "p99_ms": 1.334479003271552,
+        "p999_ms": 1.835822205786912,
+        "max_ms": 2.520299982279539
+      },
+      "maximum_uninterrupted_planning_block_ms": 2.520299982279539,
+      "control_threshold_exceedances": 0,
+      "total_expansions": 4560,
+      "maximum_expansions_per_sample": 16,
+      "task_completion": 1.0,
+      "safe_plus_goal_completion": 1.0,
+      "retained_backup_availability_fraction": 1.0,
+      "failure_categories": {
+        "safety_violation": false,
+        "uncertified_fallback": false,
+        "lost_certified_continuation": false,
+        "deadlock": false,
+        "goal_incomplete": false,
+        "waypoint_incomplete": false,
+        "actuation_magnitude_infeasible": false,
+        "actuation_slew_infeasible": false
+      },
+      "maximum_backup_horizon_steps": 161,
+      "pairwise_checks_per_certification": 2415,
+      "terminal_checks_per_certification": 9177,
+      "runtime_decomposition": {
+        "components_timed_by_the_simulator": {
+          "safety_filter_and_retained_command": {
+            "count": 3000,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          },
+          "planner_expansion_and_certification": {
+            "count": 3000,
+            "mean": 0.10056956659536809,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.9339099822682329,
+            "p99": 1.334479003271552,
+            "max": 2.520299982279539,
+            "min": 0.0
+          },
+          "measurement_tube_reset": {
+            "count": 3000,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          }
+        },
+        "active_samples_only": {
+          "planner_active_fraction": 0.101,
+          "planner_expansion_and_certification": {
+            "count": 303,
+            "mean": 0.9957382831224563,
+            "median": 0.9328000014647841,
+            "p75": 1.0517500049900264,
+            "p95": 1.4069000026211143,
+            "p99": 1.8295600055716985,
+            "max": 2.520299982279539,
+            "min": 0.5407999851740897
+          },
+          "total_online_control": {
+            "count": 303,
+            "mean": 0.9957382831224563,
+            "median": 0.9328000014647841,
+            "p75": 1.0517500049900264,
+            "p95": 1.4069000026211143,
+            "p99": 1.8295600055716985,
+            "max": 2.520299982279539,
+            "min": 0.5407999851740897
+          }
+        },
+        "total_online_control": {
+          "count": 3000,
+          "mean": 0.10056956659536809,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.9339099822682329,
+          "p99": 1.334479003271552,
+          "max": 2.520299982279539,
+          "min": 0.0
+        },
+        "startup_plan_ms": 11.880400008521974,
+        "filter_time_is_zero": true,
+        "note": "The frozen simulator times the safety filter and the candidate planner advance as two blocks. In the retained-backup path the applied command is read from the already-certified plan, so no quadratic program is solved and the filter block is exactly zero: online control time is planning work. Finer components are not separately instrumented and are not reported as if they were."
+      }
+    },
+    {
+      "case_id": "sc_n6_radial_obstacle_76021",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 76021,
+      "noise_seed": 76521,
+      "duration_seconds": 60.0,
+      "admitted": true,
+      "exception": null,
+      "peak_traced_bytes": 3869840,
+      "memory_pass_seconds": 20.0,
+      "retained_planner_state_bytes": 259632,
+      "control_time": {
+        "count": 3000,
+        "mean_ms": 0.11907353332693067,
+        "median_ms": 0.0,
+        "p95_ms": 1.1135700086015272,
+        "p99_ms": 1.5016239930991915,
+        "p999_ms": 2.3647339899617053,
+        "max_ms": 3.3592999971006066
+      },
+      "planning_work_per_sample": {
+        "count": 3000,
+        "mean_ms": 0.11907353332693067,
+        "median_ms": 0.0,
+        "p95_ms": 1.1135700086015272,
+        "p99_ms": 1.5016239930991915,
+        "p999_ms": 2.3647339899617053,
+        "max_ms": 3.3592999971006066
+      },
+      "maximum_uninterrupted_planning_block_ms": 3.3592999971006066,
+      "control_threshold_exceedances": 0,
+      "total_expansions": 4392,
+      "maximum_expansions_per_sample": 16,
+      "task_completion": 1.0,
+      "safe_plus_goal_completion": 1.0,
+      "retained_backup_availability_fraction": 1.0,
+      "failure_categories": {
+        "safety_violation": false,
+        "uncertified_fallback": false,
+        "lost_certified_continuation": false,
+        "deadlock": false,
+        "goal_incomplete": false,
+        "waypoint_incomplete": false,
+        "actuation_magnitude_infeasible": false,
+        "actuation_slew_infeasible": false
+      },
+      "maximum_backup_horizon_steps": 153,
+      "pairwise_checks_per_certification": 2295,
+      "terminal_checks_per_certification": 8721,
+      "runtime_decomposition": {
+        "components_timed_by_the_simulator": {
+          "safety_filter_and_retained_command": {
+            "count": 3000,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          },
+          "planner_expansion_and_certification": {
+            "count": 3000,
+            "mean": 0.11907353332693067,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 1.1135700086015272,
+            "p99": 1.5016239930991915,
+            "max": 3.3592999971006066,
+            "min": 0.0
+          },
+          "measurement_tube_reset": {
+            "count": 3000,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          }
+        },
+        "active_samples_only": {
+          "planner_active_fraction": 0.09833333333333333,
+          "planner_expansion_and_certification": {
+            "count": 295,
+            "mean": 1.2109172880704815,
+            "median": 1.118899992434308,
+            "p75": 1.3350500084925443,
+            "p95": 1.6577200061874466,
+            "p99": 2.3726399900624533,
+            "max": 3.3592999971006066,
+            "min": 0.6979000172577798
+          },
+          "total_online_control": {
+            "count": 295,
+            "mean": 1.2109172880704815,
+            "median": 1.118899992434308,
+            "p75": 1.3350500084925443,
+            "p95": 1.6577200061874466,
+            "p99": 2.3726399900624533,
+            "max": 3.3592999971006066,
+            "min": 0.6979000172577798
+          }
+        },
+        "total_online_control": {
+          "count": 3000,
+          "mean": 0.11907353332693067,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 1.1135700086015272,
+          "p99": 1.5016239930991915,
+          "max": 3.3592999971006066,
+          "min": 0.0
+        },
+        "startup_plan_ms": 13.404400000581518,
+        "filter_time_is_zero": true,
+        "note": "The frozen simulator times the safety filter and the candidate planner advance as two blocks. In the retained-backup path the applied command is read from the already-certified plan, so no quadratic program is solved and the filter block is exactly zero: online control time is planning work. Finer components are not separately instrumented and are not reported as if they were."
+      }
+    },
+    {
+      "case_id": "sc_n8_radial_intersection_76030",
+      "agents": 8,
+      "family": "radial_intersection",
+      "scenario_seed": 76030,
+      "noise_seed": 76530,
+      "duration_seconds": 60.0,
+      "admitted": true,
+      "exception": null,
+      "peak_traced_bytes": 5114976,
+      "memory_pass_seconds": 20.0,
+      "retained_planner_state_bytes": 346176,
+      "control_time": {
+        "count": 3000,
+        "mean_ms": 0.2741972333751619,
+        "median_ms": 0.0,
+        "p95_ms": 2.365199993073474,
+        "p99_ms": 3.399525012064259,
+        "p999_ms": 4.105574903776884,
+        "max_ms": 4.338400001870468
+      },
+      "planning_work_per_sample": {
+        "count": 3000,
+        "mean_ms": 0.2741972333751619,
+        "median_ms": 0.0,
+        "p95_ms": 2.365199993073474,
+        "p99_ms": 3.399525012064259,
+        "p999_ms": 4.105574903776884,
+        "max_ms": 4.338400001870468
+      },
+      "maximum_uninterrupted_planning_block_ms": 4.338400001870468,
+      "control_threshold_exceedances": 0,
+      "total_expansions": 4693,
+      "maximum_expansions_per_sample": 16,
+      "task_completion": 1.0,
+      "safe_plus_goal_completion": 1.0,
+      "retained_backup_availability_fraction": 1.0,
+      "failure_categories": {
+        "safety_violation": false,
+        "uncertified_fallback": false,
+        "lost_certified_continuation": false,
+        "deadlock": false,
+        "goal_incomplete": false,
+        "waypoint_incomplete": false,
+        "actuation_magnitude_infeasible": false,
+        "actuation_slew_infeasible": false
+      },
+      "maximum_backup_horizon_steps": 156,
+      "pairwise_checks_per_certification": 4368,
+      "terminal_checks_per_certification": 13104,
+      "runtime_decomposition": {
+        "components_timed_by_the_simulator": {
+          "safety_filter_and_retained_command": {
+            "count": 3000,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          },
+          "planner_expansion_and_certification": {
+            "count": 3000,
+            "mean": 0.2741972333751619,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 2.365199993073474,
+            "p99": 3.399525012064259,
+            "max": 4.338400001870468,
+            "min": 0.0
+          },
+          "measurement_tube_reset": {
+            "count": 3000,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          }
+        },
+        "active_samples_only": {
+          "planner_active_fraction": 0.104,
+          "planner_expansion_and_certification": {
+            "count": 312,
+            "mean": 2.6365118593765566,
+            "median": 2.3628000053577125,
+            "p75": 2.825799980200827,
+            "p95": 3.492644999641925,
+            "p99": 4.103223002457526,
+            "max": 4.338400001870468,
+            "min": 2.0342000061646104
+          },
+          "total_online_control": {
+            "count": 312,
+            "mean": 2.6365118593765566,
+            "median": 2.3628000053577125,
+            "p75": 2.825799980200827,
+            "p95": 3.492644999641925,
+            "p99": 4.103223002457526,
+            "max": 4.338400001870468,
+            "min": 2.0342000061646104
+          }
+        },
+        "total_online_control": {
+          "count": 3000,
+          "mean": 0.2741972333751619,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 2.365199993073474,
+          "p99": 3.399525012064259,
+          "max": 4.338400001870468,
+          "min": 0.0
+        },
+        "startup_plan_ms": 40.53820000262931,
+        "filter_time_is_zero": true,
+        "note": "The frozen simulator times the safety filter and the candidate planner advance as two blocks. In the retained-backup path the applied command is read from the already-certified plan, so no quadratic program is solved and the filter block is exactly zero: online control time is planning work. Finer components are not separately instrumented and are not reported as if they were."
+      }
+    },
+    {
+      "case_id": "sc_n8_radial_obstacle_76031",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 76031,
+      "noise_seed": 76531,
+      "duration_seconds": 60.0,
+      "admitted": true,
+      "exception": null,
+      "peak_traced_bytes": 5200335,
+      "memory_pass_seconds": 20.0,
+      "retained_planner_state_bytes": 346176,
+      "control_time": {
+        "count": 3000,
+        "mean_ms": 0.34109793343426037,
+        "median_ms": 0.0,
+        "p95_ms": 3.055720012343954,
+        "p99_ms": 3.989522993797436,
+        "p999_ms": 5.328261900809606,
+        "max_ms": 5.502899992279708
+      },
+      "planning_work_per_sample": {
+        "count": 3000,
+        "mean_ms": 0.34109793343426037,
+        "median_ms": 0.0,
+        "p95_ms": 3.055720012343954,
+        "p99_ms": 3.989522993797436,
+        "p999_ms": 5.328261900809606,
+        "max_ms": 5.502899992279708
+      },
+      "maximum_uninterrupted_planning_block_ms": 5.502899992279708,
+      "control_threshold_exceedances": 0,
+      "total_expansions": 4688,
+      "maximum_expansions_per_sample": 16,
+      "task_completion": 1.0,
+      "safe_plus_goal_completion": 1.0,
+      "retained_backup_availability_fraction": 1.0,
+      "failure_categories": {
+        "safety_violation": false,
+        "uncertified_fallback": false,
+        "lost_certified_continuation": false,
+        "deadlock": false,
+        "goal_incomplete": false,
+        "waypoint_incomplete": false,
+        "actuation_magnitude_infeasible": false,
+        "actuation_slew_infeasible": false
+      },
+      "maximum_backup_horizon_steps": 153,
+      "pairwise_checks_per_certification": 4284,
+      "terminal_checks_per_certification": 12852,
+      "runtime_decomposition": {
+        "components_timed_by_the_simulator": {
+          "safety_filter_and_retained_command": {
+            "count": 3000,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          },
+          "planner_expansion_and_certification": {
+            "count": 3000,
+            "mean": 0.34109793343426037,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 3.055720012343954,
+            "p99": 3.989522993797436,
+            "max": 5.502899992279708,
+            "min": 0.0
+          },
+          "measurement_tube_reset": {
+            "count": 3000,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          }
+        },
+        "active_samples_only": {
+          "planner_active_fraction": 0.10366666666666667,
+          "planner_expansion_and_certification": {
+            "count": 311,
+            "mean": 3.290333763031451,
+            "median": 3.0491999932564795,
+            "p75": 3.7922500196145847,
+            "p95": 4.38844999007415,
+            "p99": 5.321990000084041,
+            "max": 5.502899992279708,
+            "min": 2.8168999997433275
+          },
+          "total_online_control": {
+            "count": 311,
+            "mean": 3.290333763031451,
+            "median": 3.0491999932564795,
+            "p75": 3.7922500196145847,
+            "p95": 4.38844999007415,
+            "p99": 5.321990000084041,
+            "max": 5.502899992279708,
+            "min": 2.8168999997433275
+          }
+        },
+        "total_online_control": {
+          "count": 3000,
+          "mean": 0.34109793343426037,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 3.055720012343954,
+          "p99": 3.989522993797436,
+          "max": 5.502899992279708,
+          "min": 0.0
+        },
+        "startup_plan_ms": 45.18290000851266,
+        "filter_time_is_zero": true,
+        "note": "The frozen simulator times the safety filter and the candidate planner advance as two blocks. In the retained-backup path the applied command is read from the already-certified plan, so no quadratic program is solved and the filter block is exactly zero: online control time is planning work. Finer components are not separately instrumented and are not reported as if they were."
+      }
+    },
+    {
+      "case_id": "sc_n10_radial_intersection_76040",
+      "agents": 10,
+      "family": "radial_intersection",
+      "scenario_seed": 76040,
+      "noise_seed": 76540,
+      "duration_seconds": 60.0,
+      "admitted": true,
+      "exception": null,
+      "peak_traced_bytes": 6452158,
+      "memory_pass_seconds": 20.0,
+      "retained_planner_state_bytes": 432720,
+      "control_time": {
+        "count": 3000,
+        "mean_ms": 0.26536566648671095,
+        "median_ms": 0.0,
+        "p95_ms": 2.443139976821839,
+        "p99_ms": 3.7567429934278955,
+        "p999_ms": 5.3634513061261115,
+        "max_ms": 5.856700008735061
+      },
+      "planning_work_per_sample": {
+        "count": 3000,
+        "mean_ms": 0.26536566648671095,
+        "median_ms": 0.0,
+        "p95_ms": 2.443139976821839,
+        "p99_ms": 3.7567429934278955,
+        "p999_ms": 5.3634513061261115,
+        "max_ms": 5.856700008735061
+      },
+      "maximum_uninterrupted_planning_block_ms": 5.856700008735061,
+      "control_threshold_exceedances": 0,
+      "total_expansions": 4204,
+      "maximum_expansions_per_sample": 16,
+      "task_completion": 0.0,
+      "safe_plus_goal_completion": 0.0,
+      "retained_backup_availability_fraction": 1.0,
+      "failure_categories": {
+        "safety_violation": false,
+        "uncertified_fallback": false,
+        "lost_certified_continuation": false,
+        "deadlock": true,
+        "goal_incomplete": true,
+        "waypoint_incomplete": true,
+        "actuation_magnitude_infeasible": false,
+        "actuation_slew_infeasible": false
+      },
+      "maximum_backup_horizon_steps": 171,
+      "pairwise_checks_per_certification": 7695,
+      "terminal_checks_per_certification": 19665,
+      "runtime_decomposition": {
+        "components_timed_by_the_simulator": {
+          "safety_filter_and_retained_command": {
+            "count": 3000,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          },
+          "planner_expansion_and_certification": {
+            "count": 3000,
+            "mean": 0.26536566648671095,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 2.443139976821839,
+            "p99": 3.7567429934278955,
+            "max": 5.856700008735061,
+            "min": 0.0
+          },
+          "measurement_tube_reset": {
+            "count": 3000,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          }
+        },
+        "active_samples_only": {
+          "planner_active_fraction": 0.09166666666666666,
+          "planner_expansion_and_certification": {
+            "count": 275,
+            "mean": 2.894898179855028,
+            "median": 2.4852000060491264,
+            "p75": 3.5375499865040183,
+            "p95": 4.722730003413745,
+            "p99": 5.4026380029972625,
+            "max": 5.856700008735061,
+            "min": 2.3345999943558127
+          },
+          "total_online_control": {
+            "count": 275,
+            "mean": 2.894898179855028,
+            "median": 2.4852000060491264,
+            "p75": 3.5375499865040183,
+            "p95": 4.722730003413745,
+            "p99": 5.4026380029972625,
+            "max": 5.856700008735061,
+            "min": 2.3345999943558127
+          }
+        },
+        "total_online_control": {
+          "count": 3000,
+          "mean": 0.26536566648671095,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 2.443139976821839,
+          "p99": 3.7567429934278955,
+          "max": 5.856700008735061,
+          "min": 0.0
+        },
+        "startup_plan_ms": 52.39850000361912,
+        "filter_time_is_zero": true,
+        "note": "The frozen simulator times the safety filter and the candidate planner advance as two blocks. In the retained-backup path the applied command is read from the already-certified plan, so no quadratic program is solved and the filter block is exactly zero: online control time is planning work. Finer components are not separately instrumented and are not reported as if they were."
+      }
+    },
+    {
+      "case_id": "sc_n10_radial_obstacle_76041",
+      "agents": 10,
+      "family": "radial_obstacle",
+      "scenario_seed": 76041,
+      "noise_seed": 76541,
+      "duration_seconds": 60.0,
+      "admitted": true,
+      "exception": null,
+      "peak_traced_bytes": 7002339,
+      "memory_pass_seconds": 20.0,
+      "retained_planner_state_bytes": 432720,
+      "control_time": {
+        "count": 3000,
+        "mean_ms": 0.3258641332310314,
+        "median_ms": 0.0,
+        "p95_ms": 3.0267349968198687,
+        "p99_ms": 4.265832001983653,
+        "p999_ms": 6.598714512510926,
+        "max_ms": 7.340500014834106
+      },
+      "planning_work_per_sample": {
+        "count": 3000,
+        "mean_ms": 0.3258641332310314,
+        "median_ms": 0.0,
+        "p95_ms": 3.0267349968198687,
+        "p99_ms": 4.265832001983653,
+        "p999_ms": 6.598714512510926,
+        "max_ms": 7.340500014834106
+      },
+      "maximum_uninterrupted_planning_block_ms": 7.340500014834106,
+      "control_threshold_exceedances": 0,
+      "total_expansions": 4393,
+      "maximum_expansions_per_sample": 16,
+      "task_completion": 0.0,
+      "safe_plus_goal_completion": 0.0,
+      "retained_backup_availability_fraction": 1.0,
+      "failure_categories": {
+        "safety_violation": false,
+        "uncertified_fallback": false,
+        "lost_certified_continuation": false,
+        "deadlock": true,
+        "goal_incomplete": true,
+        "waypoint_incomplete": true,
+        "actuation_magnitude_infeasible": false,
+        "actuation_slew_infeasible": false
+      },
+      "maximum_backup_horizon_steps": 187,
+      "pairwise_checks_per_certification": 8415,
+      "terminal_checks_per_certification": 21505,
+      "runtime_decomposition": {
+        "components_timed_by_the_simulator": {
+          "safety_filter_and_retained_command": {
+            "count": 3000,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          },
+          "planner_expansion_and_certification": {
+            "count": 3000,
+            "mean": 0.3258641332310314,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 3.0267349968198687,
+            "p99": 4.265832001983653,
+            "max": 7.340500014834106,
+            "min": 0.0
+          },
+          "measurement_tube_reset": {
+            "count": 3000,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          }
+        },
+        "active_samples_only": {
+          "planner_active_fraction": 0.096,
+          "planner_expansion_and_certification": {
+            "count": 288,
+            "mean": 3.3944180544899103,
+            "median": 3.0465500167338178,
+            "p75": 3.346624980622437,
+            "p95": 5.009940003219526,
+            "p99": 6.600585007981863,
+            "max": 7.340500014834106,
+            "min": 2.8811999945901334
+          },
+          "total_online_control": {
+            "count": 288,
+            "mean": 3.3944180544899103,
+            "median": 3.0465500167338178,
+            "p75": 3.346624980622437,
+            "p95": 5.009940003219526,
+            "p99": 6.600585007981863,
+            "max": 7.340500014834106,
+            "min": 2.8811999945901334
+          }
+        },
+        "total_online_control": {
+          "count": 3000,
+          "mean": 0.3258641332310314,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 3.0267349968198687,
+          "p99": 4.265832001983653,
+          "max": 7.340500014834106,
+          "min": 0.0
+        },
+        "startup_plan_ms": 54.48760002036579,
+        "filter_time_is_zero": true,
+        "note": "The frozen simulator times the safety filter and the candidate planner advance as two blocks. In the retained-backup path the applied command is read from the already-certified plan, so no quadratic program is solved and the filter block is exactly zero: online control time is planning work. Finer components are not separately instrumented and are not reported as if they were."
+      }
+    },
+    {
+      "case_id": "sc_n12_radial_intersection_76050",
+      "agents": 12,
+      "family": "radial_intersection",
+      "scenario_seed": 76050,
+      "noise_seed": 76550,
+      "duration_seconds": 60.0,
+      "admitted": true,
+      "exception": null,
+      "peak_traced_bytes": 8276616,
+      "memory_pass_seconds": 20.0,
+      "retained_planner_state_bytes": 519264,
+      "control_time": {
+        "count": 3000,
+        "mean_ms": 0.2035493666868812,
+        "median_ms": 0.0,
+        "p95_ms": 2.5064200221095234,
+        "p99_ms": 3.8617730099940655,
+        "p999_ms": 6.54720819796787,
+        "max_ms": 8.336200000485405
+      },
+      "planning_work_per_sample": {
+        "count": 3000,
+        "mean_ms": 0.2035493666868812,
+        "median_ms": 0.0,
+        "p95_ms": 2.5064200221095234,
+        "p99_ms": 3.8617730099940655,
+        "p999_ms": 6.54720819796787,
+        "max_ms": 8.336200000485405
+      },
+      "maximum_uninterrupted_planning_block_ms": 8.336200000485405,
+      "control_threshold_exceedances": 0,
+      "total_expansions": 2944,
+      "maximum_expansions_per_sample": 16,
+      "task_completion": 0.0,
+      "safe_plus_goal_completion": 0.0,
+      "retained_backup_availability_fraction": 1.0,
+      "failure_categories": {
+        "safety_violation": false,
+        "uncertified_fallback": false,
+        "lost_certified_continuation": false,
+        "deadlock": true,
+        "goal_incomplete": true,
+        "waypoint_incomplete": true,
+        "actuation_magnitude_infeasible": false,
+        "actuation_slew_infeasible": false
+      },
+      "maximum_backup_horizon_steps": 125,
+      "pairwise_checks_per_certification": 8250,
+      "terminal_checks_per_certification": 18750,
+      "runtime_decomposition": {
+        "components_timed_by_the_simulator": {
+          "safety_filter_and_retained_command": {
+            "count": 3000,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          },
+          "planner_expansion_and_certification": {
+            "count": 3000,
+            "mean": 0.2035493666868812,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 2.5064200221095234,
+            "p99": 3.8617730099940655,
+            "max": 8.336200000485405,
+            "min": 0.0
+          },
+          "measurement_tube_reset": {
+            "count": 3000,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          }
+        },
+        "active_samples_only": {
+          "planner_active_fraction": 0.06433333333333334,
+          "planner_expansion_and_certification": {
+            "count": 193,
+            "mean": 3.1639797930603297,
+            "median": 2.6996000087819993,
+            "p75": 3.804299980401993,
+            "p95": 5.459700000938018,
+            "p99": 6.715787979774165,
+            "max": 8.336200000485405,
+            "min": 2.44609999936074
+          },
+          "total_online_control": {
+            "count": 193,
+            "mean": 3.1639797930603297,
+            "median": 2.6996000087819993,
+            "p75": 3.804299980401993,
+            "p95": 5.459700000938018,
+            "p99": 6.715787979774165,
+            "max": 8.336200000485405,
+            "min": 2.44609999936074
+          }
+        },
+        "total_online_control": {
+          "count": 3000,
+          "mean": 0.2035493666868812,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 2.5064200221095234,
+          "p99": 3.8617730099940655,
+          "max": 8.336200000485405,
+          "min": 0.0
+        },
+        "startup_plan_ms": 65.20260000252165,
+        "filter_time_is_zero": true,
+        "note": "The frozen simulator times the safety filter and the candidate planner advance as two blocks. In the retained-backup path the applied command is read from the already-certified plan, so no quadratic program is solved and the filter block is exactly zero: online control time is planning work. Finer components are not separately instrumented and are not reported as if they were."
+      }
+    },
+    {
+      "case_id": "sc_n12_radial_obstacle_76051",
+      "agents": 12,
+      "family": "radial_obstacle",
+      "scenario_seed": 76051,
+      "noise_seed": 76551,
+      "duration_seconds": 60.0,
+      "admitted": true,
+      "exception": null,
+      "peak_traced_bytes": 8001870,
+      "memory_pass_seconds": 20.0,
+      "retained_planner_state_bytes": 519264,
+      "control_time": {
+        "count": 3000,
+        "mean_ms": 0.3398913999068706,
+        "median_ms": 0.0,
+        "p95_ms": 3.211034975538496,
+        "p99_ms": 4.594944002747062,
+        "p999_ms": 7.899732994585072,
+        "max_ms": 8.705000014742836
+      },
+      "planning_work_per_sample": {
+        "count": 3000,
+        "mean_ms": 0.3398913999068706,
+        "median_ms": 0.0,
+        "p95_ms": 3.211034975538496,
+        "p99_ms": 4.594944002747062,
+        "p999_ms": 7.899732994585072,
+        "max_ms": 8.705000014742836
+      },
+      "maximum_uninterrupted_planning_block_ms": 8.705000014742836,
+      "control_threshold_exceedances": 0,
+      "total_expansions": 4107,
+      "maximum_expansions_per_sample": 16,
+      "task_completion": 0.0,
+      "safe_plus_goal_completion": 0.0,
+      "retained_backup_availability_fraction": 1.0,
+      "failure_categories": {
+        "safety_violation": false,
+        "uncertified_fallback": false,
+        "lost_certified_continuation": false,
+        "deadlock": true,
+        "goal_incomplete": true,
+        "waypoint_incomplete": true,
+        "actuation_magnitude_infeasible": false,
+        "actuation_slew_infeasible": false
+      },
+      "maximum_backup_horizon_steps": 169,
+      "pairwise_checks_per_certification": 11154,
+      "terminal_checks_per_certification": 25350,
+      "runtime_decomposition": {
+        "components_timed_by_the_simulator": {
+          "safety_filter_and_retained_command": {
+            "count": 3000,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          },
+          "planner_expansion_and_certification": {
+            "count": 3000,
+            "mean": 0.3398913999068706,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 3.211034975538496,
+            "p99": 4.594944002747062,
+            "max": 8.705000014742836,
+            "min": 0.0
+          },
+          "measurement_tube_reset": {
+            "count": 3000,
+            "mean": 0.0,
+            "median": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "min": 0.0
+          }
+        },
+        "active_samples_only": {
+          "planner_active_fraction": 0.09133333333333334,
+          "planner_expansion_and_certification": {
+            "count": 274,
+            "mean": 3.721438685111722,
+            "median": 3.240549995098263,
+            "p75": 4.306724993512034,
+            "p95": 6.360595005389763,
+            "p99": 7.908609991718548,
+            "max": 8.705000014742836,
+            "min": 2.9891000012867153
+          },
+          "total_online_control": {
+            "count": 274,
+            "mean": 3.721438685111722,
+            "median": 3.240549995098263,
+            "p75": 4.306724993512034,
+            "p95": 6.360595005389763,
+            "p99": 7.908609991718548,
+            "max": 8.705000014742836,
+            "min": 2.9891000012867153
+          }
+        },
+        "total_online_control": {
+          "count": 3000,
+          "mean": 0.3398913999068706,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 3.211034975538496,
+          "p99": 4.594944002747062,
+          "max": 8.705000014742836,
+          "min": 0.0
+        },
+        "startup_plan_ms": 63.90049998299219,
+        "filter_time_is_zero": true,
+        "note": "The frozen simulator times the safety filter and the candidate planner advance as two blocks. In the retained-backup path the applied command is read from the already-certified plan, so no quadratic program is solved and the filter block is exactly zero: online control time is planning work. Finer components are not separately instrumented and are not reported as if they were."
+      }
+    },
+    {
+      "case_id": "sc_n16_radial_intersection_76060",
+      "agents": 16,
+      "family": "radial_intersection",
+      "scenario_seed": 76060,
+      "noise_seed": 76560,
+      "duration_seconds": 60.0,
+      "admitted": false,
+      "rejection_reason": "terminal_preflight_failure",
+      "generator_failure_reason": ""
+    },
+    {
+      "case_id": "sc_n16_radial_obstacle_76061",
+      "agents": 16,
+      "family": "radial_obstacle",
+      "scenario_seed": 76061,
+      "noise_seed": 76561,
+      "duration_seconds": 60.0,
+      "admitted": false,
+      "rejection_reason": "terminal_preflight_failure",
+      "generator_failure_reason": ""
+    }
+  ]
+}

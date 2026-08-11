@@ -1,0 +1,23 @@
+{
+  "protocol": "wp2_safety_manuscript_protected_v2",
+  "frozen_date": "2026-07-29",
+  "configuration_status": "frozen_pending_human_signoff",
+  "base_configuration_sha256": "3b7cdc2475e5f404a9eab4707b6980f7f9ba53a4c9d0b748fc56cfb9346677d2",
+  "seed_shift": 2000,
+  "implementation_sha256": "587ff6a5db65a8731d195fd1b1aca215d9520933cee7d558c4101ad3bdeef55b",
+  "hardware_record_sha256": "ff50fbc7b1f4e6af4549c90470bb5e0f1322897f45951c02d6c0ce82ac67f912",
+  "manifest_sha256": "bb7f8a51cf5f1f578e8c296a7120ff5dc34a3039be58837ac3cf45e6103e6272",
+  "retired_seed_roles": {
+    "scenario_seed_half_open_range": [60000, 60404],
+    "noise_seed_half_open_range": [61000, 61037]
+  },
+  "checkpoint_contract": {
+    "writer": "fsync_then_replace_with_cooperative_lock_and_bounded_retry",
+    "monitor": "read_wp2_protected_status.py_only",
+    "replace_attempts": 80,
+    "persistent_failure": "terminate_and_preserve_temporary_checkpoint"
+  },
+  "protected_seeds_accessed": false,
+  "execution_requires_external_authorization": true,
+  "scientific_design": "Identical to protected V1 after a +2000 shift of every scenario seed, noise seed, selector, and case identifier. No controller, condition, scenario count, ablation, hard rule, stop rule, or statistic changed."
+}

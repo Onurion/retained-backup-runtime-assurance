@@ -1,0 +1,27 @@
+{
+  "protocol": "wp2_terminal_guidance_diagnosis_v1",
+  "frozen_date": "2026-07-28",
+  "protected_seeds_accessed": false,
+  "sample_period_seconds": 0.02,
+  "uncertainty": {
+    "position_error_inf_m": 0.005,
+    "velocity_error_inf_mps": 0.01,
+    "process_acceleration_inf_mps2": 0.03
+  },
+  "terminal_construction_slack_m": 0.02,
+  "terminal_guidance_slack_m": 0.02,
+  "mission_prefix_steps": 25,
+  "cases": [
+    {"seed": 54400, "duration_seconds": 35.0},
+    {"seed": 54401, "duration_seconds": 35.0},
+    {"seed": 54402, "duration_seconds": 35.0},
+    {"seed": 54403, "duration_seconds": 35.0}
+  ],
+  "hard_pass_rules": {
+    "maximum_action_limit_ratio": 1.000000000001,
+    "maximum_slew_ratio": 1.000000000001,
+    "maximum_case_p99_control_ms": 20.0
+  },
+  "retired_seed_ranges": [[54000, 54106], [54200, 54207], [54300, 54303]],
+  "protected_seed_range": [60000, 64999]
+}

@@ -1,0 +1,58 @@
+{
+  "protocol": "wp2_replacement_required_v1",
+  "cases_per_arm": 8,
+  "arms": {
+    "retained_replacement": {
+      "cases": 8,
+      "outcomes": {
+        "completed_released_mission": 8
+      },
+      "missions_completed": 8,
+      "replacement_installed": 8,
+      "certified_command_lost": 0,
+      "later_unavailability_absorbed": 8,
+      "final_goal_distance_m": {
+        "min": 0.15913776300219193,
+        "max": 0.17077125376228794
+      }
+    },
+    "solve_dependent": {
+      "cases": 8,
+      "outcomes": {
+        "lost_certified_command": 8
+      },
+      "missions_completed": 0,
+      "replacement_installed": 8,
+      "certified_command_lost": 8,
+      "later_unavailability_absorbed": 0,
+      "final_goal_distance_m": {
+        "min": 3.237341176976278,
+        "max": 3.4374251709024737
+      }
+    },
+    "retained_no_replacement": {
+      "cases": 8,
+      "outcomes": {
+        "safe_intermediate_hover": 8
+      },
+      "missions_completed": 0,
+      "replacement_installed": 0,
+      "certified_command_lost": 0,
+      "later_unavailability_absorbed": 8,
+      "final_goal_distance_m": {
+        "min": 3.1818925226762462,
+        "max": 3.3821691357314116
+      }
+    }
+  },
+  "all_candidates_valid": true,
+  "all_candidates_aligned": true,
+  "minimum_pairwise_reserve_m": 0.7708727155804291,
+  "maximum_action_limit_ratio": 0.956630034052099,
+  "maximum_slew_limit_ratio": 0.7328943115676507,
+  "source_final_goal_distance_m": {
+    "min": 3.181426265739835,
+    "max": 3.381702188495494
+  },
+  "claim": "In these eight staged two- and four-agent cases, mission completion required an aligned replacement. Retaining the installed suffix preserved a certified command at a later unavailable planning opportunity; discarding it did not. This is a mechanism ablation, not a general liveness or superiority result."
+}

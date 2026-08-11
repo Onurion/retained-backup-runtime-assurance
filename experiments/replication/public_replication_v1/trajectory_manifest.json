@@ -1,0 +1,1786 @@
+{
+  "campaign": "public_replication_v1",
+  "archived_arrays": {
+    "states": "true simulated state; recompute separation independently",
+    "measured_states": "what the controller saw",
+    "actions_applied": "recompute magnitude and slew feasibility",
+    "pairwise_barriers": "simulator's own pairwise barrier values",
+    "obstacle_barriers": "simulator's own obstacle barrier values",
+    "safety_solve_ms": "raw per-sample online control time",
+    "backup_plan_build_ms": "raw per-sample planning work",
+    "backup_plan_available": "per-sample retained-continuation record",
+    "safety_fallback": "per-sample uncertified-fallback record",
+    "safety_deadline_miss": "per-sample deadline record",
+    "mission_action_admitted": "per-sample candidate installation record",
+    "mission_action_plan_certified": "per-sample candidate certification record"
+  },
+  "dtype": "float32 for floating arrays, bool for flags",
+  "entry_count": 196,
+  "total_bytes": 242856028,
+  "entries": [
+    {
+      "path": "trajectories/rp_n2_crossing_80000__P.npz",
+      "case_id": "rp_n2_crossing_80000",
+      "condition": "P",
+      "bytes": 199126,
+      "sha256": "2581f5d2a4e95e11b5762c339ec288799d0d0f7e427853215e291072948e5998",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80000__N.npz",
+      "case_id": "rp_n2_crossing_80000",
+      "condition": "N",
+      "bytes": 197864,
+      "sha256": "6f4e1e842bada36b27d931e3b992a8402547753a34065529dd4bd84aae517efe",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80000__D0.npz",
+      "case_id": "rp_n2_crossing_80000",
+      "condition": "D0",
+      "bytes": 209375,
+      "sha256": "21dbfca96e65af4559e103e5a79f781932e7674ab16964c7270cb7ba74e38eaa",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80000__L_DR.npz",
+      "case_id": "rp_n2_crossing_80000",
+      "condition": "L_DR",
+      "bytes": 203532,
+      "sha256": "201b7d11af5013cbbe15d85c623ea71e323a620249ca5a9e72376a068743c607",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80000__L_CE.npz",
+      "case_id": "rp_n2_crossing_80000",
+      "condition": "L_CE",
+      "bytes": 203431,
+      "sha256": "bc647bfd6efd8a30c994aed85c36c608dc30d24fbd364f6294c1007f0de7498a",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80001__P.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80001",
+      "condition": "P",
+      "bytes": 212849,
+      "sha256": "30797b8ed41f190b70bb4a337b36faf9af649da6f7cd1792a0aff3f8f0486e72",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80001__N.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80001",
+      "condition": "N",
+      "bytes": 207154,
+      "sha256": "607083dfe766d1796ac3381fdb5ec55054311a96cc2ebf5d8eff9eb9517dae83",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80001__D0.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80001",
+      "condition": "D0",
+      "bytes": 224149,
+      "sha256": "d61169a41d3c15b9cc6cace6b59e133c92e63649748b6c6f89170c0657bc78fe",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80001__L_DR.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80001",
+      "condition": "L_DR",
+      "bytes": 213863,
+      "sha256": "8d88d04bd463d74ea77ed28a0d7fbc2b4b22c8a26541caac8c7880a4564eecad",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80001__L_CE.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80001",
+      "condition": "L_CE",
+      "bytes": 220541,
+      "sha256": "de25cf6e66019133ba69fdb498372705c6f392b1262a0b6a9f8cd4fcc93ec449",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80002__P.npz",
+      "case_id": "rp_n2_crossing_80002",
+      "condition": "P",
+      "bytes": 195868,
+      "sha256": "979195cfe7c8418f1f96c19d158062ee383d3dfcb1d984e5fb8ba9604668bf0d",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80002__N.npz",
+      "case_id": "rp_n2_crossing_80002",
+      "condition": "N",
+      "bytes": 195601,
+      "sha256": "c658f2cef326e65f577a9b5204c39addf91516eae731c4640bce36ef838e29ee",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80002__D0.npz",
+      "case_id": "rp_n2_crossing_80002",
+      "condition": "D0",
+      "bytes": 209210,
+      "sha256": "6a085e05418bd181e84d1d968e10f3e193aa54682b51a8007d95edea052091f9",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80002__L_DR.npz",
+      "case_id": "rp_n2_crossing_80002",
+      "condition": "L_DR",
+      "bytes": 202887,
+      "sha256": "1156f2a85c9f48c2ecb363e316c19938142c35f8203d2ae2838e626978fc7337",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80002__L_CE.npz",
+      "case_id": "rp_n2_crossing_80002",
+      "condition": "L_CE",
+      "bytes": 202997,
+      "sha256": "da609257fa9993ed788f7d8dec2fddc17da09c096c5d9b6f44fee221fccb769c",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80003__P.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80003",
+      "condition": "P",
+      "bytes": 213083,
+      "sha256": "57285b4bd2f210e6a4f3c96bcb3f42ae552f83e10a6309b0b577140f5259feb5",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80003__N.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80003",
+      "condition": "N",
+      "bytes": 207499,
+      "sha256": "61743efe85b85b49116150170575194ccd9feb44f73a9a968530ec6db3a91574",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80003__D0.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80003",
+      "condition": "D0",
+      "bytes": 222374,
+      "sha256": "4d7fb20a47c4828d0dd5c1623fe047e783a4626a353e0aeab40896a9c98ff59d",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80003__L_DR.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80003",
+      "condition": "L_DR",
+      "bytes": 216117,
+      "sha256": "98390cf280440cc91fad798247b4a80de1599f4aff702497fe2ac542ffd2732a",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80003__L_CE.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80003",
+      "condition": "L_CE",
+      "bytes": 220608,
+      "sha256": "9fe66969c617c6d13e5cfbae206bbdca79f698a8b2b15233414028c64e5cf026",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80004__P.npz",
+      "case_id": "rp_n2_crossing_80004",
+      "condition": "P",
+      "bytes": 197958,
+      "sha256": "b0d0cb3ab0d491253a9a02b70c312ea70a05d5cbc9b5fdb96433d0e7e8a3b83f",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80004__N.npz",
+      "case_id": "rp_n2_crossing_80004",
+      "condition": "N",
+      "bytes": 197812,
+      "sha256": "a3682a556a364521112a974fb2a096b275aea6a1c6e8980528a730373428d890",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80004__D0.npz",
+      "case_id": "rp_n2_crossing_80004",
+      "condition": "D0",
+      "bytes": 209516,
+      "sha256": "efed1c5ca5d862ec65a95caa788c882fa5cebeda62e23ecd461960694f6c8fc7",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80004__L_DR.npz",
+      "case_id": "rp_n2_crossing_80004",
+      "condition": "L_DR",
+      "bytes": 203524,
+      "sha256": "be87cc1544bfe8b244494bd64413a24c9adb5da42957f38059306e7b6d90ea86",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80004__L_CE.npz",
+      "case_id": "rp_n2_crossing_80004",
+      "condition": "L_CE",
+      "bytes": 203706,
+      "sha256": "0d771bdb595a200d6fe7f7d602ff183052b13fd68b7eedc8be3ae831cb37540a",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80005__P.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80005",
+      "condition": "P",
+      "bytes": 213225,
+      "sha256": "8903dba5dc592e0f5666acf854b36d41d414d13e4eba157e096b82da355887fd",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80005__N.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80005",
+      "condition": "N",
+      "bytes": 207811,
+      "sha256": "39318cb74aa4c6c4ff2d44e584fc156fbee92ad985016ecf9f7ac7c51153ed52",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80005__D0.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80005",
+      "condition": "D0",
+      "bytes": 223721,
+      "sha256": "1f019d4ef550faaf60c7ea76435e743649aef302b8dbd10987a246cf7ee1d19c",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80005__L_DR.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80005",
+      "condition": "L_DR",
+      "bytes": 214825,
+      "sha256": "80250fd64d1f9ff7fd546ce9bec452db16619b0aafbbd84192b8eae1bc2ef67f",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80005__L_CE.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80005",
+      "condition": "L_CE",
+      "bytes": 221409,
+      "sha256": "49b76805b928226ee64645195af630885f6ef1e333a0311582a3132ea97b4262",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80006__P.npz",
+      "case_id": "rp_n2_crossing_80006",
+      "condition": "P",
+      "bytes": 196851,
+      "sha256": "3ece474e6829ca28ece645bf5c8144de1b0f1ceb87f0d71f35216981f03563c2",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80006__N.npz",
+      "case_id": "rp_n2_crossing_80006",
+      "condition": "N",
+      "bytes": 196321,
+      "sha256": "ed0a96797dd7e9bb3f9c718042290d6077d3b2f2e1b3007512d91775709fcb58",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80006__D0.npz",
+      "case_id": "rp_n2_crossing_80006",
+      "condition": "D0",
+      "bytes": 207957,
+      "sha256": "b3a1984e91ec499942d36a564b2c022c359cb6930a3a8e0d3d3662d94c80b48a",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80006__L_DR.npz",
+      "case_id": "rp_n2_crossing_80006",
+      "condition": "L_DR",
+      "bytes": 203117,
+      "sha256": "31e7e6a1aaa1479422de35285d0a10260d3cb1921905514f2dfbf1585418d7aa",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80006__L_CE.npz",
+      "case_id": "rp_n2_crossing_80006",
+      "condition": "L_CE",
+      "bytes": 203261,
+      "sha256": "7ea09e312d22b3028dc72f35f08d4a33add139165fd65618c287d4f3cebee510",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80007__P.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80007",
+      "condition": "P",
+      "bytes": 212863,
+      "sha256": "779ab0c5ec302b81463d0dbbf295a39e11e87ee034e11a6221d9e74347c769cf",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80007__N.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80007",
+      "condition": "N",
+      "bytes": 206860,
+      "sha256": "050d6d8a2064452595d3a8e081d6e202b6fb2e1a61fb0b24154d2d4b22b0758a",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80007__D0.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80007",
+      "condition": "D0",
+      "bytes": 221643,
+      "sha256": "325aa8c9b6c974ca1bdfee9ea1fa07a276784a2409fbd2146b2f7299d0f2500f",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80007__L_DR.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80007",
+      "condition": "L_DR",
+      "bytes": 214340,
+      "sha256": "acf375241a89af859ac3922c5e19c58e5f7c60725a106a71ed70008c31424c8a",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80007__L_CE.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80007",
+      "condition": "L_CE",
+      "bytes": 220654,
+      "sha256": "6b0012949baf94e6960acabba1fa2bd0681c55032da2b62b736cbb3949f6c947",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80008__P.npz",
+      "case_id": "rp_n2_crossing_80008",
+      "condition": "P",
+      "bytes": 196977,
+      "sha256": "51d2188a7910ec5ce827eb06f4af7d533ee92c35571e81f1ed9b499cc51e98a7",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80008__N.npz",
+      "case_id": "rp_n2_crossing_80008",
+      "condition": "N",
+      "bytes": 196628,
+      "sha256": "f663bf51cc6362465dd66a36e091db6e60fff27ddf5a7dcb0096ec7e1dbeffb6",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80008__D0.npz",
+      "case_id": "rp_n2_crossing_80008",
+      "condition": "D0",
+      "bytes": 208361,
+      "sha256": "cd0a8146519620f162dacbc05df4de33bf6a5f8f27efd1c023a30d97763249e0",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80008__L_DR.npz",
+      "case_id": "rp_n2_crossing_80008",
+      "condition": "L_DR",
+      "bytes": 202617,
+      "sha256": "05388bef47c38cb98684359f53bf2bb6e555bc879ed9cdd1281bb470b5e23490",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_crossing_80008__L_CE.npz",
+      "case_id": "rp_n2_crossing_80008",
+      "condition": "L_CE",
+      "bytes": 202634,
+      "sha256": "1b928aee4a719fc3bea63401e3b4188f57ec2271b20f1f0c5a4c1d2b8c0266ca",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80009__P.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80009",
+      "condition": "P",
+      "bytes": 211708,
+      "sha256": "84f0417e5c804db567c81c1ac85964861fc3d2b94a597e8d3108a956637b9c13",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80009__N.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80009",
+      "condition": "N",
+      "bytes": 207157,
+      "sha256": "a573cb69d190a63a316f4556b6d4d7dd650eb0d90a682e1df8aea064810c7bb4",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80009__D0.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80009",
+      "condition": "D0",
+      "bytes": 225791,
+      "sha256": "c868862125dee0424d6d65728c794b122bbaf5544cf77688c249860d79f6cfba",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80009__L_DR.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80009",
+      "condition": "L_DR",
+      "bytes": 214398,
+      "sha256": "940b0133ce80c3624dd085081ea1ffba8a796c91bfcff80339533120b06cd2f4",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n2_terminal_admissible_obstacle_80009__L_CE.npz",
+      "case_id": "rp_n2_terminal_admissible_obstacle_80009",
+      "condition": "L_CE",
+      "bytes": 220700,
+      "sha256": "7e3fc8b349dce8e9cfe0c39be527d81653b468d008b2679e3654636f9c2b9fa1",
+      "control_samples": 1750,
+      "agents": 2
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80100__P.npz",
+      "case_id": "rp_n4_rrs_intersection_80100",
+      "condition": "P",
+      "bytes": 600487,
+      "sha256": "bd2ce1bf10b7c449ab8e787c0700fbe9f5805dbec8709a0d6a7fb137b3c708bc",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80100__N.npz",
+      "case_id": "rp_n4_rrs_intersection_80100",
+      "condition": "N",
+      "bytes": 593130,
+      "sha256": "5d4b8b34ca05d39997d1a7ffbcb81bc368d86248b1ac53704485837e451498b3",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80100__D0.npz",
+      "case_id": "rp_n4_rrs_intersection_80100",
+      "condition": "D0",
+      "bytes": 622932,
+      "sha256": "29bb7fc70f296f92ec1021c4fb8bd67d2f1d26fd221bbc8a1872ccd34a338acd",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80100__L_DR.npz",
+      "case_id": "rp_n4_rrs_intersection_80100",
+      "condition": "L_DR",
+      "bytes": 607274,
+      "sha256": "4f1548b1395f0bb89db088a17e5a530bedee572289e3510c9c002d6258f91b21",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80100__L_CE.npz",
+      "case_id": "rp_n4_rrs_intersection_80100",
+      "condition": "L_CE",
+      "bytes": 617230,
+      "sha256": "51f49613e23fbd65a14843be7128c00576fd4b958d23328132202c058da3be38",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80101__P.npz",
+      "case_id": "rp_n4_obstacle_80101",
+      "condition": "P",
+      "bytes": 620982,
+      "sha256": "8ee3080df933297d5b13f1ffbb406d45442e308aee03195d6fe3605b7d146172",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80101__N.npz",
+      "case_id": "rp_n4_obstacle_80101",
+      "condition": "N",
+      "bytes": 613468,
+      "sha256": "f248e8b35f754a02eacffbc58d886a1e834d6e9b0c1543ae8ca42d6e17914460",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80101__D0.npz",
+      "case_id": "rp_n4_obstacle_80101",
+      "condition": "D0",
+      "bytes": 641981,
+      "sha256": "cead46fee9baeac1870470b66aee6e8d59ca3f73c69255bb576db308e9585517",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80101__L_DR.npz",
+      "case_id": "rp_n4_obstacle_80101",
+      "condition": "L_DR",
+      "bytes": 622520,
+      "sha256": "4632024f0a2f1856c7abb6acc028a67a55d63874273c396f6892fef4781b7703",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80101__L_CE.npz",
+      "case_id": "rp_n4_obstacle_80101",
+      "condition": "L_CE",
+      "bytes": 624353,
+      "sha256": "71fdef0b2648676a040babd1854ed64c4193471b1382d4f99925a5b62afbba17",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80102__P.npz",
+      "case_id": "rp_n4_rrs_intersection_80102",
+      "condition": "P",
+      "bytes": 591856,
+      "sha256": "f089b035ab783506b5cd8954a8f8a77a4726ed20ac0350aad39c904bda752f23",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80102__N.npz",
+      "case_id": "rp_n4_rrs_intersection_80102",
+      "condition": "N",
+      "bytes": 586891,
+      "sha256": "15bb52250b875d7863fb28291265815c0f279ddeadea390d1e76d286875d5aa9",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80102__D0.npz",
+      "case_id": "rp_n4_rrs_intersection_80102",
+      "condition": "D0",
+      "bytes": 623350,
+      "sha256": "08907933e160112d50f8c0922d011846b510675ae102c3fa186a933da2accaf5",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80102__L_DR.npz",
+      "case_id": "rp_n4_rrs_intersection_80102",
+      "condition": "L_DR",
+      "bytes": 597810,
+      "sha256": "4c1f521db1c8541f45a2b25e9815f5e60aa213c4836cb6587c9b3b23b2604d4d",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80102__L_CE.npz",
+      "case_id": "rp_n4_rrs_intersection_80102",
+      "condition": "L_CE",
+      "bytes": 616629,
+      "sha256": "b32bbd8820c506cd757104408116a63029b966ecf8d3be1d151d9f692ee28d41",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80103__P.npz",
+      "case_id": "rp_n4_obstacle_80103",
+      "condition": "P",
+      "bytes": 626022,
+      "sha256": "63e0c1410341c4367af5a2262722cf0e67b9892104cf621599bb69be4aa687bb",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80103__N.npz",
+      "case_id": "rp_n4_obstacle_80103",
+      "condition": "N",
+      "bytes": 617735,
+      "sha256": "e9bd3c4a42ef92b60a5438acc8028baf93c88f831e939283c4437579b940e6ea",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80103__D0.npz",
+      "case_id": "rp_n4_obstacle_80103",
+      "condition": "D0",
+      "bytes": 655350,
+      "sha256": "4dd38330d4ee5d7bed3a77fe21a5ed141bdb9f6fcdfe19884d0ac237a23aee52",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80103__L_DR.npz",
+      "case_id": "rp_n4_obstacle_80103",
+      "condition": "L_DR",
+      "bytes": 625025,
+      "sha256": "b9bc1d77e9708939b6d95e237e5c60140c2a15b87d26b3163b2615eabb556e87",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80103__L_CE.npz",
+      "case_id": "rp_n4_obstacle_80103",
+      "condition": "L_CE",
+      "bytes": 627913,
+      "sha256": "5a25a81dada1bcde9332ca35a13e98121be4d0e1ce7fb5e7673fe390923a7b9c",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80104__P.npz",
+      "case_id": "rp_n4_rrs_intersection_80104",
+      "condition": "P",
+      "bytes": 594937,
+      "sha256": "550b71c3555f5547b80d55eac0205b0910cd9c08631afde6febd13f0fff6e9d3",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80104__N.npz",
+      "case_id": "rp_n4_rrs_intersection_80104",
+      "condition": "N",
+      "bytes": 586024,
+      "sha256": "b20d1e377f25855c53c00be2bf2db64a588d279eb004020be92beb36c3a83c92",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80104__L_DR.npz",
+      "case_id": "rp_n4_rrs_intersection_80104",
+      "condition": "L_DR",
+      "bytes": 594102,
+      "sha256": "dc491993e438625ecd564878da322196b0c8754fb3adac7297e6c85d8236ad06",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80104__L_CE.npz",
+      "case_id": "rp_n4_rrs_intersection_80104",
+      "condition": "L_CE",
+      "bytes": 597937,
+      "sha256": "fa16ac2c431021a4e257be46ae666121af76a84597acc03479f6b111e1bcbc34",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80105__P.npz",
+      "case_id": "rp_n4_obstacle_80105",
+      "condition": "P",
+      "bytes": 621639,
+      "sha256": "43d954bd8a5e0cea380d52cdae25dab17fcd2106a2c6d126d65b6bc0853b3204",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80105__N.npz",
+      "case_id": "rp_n4_obstacle_80105",
+      "condition": "N",
+      "bytes": 613735,
+      "sha256": "721dce94b78e8dca34923fbf3f2e6d34389233bf4dbd9e1d281de6a720b2d2e4",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80105__D0.npz",
+      "case_id": "rp_n4_obstacle_80105",
+      "condition": "D0",
+      "bytes": 644673,
+      "sha256": "a8e62cf7414b556f1ba69190633437d37fb6803572742ddbb052019feeb82926",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80105__L_DR.npz",
+      "case_id": "rp_n4_obstacle_80105",
+      "condition": "L_DR",
+      "bytes": 621882,
+      "sha256": "3f599f0913e9039e9425f11056cdb726d2f1c1c1cb2d36595af5f5fdac5b03c2",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80105__L_CE.npz",
+      "case_id": "rp_n4_obstacle_80105",
+      "condition": "L_CE",
+      "bytes": 624457,
+      "sha256": "fbbabafc49d8623e419986acbeb81fa5057d10775577651b13f3e854f6e0025b",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80106__P.npz",
+      "case_id": "rp_n4_rrs_intersection_80106",
+      "condition": "P",
+      "bytes": 599493,
+      "sha256": "df33fdea6d39b819bf3b7033c2061ee139804be3c6a3f306a40324efe07530a6",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80106__N.npz",
+      "case_id": "rp_n4_rrs_intersection_80106",
+      "condition": "N",
+      "bytes": 593115,
+      "sha256": "e47c156726e5328634c6d857d3409da432aad546ab93c2bbee15dd2655a96aff",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80106__D0.npz",
+      "case_id": "rp_n4_rrs_intersection_80106",
+      "condition": "D0",
+      "bytes": 625306,
+      "sha256": "79884432c94770e2d501d016d52b21dced18100e39456b3ec2ae07ba9f653c73",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80106__L_DR.npz",
+      "case_id": "rp_n4_rrs_intersection_80106",
+      "condition": "L_DR",
+      "bytes": 606700,
+      "sha256": "113b9140dc1334940688e5f61f3cd5ae9f3b5c5a991f8c53ad212e682e8028df",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80106__L_CE.npz",
+      "case_id": "rp_n4_rrs_intersection_80106",
+      "condition": "L_CE",
+      "bytes": 623508,
+      "sha256": "6b8a6155cb4d1d28a4060aaebbd1371e5bffc9aa99c0fbe50ffd9e61996a392e",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80107__P.npz",
+      "case_id": "rp_n4_obstacle_80107",
+      "condition": "P",
+      "bytes": 628893,
+      "sha256": "a32e88f4ace7c9235e6010b6db7312d51383b5f8453169147058057f647bd075",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80107__N.npz",
+      "case_id": "rp_n4_obstacle_80107",
+      "condition": "N",
+      "bytes": 621098,
+      "sha256": "f57f99cfc35e36e0c2c9c48cb3ca6633f7c92cfd2dbe1a9d2a1e9578b071af2a",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80107__D0.npz",
+      "case_id": "rp_n4_obstacle_80107",
+      "condition": "D0",
+      "bytes": 653874,
+      "sha256": "bd129a697222a7742489fbf487783ebf667d58cb699c006e6e74750bd186696a",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80107__L_DR.npz",
+      "case_id": "rp_n4_obstacle_80107",
+      "condition": "L_DR",
+      "bytes": 632536,
+      "sha256": "f6c049fbacca6abfae13e636610e2b7de4d79e92a79ab811d8198be0a06cf0c5",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80107__L_CE.npz",
+      "case_id": "rp_n4_obstacle_80107",
+      "condition": "L_CE",
+      "bytes": 649608,
+      "sha256": "c1351c72673b124ef60718995fb144c9edb0b2b86d4e7a127a0e6e5e1d049b40",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80108__P.npz",
+      "case_id": "rp_n4_rrs_intersection_80108",
+      "condition": "P",
+      "bytes": 598910,
+      "sha256": "eb4d3cf9f9a3b9aec8ff99d0ed4a89992223933004c585941639fff6782d4e02",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80108__N.npz",
+      "case_id": "rp_n4_rrs_intersection_80108",
+      "condition": "N",
+      "bytes": 592507,
+      "sha256": "873f74f1ac18d2ca83d162eb412971d49ba067bf55f75bd3d4bbc013b89cfde2",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80108__D0.npz",
+      "case_id": "rp_n4_rrs_intersection_80108",
+      "condition": "D0",
+      "bytes": 624649,
+      "sha256": "3f9bb7be2c15fef87617f5fe04885936d25c7553b7d2108c48367b88b2b397ec",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80108__L_DR.npz",
+      "case_id": "rp_n4_rrs_intersection_80108",
+      "condition": "L_DR",
+      "bytes": 604469,
+      "sha256": "15ce622cde06628d4ac85873d07e686edfaf8bfcbd0068c4ca2cf93a58b43491",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_rrs_intersection_80108__L_CE.npz",
+      "case_id": "rp_n4_rrs_intersection_80108",
+      "condition": "L_CE",
+      "bytes": 620408,
+      "sha256": "54b522b6f0ca0720dc3deb05f0273bd4179b918ece1cb66a847a23f539f93f10",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80109__P.npz",
+      "case_id": "rp_n4_obstacle_80109",
+      "condition": "P",
+      "bytes": 628124,
+      "sha256": "aa79b11bc924a770208e85ae4123de3b8e6ab7cd853b9b7c6b48bfc509f0c3db",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80109__N.npz",
+      "case_id": "rp_n4_obstacle_80109",
+      "condition": "N",
+      "bytes": 620397,
+      "sha256": "9c1a365e4be42ac033572f9ed890aa3ea2cb6f5d822e8143284ed3b1ddc7237e",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80109__D0.npz",
+      "case_id": "rp_n4_obstacle_80109",
+      "condition": "D0",
+      "bytes": 645735,
+      "sha256": "52ac3449db1e73bff0a163e4bcc16b5b2b1534439c3bd5a491251839b414fa66",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80109__L_DR.npz",
+      "case_id": "rp_n4_obstacle_80109",
+      "condition": "L_DR",
+      "bytes": 629562,
+      "sha256": "aecd2645b13f806f949415ff186816083b98d6f9babaf6b0bdb57809c89e6cf9",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n4_obstacle_80109__L_CE.npz",
+      "case_id": "rp_n4_obstacle_80109",
+      "condition": "L_CE",
+      "bytes": 631062,
+      "sha256": "b4610d3d42e385823d12dbde718f6bece762549f2fa24d1782419ab97edb8030",
+      "control_samples": 2500,
+      "agents": 4
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80200__P.npz",
+      "case_id": "rp_n6_radial_intersection_80200",
+      "condition": "P",
+      "bytes": 1392161,
+      "sha256": "666b609cad40e82edd1e5ca3d95826c38be9851be86c6904c041b0c8744164de",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80200__N.npz",
+      "case_id": "rp_n6_radial_intersection_80200",
+      "condition": "N",
+      "bytes": 1402437,
+      "sha256": "976fdc4ee9a84657676ffced1c8cc23e347c5a77a38795e2bb51b50e9e2c789a",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80200__D0.npz",
+      "case_id": "rp_n6_radial_intersection_80200",
+      "condition": "D0",
+      "bytes": 1469672,
+      "sha256": "ea5f9f966d279decfbb3837ea8608a34290f48b7297b197eac976175ee4f63fe",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80200__L_DR.npz",
+      "case_id": "rp_n6_radial_intersection_80200",
+      "condition": "L_DR",
+      "bytes": 1431196,
+      "sha256": "e4a5f6a3ed409f75c22ff0f89718ff8fd5a130789a0f6e494c6ca683fef0573f",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80200__L_CE.npz",
+      "case_id": "rp_n6_radial_intersection_80200",
+      "condition": "L_CE",
+      "bytes": 1463007,
+      "sha256": "e7a948d25b73e57cc1ada6268b952b948cd9e0ba024ecd8b619278c0f725c2a5",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80201__P.npz",
+      "case_id": "rp_n6_radial_obstacle_80201",
+      "condition": "P",
+      "bytes": 1464576,
+      "sha256": "13631242de0a2cf6e187647b9d0d9802353dcf6c83ea4540f23b079f96850fc4",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80201__N.npz",
+      "case_id": "rp_n6_radial_obstacle_80201",
+      "condition": "N",
+      "bytes": 1472312,
+      "sha256": "6a109e26c7c65aca4e317de4778f05f3e77971847295a1e293b4a8fa0755cc19",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80201__D0.npz",
+      "case_id": "rp_n6_radial_obstacle_80201",
+      "condition": "D0",
+      "bytes": 1538333,
+      "sha256": "f5db160a9aba003f91e5b9ddac959288ea3dc8f447f0baae33dad932b2d59ee7",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80201__L_DR.npz",
+      "case_id": "rp_n6_radial_obstacle_80201",
+      "condition": "L_DR",
+      "bytes": 1504133,
+      "sha256": "6733c62902476578ba8de5c1677ecc9cd20aeae23aafd8df9a6d193a606ed342",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80201__L_CE.npz",
+      "case_id": "rp_n6_radial_obstacle_80201",
+      "condition": "L_CE",
+      "bytes": 1539923,
+      "sha256": "45956ee1bc261f6f2a57f77b5040c3a16ec89826ffc693e4fd4f2d07fb045544",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80202__P.npz",
+      "case_id": "rp_n6_radial_intersection_80202",
+      "condition": "P",
+      "bytes": 1396469,
+      "sha256": "ae647f960cd7dddec688b6de5a5fa09618fdc8bb9159157f0490703e1cf62297",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80202__N.npz",
+      "case_id": "rp_n6_radial_intersection_80202",
+      "condition": "N",
+      "bytes": 1404703,
+      "sha256": "16b90538e157f12cfa4b02d3fa65b268862b7f4835b9a16875e388fbba24bab5",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80202__D0.npz",
+      "case_id": "rp_n6_radial_intersection_80202",
+      "condition": "D0",
+      "bytes": 1468349,
+      "sha256": "2dea7ebf253ce3f42bc89e168f0aef39ed1b1bb26119334e5da9e65ca38c2411",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80202__L_DR.npz",
+      "case_id": "rp_n6_radial_intersection_80202",
+      "condition": "L_DR",
+      "bytes": 1431811,
+      "sha256": "f476456977994e9c9e8f15565990ed4d7b4d7fbb0251bfa44908d0f11e21282f",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80202__L_CE.npz",
+      "case_id": "rp_n6_radial_intersection_80202",
+      "condition": "L_CE",
+      "bytes": 1470874,
+      "sha256": "19311dc52842daf0ba77cbd98d2ee3389d8a7690601e258ee200aee6f5ee0ff2",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80203__P.npz",
+      "case_id": "rp_n6_radial_obstacle_80203",
+      "condition": "P",
+      "bytes": 1460037,
+      "sha256": "a95f870ca67f85208e108f47682cab0b266a39df8731256865f37952aa2303d0",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80203__N.npz",
+      "case_id": "rp_n6_radial_obstacle_80203",
+      "condition": "N",
+      "bytes": 1468956,
+      "sha256": "96e82a2a17bdd8773bcfc071ecb571dbe925d30ff27aec821b192b186adbbfd6",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80203__D0.npz",
+      "case_id": "rp_n6_radial_obstacle_80203",
+      "condition": "D0",
+      "bytes": 1530491,
+      "sha256": "4303279cca8eb139765fb96ace78b5faabb8e161f4da20351c2d395645ef311a",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80203__L_DR.npz",
+      "case_id": "rp_n6_radial_obstacle_80203",
+      "condition": "L_DR",
+      "bytes": 1500896,
+      "sha256": "df634524b2330fbd5a38f0a3893e1395244a0ff7c27ed4a9ddc72dabf8c4faf6",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80203__L_CE.npz",
+      "case_id": "rp_n6_radial_obstacle_80203",
+      "condition": "L_CE",
+      "bytes": 1549566,
+      "sha256": "2132ce786ed4947185120380d6f9a4fb322d47897c38f100a5c12e4f1cedaa49",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80204__P.npz",
+      "case_id": "rp_n6_radial_intersection_80204",
+      "condition": "P",
+      "bytes": 1394659,
+      "sha256": "b632ea2595ca076ba1f6405599ab11cf05a5cc093aa2f179413581d8022152cf",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80204__N.npz",
+      "case_id": "rp_n6_radial_intersection_80204",
+      "condition": "N",
+      "bytes": 1403257,
+      "sha256": "694e1a805f01822a02a5bb43554cd8d6e45c06e1fd4fe1d25beecb4cc34b774c",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80204__D0.npz",
+      "case_id": "rp_n6_radial_intersection_80204",
+      "condition": "D0",
+      "bytes": 1466339,
+      "sha256": "31721e6ee4bcad3304fdf3e69714539efa684827e2e5c5091d1dbaf2c3173bb9",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80204__L_DR.npz",
+      "case_id": "rp_n6_radial_intersection_80204",
+      "condition": "L_DR",
+      "bytes": 1429820,
+      "sha256": "09d8224b9b63f74ff7144a23d46de48fd34a4d74dd5927efbe42a9a4c570fc5e",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80204__L_CE.npz",
+      "case_id": "rp_n6_radial_intersection_80204",
+      "condition": "L_CE",
+      "bytes": 1463837,
+      "sha256": "8c8f83336646e7692249a705cc9d4ba2cdbea2731d0b6b94ab0cdaa60dd1a9b3",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80205__P.npz",
+      "case_id": "rp_n6_radial_obstacle_80205",
+      "condition": "P",
+      "bytes": 1463784,
+      "sha256": "abb39dcabf58423e1364203ffb5b30497923dcd62844044b94eeefa4f0ff7f3c",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80205__N.npz",
+      "case_id": "rp_n6_radial_obstacle_80205",
+      "condition": "N",
+      "bytes": 1472238,
+      "sha256": "1b8a215e21b5bd26ad0041ce1e030ee54ad9ab17be9cae42aa6732264db9977e",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80205__D0.npz",
+      "case_id": "rp_n6_radial_obstacle_80205",
+      "condition": "D0",
+      "bytes": 1538269,
+      "sha256": "3f494b0346a745fbc7ad39534fdb23ab475f66c1245a4b4498eed64699928b9d",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80205__L_DR.npz",
+      "case_id": "rp_n6_radial_obstacle_80205",
+      "condition": "L_DR",
+      "bytes": 1504320,
+      "sha256": "88036a903c80077a3ae21ed89c35765c99764611a2463108ace65a3e16fce1c8",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80205__L_CE.npz",
+      "case_id": "rp_n6_radial_obstacle_80205",
+      "condition": "L_CE",
+      "bytes": 1547475,
+      "sha256": "358a7e182fe9ddcc7ffe1a228388484a6a39121b8aeceb2604bd6c5131deaf59",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80206__P.npz",
+      "case_id": "rp_n6_radial_intersection_80206",
+      "condition": "P",
+      "bytes": 1398453,
+      "sha256": "a6f4217072ec4ed32a409084e47ccab971eb4c31ba7de6fb1b7d0a4f91596211",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80206__N.npz",
+      "case_id": "rp_n6_radial_intersection_80206",
+      "condition": "N",
+      "bytes": 1404523,
+      "sha256": "bb8396b3c04aa485023ddb7520d7a0f91bba5c1216520b17ecf92f833c07d911",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80206__D0.npz",
+      "case_id": "rp_n6_radial_intersection_80206",
+      "condition": "D0",
+      "bytes": 1463052,
+      "sha256": "1ca502ee03ba7c34193d02971c01782e16b73cbf91042ec03e743a1589fc5ad8",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80206__L_DR.npz",
+      "case_id": "rp_n6_radial_intersection_80206",
+      "condition": "L_DR",
+      "bytes": 1429166,
+      "sha256": "5f2618a34c2cfbadd3388701e505aad346977def661cb187275c9b1d1dd0be18",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80206__L_CE.npz",
+      "case_id": "rp_n6_radial_intersection_80206",
+      "condition": "L_CE",
+      "bytes": 1460754,
+      "sha256": "04ae672c54be2f18b6393240e80aed80a936bf36718bb2f79ae5ac2d4d3e76b8",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80207__P.npz",
+      "case_id": "rp_n6_radial_obstacle_80207",
+      "condition": "P",
+      "bytes": 1463552,
+      "sha256": "cd4991056ceb3538e812b296c28c17febb816f161ad8e5aeba59ce1e32dc3fe3",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80207__N.npz",
+      "case_id": "rp_n6_radial_obstacle_80207",
+      "condition": "N",
+      "bytes": 1472423,
+      "sha256": "dd0b88bf0ef7f0016f3546bab3311a5d56ae4ec0deda4695a1fc43727755f4e5",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80207__D0.npz",
+      "case_id": "rp_n6_radial_obstacle_80207",
+      "condition": "D0",
+      "bytes": 1518769,
+      "sha256": "e647f98fe4cfdda4087b7db7231d98810857f7aa45f7cbb17c9005a1cc765bfa",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80207__L_DR.npz",
+      "case_id": "rp_n6_radial_obstacle_80207",
+      "condition": "L_DR",
+      "bytes": 1502553,
+      "sha256": "faac927e133d7f76962a94a723acabb910ddd39529687a0c6f074279ca551064",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80207__L_CE.npz",
+      "case_id": "rp_n6_radial_obstacle_80207",
+      "condition": "L_CE",
+      "bytes": 1546413,
+      "sha256": "3e863217ff6ea437f4dbb6479bc069618037db8f12be016baa217eb76f4456aa",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80208__P.npz",
+      "case_id": "rp_n6_radial_intersection_80208",
+      "condition": "P",
+      "bytes": 1392712,
+      "sha256": "00f1c90c0a64ea0c00c6732699dd3485808eded4a06f5cd95aa02ae769d09604",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80208__N.npz",
+      "case_id": "rp_n6_radial_intersection_80208",
+      "condition": "N",
+      "bytes": 1399176,
+      "sha256": "b3ac171f99ac16fd9365bdbcd3838d3dacfbd7c4d4ad7bf01b3f943e4eec1602",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80208__D0.npz",
+      "case_id": "rp_n6_radial_intersection_80208",
+      "condition": "D0",
+      "bytes": 1475864,
+      "sha256": "a0a0995d10a82477a0f0930a73430ca770d9e519b63caf3c6f50fcc5b26dbff4",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80208__L_DR.npz",
+      "case_id": "rp_n6_radial_intersection_80208",
+      "condition": "L_DR",
+      "bytes": 1423923,
+      "sha256": "60fe036c6006c8cc625d16be44f364ce3cb38f73f569f2c971eaadf737e3c563",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_intersection_80208__L_CE.npz",
+      "case_id": "rp_n6_radial_intersection_80208",
+      "condition": "L_CE",
+      "bytes": 1454793,
+      "sha256": "8b3f8a9248bd921bcd32b5c1445f33bffc6f457d91e0ac7c1f84bc64cc117cd2",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80209__P.npz",
+      "case_id": "rp_n6_radial_obstacle_80209",
+      "condition": "P",
+      "bytes": 1458336,
+      "sha256": "fae9793a63c4b52858e64e164e8c0a561e6db61497a0a97776d2d7391a2e7cd9",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80209__N.npz",
+      "case_id": "rp_n6_radial_obstacle_80209",
+      "condition": "N",
+      "bytes": 1467350,
+      "sha256": "803bcfa6b13316f8fe3ea16b39900369e3184fb0732c6e8feebf13502faa4fe8",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80209__D0.npz",
+      "case_id": "rp_n6_radial_obstacle_80209",
+      "condition": "D0",
+      "bytes": 1525492,
+      "sha256": "4a22029a921a6e98ff9c3e61c1d9653432577e5ce7bda9148ef29d3f51f29205",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80209__L_DR.npz",
+      "case_id": "rp_n6_radial_obstacle_80209",
+      "condition": "L_DR",
+      "bytes": 1495792,
+      "sha256": "cd2cfb59dbdd8477e1629dc919db1e48875b1f1eab6e6ae6270193f9404a75a8",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n6_radial_obstacle_80209__L_CE.npz",
+      "case_id": "rp_n6_radial_obstacle_80209",
+      "condition": "L_CE",
+      "bytes": 1546167,
+      "sha256": "4800a13eeb7a810c2de47ca06dd117def1634b39b964b72bf542cad259d51f30",
+      "control_samples": 3750,
+      "agents": 6
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80300__P.npz",
+      "case_id": "rp_n8_radial_intersection_80300",
+      "condition": "P",
+      "bytes": 2606006,
+      "sha256": "344455e8797e680c6eb1c5a9d1692af79514e80d98ca089da48226950f7214a4",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80300__N.npz",
+      "case_id": "rp_n8_radial_intersection_80300",
+      "condition": "N",
+      "bytes": 2618637,
+      "sha256": "d559728a3327daeb16eabf328b50134619b0d5a61e2a64b626d29aa3f6678245",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80300__L_DR.npz",
+      "case_id": "rp_n8_radial_intersection_80300",
+      "condition": "L_DR",
+      "bytes": 2704129,
+      "sha256": "7babab5a0aa3a99e4302c79d4978cd12ddb5cb4b1fdae05eb7923ea7ef957ed1",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80300__L_CE.npz",
+      "case_id": "rp_n8_radial_intersection_80300",
+      "condition": "L_CE",
+      "bytes": 2750347,
+      "sha256": "2a154e5ece4d6762062c80db70a4bfa031f3ff07af6a106f658c5e159bc5d11d",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80301__P.npz",
+      "case_id": "rp_n8_radial_obstacle_80301",
+      "condition": "P",
+      "bytes": 2723555,
+      "sha256": "ff62451d952e1b7ae64dca98e140e2b1714979b094a62a3935a74da436fac494",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80301__N.npz",
+      "case_id": "rp_n8_radial_obstacle_80301",
+      "condition": "N",
+      "bytes": 2740114,
+      "sha256": "e880013f7034977e477dd91bd19ca5bffbe1b7390707c01d3f5f6b872db4b991",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80301__D0.npz",
+      "case_id": "rp_n8_radial_obstacle_80301",
+      "condition": "D0",
+      "bytes": 2823616,
+      "sha256": "accea8fa113e6cbed67faa5ad41a8157b26c6294419769f93d405306346ef749",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80301__L_DR.npz",
+      "case_id": "rp_n8_radial_obstacle_80301",
+      "condition": "L_DR",
+      "bytes": 2828761,
+      "sha256": "1b662809840bb8b1264b4872046677649025759ecc1b95fec4885b45fdc1e361",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80301__L_CE.npz",
+      "case_id": "rp_n8_radial_obstacle_80301",
+      "condition": "L_CE",
+      "bytes": 2887582,
+      "sha256": "cc1534c0575a3a6e7225a4ca5e5e84c903ec39674602e43a9cc6846591a0af18",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80302__P.npz",
+      "case_id": "rp_n8_radial_intersection_80302",
+      "condition": "P",
+      "bytes": 2620727,
+      "sha256": "1cf5308ed19b3494f306a84b87d33dc8092a0939572691525f80b0dbffe9e6c1",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80302__N.npz",
+      "case_id": "rp_n8_radial_intersection_80302",
+      "condition": "N",
+      "bytes": 2635259,
+      "sha256": "d2dd4c8b45e39acd66e72bbc33b906066d32c04fffe09907584b2d2de5582fe7",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80302__D0.npz",
+      "case_id": "rp_n8_radial_intersection_80302",
+      "condition": "D0",
+      "bytes": 2707961,
+      "sha256": "fbedf5f13d3719ddb5ba7c6c16e2f8fc51df8b4fe5eac4c329e113ca3938ad1e",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80302__L_DR.npz",
+      "case_id": "rp_n8_radial_intersection_80302",
+      "condition": "L_DR",
+      "bytes": 2698385,
+      "sha256": "1a8ca786d55bf46730f7d4f2584f6f0ef8cb26cfed5cc59e2bab826a49ca6781",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80302__L_CE.npz",
+      "case_id": "rp_n8_radial_intersection_80302",
+      "condition": "L_CE",
+      "bytes": 2755191,
+      "sha256": "28ba43aa42f02cb594a81d89043805c701ca1c31f55c46a5ce7c3cdf97342696",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80303__P.npz",
+      "case_id": "rp_n8_radial_obstacle_80303",
+      "condition": "P",
+      "bytes": 2724024,
+      "sha256": "bd6f8dae11e5789bb5cc289f246843da88a55523c6f279ab29440250573d0bd5",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80303__N.npz",
+      "case_id": "rp_n8_radial_obstacle_80303",
+      "condition": "N",
+      "bytes": 2736203,
+      "sha256": "58ce74e5044cfebfa66134564d2fb096fe952682318395ac8392f3ae2bd4005b",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80303__L_DR.npz",
+      "case_id": "rp_n8_radial_obstacle_80303",
+      "condition": "L_DR",
+      "bytes": 2826446,
+      "sha256": "320d90b84d672dc4ae687c8244aa5bf78968265c1c7af24eb31cabb6220b57f0",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80303__L_CE.npz",
+      "case_id": "rp_n8_radial_obstacle_80303",
+      "condition": "L_CE",
+      "bytes": 2888577,
+      "sha256": "bced34238a9c9685e8c4446e185d7e277d8c1af54540bf0ff7a17172648c83e7",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80304__P.npz",
+      "case_id": "rp_n8_radial_intersection_80304",
+      "condition": "P",
+      "bytes": 2608137,
+      "sha256": "e5068dbc02f6ba10e6c680b103eecfe635d6e225cf17821d7f8deacf7ebfe6d6",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80304__N.npz",
+      "case_id": "rp_n8_radial_intersection_80304",
+      "condition": "N",
+      "bytes": 2614900,
+      "sha256": "02abb080d59f84af5e7f15f28d36e3fdd2dde5c78dcf7d6b32ae8e5284592043",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80304__L_DR.npz",
+      "case_id": "rp_n8_radial_intersection_80304",
+      "condition": "L_DR",
+      "bytes": 2697813,
+      "sha256": "a2981e0493fd82d0b5b8a5a62f069f42b551a7d39a663bf537cc6a9d7d9d826b",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80304__L_CE.npz",
+      "case_id": "rp_n8_radial_intersection_80304",
+      "condition": "L_CE",
+      "bytes": 2751352,
+      "sha256": "6050fc86ef32fe02957d7d1e5274334194ba1269704d3df086fa09fcb0693f1d",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80305__P.npz",
+      "case_id": "rp_n8_radial_obstacle_80305",
+      "condition": "P",
+      "bytes": 2732284,
+      "sha256": "14dc82eb9e98809100e8428a410d993ae5e2b59d4cf673a4e8e6245cf7274266",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80305__N.npz",
+      "case_id": "rp_n8_radial_obstacle_80305",
+      "condition": "N",
+      "bytes": 2744556,
+      "sha256": "ce3bbd2085f1900a3a65c7b3221a8c461c83c4632cc2f2e1436345e74af7ec88",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80305__D0.npz",
+      "case_id": "rp_n8_radial_obstacle_80305",
+      "condition": "D0",
+      "bytes": 2848130,
+      "sha256": "f16dc94a1ff4d027695a96d34cb6c87432440e5000ef9ddce940e57457ef9f80",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80305__L_DR.npz",
+      "case_id": "rp_n8_radial_obstacle_80305",
+      "condition": "L_DR",
+      "bytes": 2810313,
+      "sha256": "f84d7a0f31f13e41ddb6f95d08bb4c6d78a8018ce86c5484f93812a6b1494274",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80305__L_CE.npz",
+      "case_id": "rp_n8_radial_obstacle_80305",
+      "condition": "L_CE",
+      "bytes": 2887061,
+      "sha256": "638b48fd993d5effbeecd07d60b85693451f1dbcfbe136f4b1c4d876f81ef8d4",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80306__P.npz",
+      "case_id": "rp_n8_radial_intersection_80306",
+      "condition": "P",
+      "bytes": 2603654,
+      "sha256": "9ecaae7caf8281d44d325bda31c880c11324e9047773de04768dc9a94f1218dd",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80306__N.npz",
+      "case_id": "rp_n8_radial_intersection_80306",
+      "condition": "N",
+      "bytes": 2613920,
+      "sha256": "6314dfebc3e4b86f6f21d2991cc27c839dd287da1919b365ea448f52f7ffbd88",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80306__D0.npz",
+      "case_id": "rp_n8_radial_intersection_80306",
+      "condition": "D0",
+      "bytes": 2695367,
+      "sha256": "a53ee869fa44f6fdacbe4be1323341fe6ebe7f30f588447392e1c297b0f43428",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80306__L_DR.npz",
+      "case_id": "rp_n8_radial_intersection_80306",
+      "condition": "L_DR",
+      "bytes": 2697239,
+      "sha256": "1963167ff69dc732c2fe9d71af8443a1af827df960be29c85d176cbdac5bd702",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80306__L_CE.npz",
+      "case_id": "rp_n8_radial_intersection_80306",
+      "condition": "L_CE",
+      "bytes": 2751970,
+      "sha256": "ce35b49f2ad7c6074b6da4ef069cc32635b091fe6be25ff0f159512c270189b7",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80307__P.npz",
+      "case_id": "rp_n8_radial_obstacle_80307",
+      "condition": "P",
+      "bytes": 2714678,
+      "sha256": "fb1ddbee76cdf7fc36a0d1064a03e7728957cf7c416fb704b21d96d1a6d26d6e",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80307__N.npz",
+      "case_id": "rp_n8_radial_obstacle_80307",
+      "condition": "N",
+      "bytes": 2727869,
+      "sha256": "ddc565a42883d0a76e2819dc8e61eac3321830b07efa2510f771a38d29d7bda0",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80307__D0.npz",
+      "case_id": "rp_n8_radial_obstacle_80307",
+      "condition": "D0",
+      "bytes": 2850533,
+      "sha256": "3368e811ba7fff498dbb180e2d36db391371f5da5bc5e59e2ef5bf8e13c6dd05",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80307__L_DR.npz",
+      "case_id": "rp_n8_radial_obstacle_80307",
+      "condition": "L_DR",
+      "bytes": 2826067,
+      "sha256": "3043dcb8092619f60ff9c6ccd2db6dde3c44d7dd4c3081faf5d46e746005035b",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80307__L_CE.npz",
+      "case_id": "rp_n8_radial_obstacle_80307",
+      "condition": "L_CE",
+      "bytes": 2892369,
+      "sha256": "a1eed9704c5e5f03ed70cf8053f08b118ee9fefa1843a59b9b1d7deb9da00758",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80308__P.npz",
+      "case_id": "rp_n8_radial_intersection_80308",
+      "condition": "P",
+      "bytes": 2616626,
+      "sha256": "d6db56242f4077ee9734e212b37b1c8f72b58699349fc4084fe458abbe7b9eff",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80308__N.npz",
+      "case_id": "rp_n8_radial_intersection_80308",
+      "condition": "N",
+      "bytes": 2628620,
+      "sha256": "08a1fdc377d7ddd45292b546c7beb71d9cb43c2c693455d32a2aca55c57f96d8",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80308__D0.npz",
+      "case_id": "rp_n8_radial_intersection_80308",
+      "condition": "D0",
+      "bytes": 2730827,
+      "sha256": "a235bb9339b59dbcbb28acb864666eea727a7eead0d151abfc450775ebcd68ac",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80308__L_DR.npz",
+      "case_id": "rp_n8_radial_intersection_80308",
+      "condition": "L_DR",
+      "bytes": 2690012,
+      "sha256": "e30363650e70cf3e0fd91f493bf9c27936d01a4e45570d8d7e0450ffad5cdbd8",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_intersection_80308__L_CE.npz",
+      "case_id": "rp_n8_radial_intersection_80308",
+      "condition": "L_CE",
+      "bytes": 2752083,
+      "sha256": "40585a63565f233820fcd2cd80123c401b99d32f7712458c2a4dbdd5c349cb6c",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80309__P.npz",
+      "case_id": "rp_n8_radial_obstacle_80309",
+      "condition": "P",
+      "bytes": 2726252,
+      "sha256": "c97dd5ad56955d035c1350d85bc959c41378a4297215ce971879a6ea9c6a96ef",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80309__N.npz",
+      "case_id": "rp_n8_radial_obstacle_80309",
+      "condition": "N",
+      "bytes": 2745343,
+      "sha256": "54350a0cf93ba6324127b62c38f44a6693e620f9ddacd81ba8c2609491613bee",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80309__D0.npz",
+      "case_id": "rp_n8_radial_obstacle_80309",
+      "condition": "D0",
+      "bytes": 2862620,
+      "sha256": "4fe069bab8904f2b59e22b68f4e812b112e7a9c1fd649bcaff2dd6b328c0faa0",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80309__L_DR.npz",
+      "case_id": "rp_n8_radial_obstacle_80309",
+      "condition": "L_DR",
+      "bytes": 2821327,
+      "sha256": "98a2176034e57489ec0357e0433dbbbd4fee964af291e71d04c1723e05502f17",
+      "control_samples": 5000,
+      "agents": 8
+    },
+    {
+      "path": "trajectories/rp_n8_radial_obstacle_80309__L_CE.npz",
+      "case_id": "rp_n8_radial_obstacle_80309",
+      "condition": "L_CE",
+      "bytes": 2890672,
+      "sha256": "09fe25abb4f6aa1d0fe1461a64f9544523f27801b0faf8e6ac88e36a57fd45c5",
+      "control_samples": 5000,
+      "agents": 8
+    }
+  ]
+}

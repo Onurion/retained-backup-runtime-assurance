@@ -1,0 +1,87 @@
+{
+  "tolerances": {
+    "handoff_alignment": 1e-12,
+    "certificate_arithmetic_slack": 1e-10,
+    "qp_feasibility": 2e-06
+  },
+  "quantities": {
+    "minimum_pairwise_h": {
+      "name": "pairwise barrier value",
+      "observations": 556,
+      "governing_tolerance": 2e-06,
+      "minimum_observed": 0.3491652194411782,
+      "distribution": {
+        "count": 556,
+        "mean": 1.3315984947788273,
+        "median": 1.0509929641518108,
+        "p75": 1.2100298924784594,
+        "p95": 3.891732584225664,
+        "p99": 4.651622531652099,
+        "max": 6.093932085275203,
+        "min": 0.3491652194411782
+      },
+      "reserve_ratio": 174582.6097205891,
+      "is_positive": true,
+      "exceeds_tolerance": true
+    },
+    "minimum_obstacle_h": {
+      "name": "obstacle barrier value",
+      "observations": 334,
+      "governing_tolerance": 2e-06,
+      "minimum_observed": 0.10299609050769515,
+      "distribution": {
+        "count": 334,
+        "mean": 1.2339021352411288,
+        "median": 0.866898584960566,
+        "p75": 1.4768330325326855,
+        "p95": 2.409331947551087,
+        "p99": 2.659438394539468,
+        "max": 2.8633349135583215,
+        "min": 0.10299609050769515
+      },
+      "reserve_ratio": 51498.04525384757,
+      "is_positive": true,
+      "exceeds_tolerance": true
+    },
+    "minimum_pointwise_feasibility_margin": {
+      "name": "pointwise input feasibility margin",
+      "observations": 0,
+      "note": "not recorded in any available dataset"
+    },
+    "minimum_successor_feasibility_margin": {
+      "name": "one-step successor margin",
+      "observations": 0,
+      "note": "not recorded in any available dataset"
+    }
+  },
+  "sources": [
+    {
+      "tier": "protected",
+      "path": "results/ma_isrl/wp2/manuscript_protected_v3/summary.json",
+      "rows_read": 211,
+      "rows_skipped_not_proposed": 1003
+    },
+    {
+      "tier": "ablations",
+      "path": "experiments/ablations/incremental_vs_synchronous_holdout_v1/summary.json",
+      "rows_read": 192,
+      "rows_skipped_not_proposed": 128
+    },
+    {
+      "tier": "replication",
+      "path": "experiments/replication/public_replication_v1/summary.json",
+      "rows_read": 40,
+      "rows_skipped_not_proposed": 160
+    },
+    {
+      "tier": "sensitivity",
+      "path": "experiments/sensitivity/route_sensitivity_v1/summary.json",
+      "rows_read": 140,
+      "rows_skipped_not_proposed": 0
+    }
+  ],
+  "all_positive": true,
+  "all_exceed_tolerance": true,
+  "smallest_reserve_ratio": 51498.04525384757,
+  "interpretation": "The reserve ratio is the smallest observed margin divided by the tolerance that governs the corresponding decision. A ratio far above one means no recorded decision sat near its numerical boundary. This is evidence that the reported results do not depend on the tolerance choice; it is not a proof of exactness, and the theorem's exact statement remains the object that is proved."
+}

@@ -1,0 +1,108 @@
+{
+  "protocol": "wp2_incremental_vs_synchronous_holdout_v1",
+  "tier": "ablations",
+  "seed_domain": "holdout",
+  "frozen_date": "2026-08-04",
+  "configuration_status": "frozen_before_execution",
+  "purpose": "Replace the procedurally invalid protected A_SYNC ablation with a matched, executable incremental-versus-synchronous comparison on an untouched holdout set.",
+  "invalidated_predecessor": {
+    "campaign": "wp2_safety_manuscript_protected_v3",
+    "condition": "A_SYNC",
+    "rows": 12,
+    "outcome": "all rows raised before simulation",
+    "root_cause": "run_wp2_manuscript_protected.py:463 builds the synchronous condition with coordinated_measurement_tube_reset_enabled=True, which simulate_multi_uav rejects at multi_uav.py:2916 because the measurement tube reset requires incremental planning.",
+    "disposition": "The protected campaign is frozen and is not repaired, resumed, or rerun. This holdout campaign is reported as a separate, clearly labelled dataset."
+  },
+  "tuning_policy": "This configuration is frozen before execution. The holdout seeds are used once. No parameter is adjusted after any row has run.",
+  "uncertainty": {
+    "position_error_inf_m": 0.005,
+    "velocity_error_inf_mps": 0.01,
+    "process_acceleration_inf_mps2": 0.03,
+    "sample_period_seconds": 0.02
+  },
+  "controller": {
+    "mission_prefix_steps": 25,
+    "mission_prefix_seconds": 0.5,
+    "handoff_lead_steps": 25,
+    "maximum_plan_steps": 300,
+    "expansion_quota_per_sample": 16,
+    "terminal_guidance_slack_m": 0.02,
+    "route_center_clearance_m": 0.25,
+    "terminal_construction_slack_m": 0.02,
+    "braking_gain": 3.0,
+    "hocbf_robust_margin": 0.01
+  },
+  "reporting": {
+    "control_threshold_ms": 20.0,
+    "threshold_semantics": "Reporting threshold on the declared host. Exceedances are counted identically for every arm in post-processing. This is not a real-time guarantee."
+  },
+  "arms": ["I", "S_DEADLINE", "S_BLOCKING", "I_UNBOUNDED", "P_REFERENCE"],
+  "matched_arms": ["I", "S_DEADLINE", "S_BLOCKING", "I_UNBOUNDED"],
+  "reference_arms": ["P_REFERENCE"],
+  "randomized_blocks": [
+    {
+      "agents": 2,
+      "scenario_seed_start": 70000,
+      "scenario_seed_end": 70019,
+      "noise_seed_offset": 500,
+      "families_by_parity": ["crossing", "terminal_admissible_obstacle"],
+      "duration_seconds": 35.0
+    },
+    {
+      "agents": 4,
+      "scenario_seed_start": 70100,
+      "scenario_seed_end": 70119,
+      "noise_seed_offset": 500,
+      "families_by_parity": ["rrs_intersection", "obstacle"],
+      "duration_seconds": 50.0
+    },
+    {
+      "agents": 6,
+      "scenario_seed_start": 70200,
+      "scenario_seed_end": 70211,
+      "noise_seed_offset": 500,
+      "families_by_parity": ["radial_intersection", "radial_obstacle"],
+      "duration_seconds": 75.0
+    },
+    {
+      "agents": 8,
+      "scenario_seed_start": 70300,
+      "scenario_seed_end": 70311,
+      "noise_seed_offset": 500,
+      "families_by_parity": ["radial_intersection", "radial_obstacle"],
+      "duration_seconds": 100.0
+    }
+  ],
+  "expected_counts": {
+    "cases": 64,
+    "arms": 5,
+    "rows": 320
+  },
+  "preflight": {
+    "minimum_route_clearance_m": 0.25,
+    "record_every_attempt": true,
+    "rejected_cases_are_reported_not_replaced": true
+  },
+  "metrics": [
+    "task_completion",
+    "safe_plus_goal_completion",
+    "retained_backup_availability_fraction",
+    "time_without_certified_continuation_s",
+    "candidate_accepted",
+    "candidate_rejected",
+    "planning_work_per_sample",
+    "maximum_uninterrupted_planning_block_ms",
+    "total_expansions",
+    "control_threshold_exceedances",
+    "control_time",
+    "total_path_length_m",
+    "time_to_goal_s",
+    "failure_categories"
+  ],
+  "interpretation_rules": [
+    "If the incremental arm is better, quantify where and why.",
+    "If the arms are similar, emphasise bounded per-sample work and preservation of an executable certified continuation rather than claiming general superiority.",
+    "If a synchronous arm is better on some metric, retain that result and explain the architectural trade-off.",
+    "Do not claim that incremental planning is always faster or more successful."
+  ]
+}

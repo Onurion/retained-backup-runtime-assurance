@@ -1,0 +1,36 @@
+{
+  "status": "development_only_not_protected_gate",
+  "seed_first": 0,
+  "seed_count": 30,
+  "randomized_families": [
+    "four_uav_intersection",
+    "four_uav_central_obstacle"
+  ],
+  "fixed_cases": [
+    "four_uav_lateral_intersection",
+    "four_uav_central_obstacle",
+    "four_uav_dense_cyclic_exchange"
+  ],
+  "duration_seconds": 30.0,
+  "pairwise_constraint_count": 6,
+  "hocbf_robust_margin": 0.01,
+  "two_uav_reference_max_case_p99_ms": 1.115939998999238,
+  "criteria": {
+    "minimum_unfiltered_intersection_failure_fraction": 0.75,
+    "maximum_filtered_violation_cases": 0,
+    "maximum_filtered_fallback_cases": 0,
+    "maximum_filtered_deadlock_cases": 0,
+    "minimum_filtered_goal_success_fraction": 1.0,
+    "minimum_filtered_intervention_case_fraction": 1.0,
+    "maximum_filtered_case_p99_solve_ms": 20.0,
+    "maximum_filtered_deadline_miss_fraction": 0.0,
+    "maximum_p99_growth_ratio_vs_two_uav": 4.0
+  },
+  "notes": [
+    "Seeds 0-9 were inspected during geometry development; this is a development audit, not a protected gate.",
+    "Four lateral waypoints provide a feasible topology for opposite routes.",
+    "The dense case begins with 1.0 m neighbor spacing versus a 0.75 m requirement.",
+    "All six pairwise constraints are enforced by one centralized QP.",
+    "Online learning remains disabled."
+  ]
+}

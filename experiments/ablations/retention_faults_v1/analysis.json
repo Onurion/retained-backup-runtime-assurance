@@ -1,0 +1,554 @@
+{
+  "experimental_unit": "The base scenario is the independent unit. Each of the 16 scenarios contributes one paired row per unavailability rate, giving 64 paired rows that are clustered rather than independent. The pooled interval is a cluster bootstrap over scenarios; the per-rate intervals each use one row per scenario and need no clustering.",
+  "clustered_completion_difference": {
+    "rows": 64,
+    "clusters": 16,
+    "rows_per_cluster": [
+      4
+    ],
+    "treatment_successes": 64,
+    "control_successes": 16,
+    "discordant_pairs": 48,
+    "discordant_clusters": 16,
+    "risk_difference": 0.75,
+    "ci_lower": 0.65625,
+    "ci_upper": 0.84375,
+    "confidence": 0.95,
+    "method": "clustered_paired_percentile_bootstrap",
+    "cluster_unit": "base scenario",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20260804
+  },
+  "completion_difference_by_rate": {
+    "0": {
+      "pairs": 16,
+      "treatment_successes": 16,
+      "control_successes": 12,
+      "discordant_pairs": 4,
+      "risk_difference": 0.25,
+      "ci_lower": 0.0625,
+      "ci_upper": 0.5,
+      "confidence": 0.95,
+      "method": "paired_percentile_bootstrap",
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 20260804
+    },
+    "0.25": {
+      "pairs": 16,
+      "treatment_successes": 16,
+      "control_successes": 3,
+      "discordant_pairs": 13,
+      "risk_difference": 0.8125,
+      "ci_lower": 0.625,
+      "ci_upper": 1.0,
+      "confidence": 0.95,
+      "method": "paired_percentile_bootstrap",
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 20260804
+    },
+    "0.5": {
+      "pairs": 16,
+      "treatment_successes": 16,
+      "control_successes": 1,
+      "discordant_pairs": 15,
+      "risk_difference": 0.9375,
+      "ci_lower": 0.8125,
+      "ci_upper": 1.0,
+      "confidence": 0.95,
+      "method": "paired_percentile_bootstrap",
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 20260804
+    },
+    "1": {
+      "pairs": 16,
+      "treatment_successes": 16,
+      "control_successes": 0,
+      "discordant_pairs": 16,
+      "risk_difference": 1.0,
+      "ci_lower": 0.6585005540350382,
+      "ci_upper": 1.0,
+      "confidence": 0.95,
+      "method": "exact_all_discordant_bound",
+      "interpretation": "All 16 pairs disagreed in the same direction, so the observed difference is exactly +1 and a bootstrap interval would be degenerate. The reported bound is the exact one implied by observing no pair of the other kind in 16 trials."
+    }
+  },
+  "table": {
+    "0": {
+      "retained": {
+        "executed": 16,
+        "completed": 16,
+        "completion": {
+          "successes": 16,
+          "cases": 16,
+          "proportion": 1.0,
+          "ci_lower": 0.7940927857921773,
+          "ci_upper": 1.0,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "loss_causes": {},
+        "replans_succeeded": 45,
+        "cases_needing_a_replacement": 12,
+        "faults_absorbed": {
+          "count": 16,
+          "mean": 1.0,
+          "median": 0.0,
+          "p75": 1.0,
+          "p95": 4.0,
+          "p99": 4.0,
+          "max": 4.0,
+          "min": 0.0
+        },
+        "certified_command_fraction": {
+          "count": 16,
+          "mean": 1.0,
+          "median": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "p99": 1.0,
+          "max": 1.0,
+          "min": 1.0
+        },
+        "terminal_continuation_samples": {
+          "count": 16,
+          "mean": 6.25,
+          "median": 0.0,
+          "p75": 6.25,
+          "p95": 25.0,
+          "p99": 25.0,
+          "max": 25.0,
+          "min": 0.0
+        }
+      },
+      "solve_dependent": {
+        "executed": 16,
+        "completed": 12,
+        "completion": {
+          "successes": 12,
+          "cases": 16,
+          "proportion": 0.75,
+          "ci_lower": 0.4762291801038728,
+          "ci_upper": 0.9273379617471178,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "loss_causes": {
+          "intrinsic_infeasibility": 4
+        },
+        "replans_succeeded": 45,
+        "cases_needing_a_replacement": 12,
+        "faults_absorbed": {
+          "count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        },
+        "certified_command_fraction": {
+          "count": 16,
+          "mean": 0.8015838572990706,
+          "median": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "p99": 1.0,
+          "max": 1.0,
+          "min": 0.2
+        },
+        "terminal_continuation_samples": {
+          "count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        }
+      }
+    },
+    "0.25": {
+      "retained": {
+        "executed": 16,
+        "completed": 16,
+        "completion": {
+          "successes": 16,
+          "cases": 16,
+          "proportion": 1.0,
+          "ci_lower": 0.7940927857921773,
+          "ci_upper": 1.0,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "loss_causes": {},
+        "replans_succeeded": 30,
+        "cases_needing_a_replacement": 12,
+        "faults_absorbed": {
+          "count": 16,
+          "mean": 1.9375,
+          "median": 2.0,
+          "p75": 3.25,
+          "p95": 4.0,
+          "p99": 4.0,
+          "max": 4.0,
+          "min": 0.0
+        },
+        "certified_command_fraction": {
+          "count": 16,
+          "mean": 1.0,
+          "median": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "p99": 1.0,
+          "max": 1.0,
+          "min": 1.0
+        },
+        "terminal_continuation_samples": {
+          "count": 16,
+          "mean": 6.875,
+          "median": 0.0,
+          "p75": 13.75,
+          "p95": 25.0,
+          "p99": 25.0,
+          "max": 25.0,
+          "min": 0.0
+        }
+      },
+      "solve_dependent": {
+        "executed": 16,
+        "completed": 3,
+        "completion": {
+          "successes": 3,
+          "cases": 16,
+          "proportion": 0.1875,
+          "ci_lower": 0.04047373390594589,
+          "ci_upper": 0.45645654623161175,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "loss_causes": {
+          "injected_fault": 13
+        },
+        "replans_succeeded": 22,
+        "cases_needing_a_replacement": 9,
+        "faults_absorbed": {
+          "count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        },
+        "certified_command_fraction": {
+          "count": 16,
+          "mean": 0.5311126899342835,
+          "median": 0.5050505050505051,
+          "p75": 0.7460585585585585,
+          "p95": 1.0,
+          "p99": 1.0,
+          "max": 1.0,
+          "min": 0.2
+        },
+        "terminal_continuation_samples": {
+          "count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        }
+      }
+    },
+    "0.5": {
+      "retained": {
+        "executed": 16,
+        "completed": 16,
+        "completion": {
+          "successes": 16,
+          "cases": 16,
+          "proportion": 1.0,
+          "ci_lower": 0.7940927857921773,
+          "ci_upper": 1.0,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "loss_causes": {},
+        "replans_succeeded": 22,
+        "cases_needing_a_replacement": 10,
+        "faults_absorbed": {
+          "count": 16,
+          "mean": 2.4375,
+          "median": 2.5,
+          "p75": 4.0,
+          "p95": 4.0,
+          "p99": 4.0,
+          "max": 4.0,
+          "min": 0.0
+        },
+        "certified_command_fraction": {
+          "count": 16,
+          "mean": 1.0,
+          "median": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "p99": 1.0,
+          "max": 1.0,
+          "min": 1.0
+        },
+        "terminal_continuation_samples": {
+          "count": 16,
+          "mean": 9.375,
+          "median": 0.0,
+          "p75": 25.0,
+          "p95": 25.0,
+          "p99": 25.0,
+          "max": 25.0,
+          "min": 0.0
+        }
+      },
+      "solve_dependent": {
+        "executed": 16,
+        "completed": 1,
+        "completion": {
+          "successes": 1,
+          "cases": 16,
+          "proportion": 0.0625,
+          "ci_lower": 0.0015811117227658884,
+          "ci_upper": 0.30232073843453194,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "loss_causes": {
+          "injected_fault": 15
+        },
+        "replans_succeeded": 14,
+        "cases_needing_a_replacement": 7,
+        "faults_absorbed": {
+          "count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        },
+        "certified_command_fraction": {
+          "count": 16,
+          "mean": 0.4296820698985957,
+          "median": 0.26265126512651266,
+          "p75": 0.5965909090909092,
+          "p95": 0.9256756756756757,
+          "p99": 0.9851351351351351,
+          "max": 1.0,
+          "min": 0.2
+        },
+        "terminal_continuation_samples": {
+          "count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        }
+      }
+    },
+    "1": {
+      "retained": {
+        "executed": 16,
+        "completed": 16,
+        "completion": {
+          "successes": 16,
+          "cases": 16,
+          "proportion": 1.0,
+          "ci_lower": 0.7940927857921773,
+          "ci_upper": 1.0,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "loss_causes": {},
+        "replans_succeeded": 0,
+        "cases_needing_a_replacement": 0,
+        "faults_absorbed": {
+          "count": 16,
+          "mean": 3.8125,
+          "median": 4.0,
+          "p75": 4.0,
+          "p95": 4.0,
+          "p99": 4.0,
+          "max": 4.0,
+          "min": 3.0
+        },
+        "certified_command_fraction": {
+          "count": 16,
+          "mean": 1.0,
+          "median": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "p99": 1.0,
+          "max": 1.0,
+          "min": 1.0
+        },
+        "terminal_continuation_samples": {
+          "count": 16,
+          "mean": 25.0,
+          "median": 25.0,
+          "p75": 25.0,
+          "p95": 25.0,
+          "p99": 25.0,
+          "max": 25.0,
+          "min": 25.0
+        }
+      },
+      "solve_dependent": {
+        "executed": 16,
+        "completed": 0,
+        "completion": {
+          "successes": 0,
+          "cases": 16,
+          "proportion": 0.0,
+          "ci_lower": 0.0,
+          "ci_upper": 0.2059072142078227,
+          "confidence": 0.95,
+          "interval": "exact_clopper_pearson",
+          "experimental_unit": "case",
+          "exposure_control_samples": 0,
+          "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+        },
+        "loss_causes": {
+          "injected_fault": 16
+        },
+        "replans_succeeded": 0,
+        "cases_needing_a_replacement": 0,
+        "faults_absorbed": {
+          "count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        },
+        "certified_command_fraction": {
+          "count": 16,
+          "mean": 0.2327543182833441,
+          "median": 0.22727272727272727,
+          "p75": 0.23876798057164206,
+          "p95": 0.2793560606060606,
+          "p99": 0.2831439393939394,
+          "max": 0.2840909090909091,
+          "min": 0.2
+        },
+        "terminal_continuation_samples": {
+          "count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        }
+      }
+    }
+  },
+  "fault_rates": [
+    0.0,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "control_condition_holds": false,
+  "control_note": "The pre-registered control required both arms to complete every case at a zero unavailability rate. It did not hold: the solve-dependent arm lost its certified command in 4 cases with no injected fault. The cause is intrinsic replanning infeasibility, not the injection mechanism, and it is reported rather than reinterpreted.",
+  "intrinsic_infeasibility": {
+    "cases": [
+      "rf_n2_crossing_77462",
+      "rf_n2_crossing_77463",
+      "rf_n2_crossing_77464",
+      "rf_n2_crossing_77465"
+    ],
+    "families": [
+      "crossing"
+    ],
+    "meaning": "Replanning from the state reached at the first replanning point was genuinely infeasible, with nothing injected. An architecture that discards its suffix therefore loses the ability to act even when nothing goes wrong with the planner."
+  },
+  "unclustered_completion_difference": {
+    "pairs": 64,
+    "treatment_successes": 64,
+    "control_successes": 16,
+    "discordant_pairs": 48,
+    "risk_difference": 0.75,
+    "ci_lower": 0.640625,
+    "ci_upper": 0.859375,
+    "confidence": 0.95,
+    "method": "paired_percentile_bootstrap",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20260804,
+    "caution": "Retained for comparison only. This interval assumes the 64 rows are independent; they are not, and it is therefore too narrow. It is not reported in the manuscript."
+  },
+  "pooling_policy": "Every pair shares a case, an unavailability rate and a replayed schedule, so the comparison is genuinely paired. Rows sharing a base scenario are clustered, and the pooled interval accounts for that.",
+  "tier": "ablations",
+  "source_summary_sha256": "7893ccebb941b339c17933624ec60bff42aae42c88bb7d898e22721287776c79",
+  "provenance": {
+    "provenance_version": 1,
+    "tier": "ablations",
+    "campaign": "retention_faults_v1",
+    "seed_domain": {
+      "tier": "ablations",
+      "scenario_seeds": [
+        77000,
+        77499
+      ],
+      "noise_seeds": [
+        77500,
+        77999
+      ]
+    },
+    "protected": false,
+    "created_utc": "2026-08-06T04:05:08+00:00",
+    "git_commit": "87e23dd8ca9b308f05b00ad4655c2171792784db",
+    "implementation_sha256": "77f4738bca214e3721f3c78381c328014e60bbb754d8b7f5dc2678e0d7acddeb",
+    "environment": {
+      "python": "3.12.4",
+      "implementation": "CPython",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "machine": "AMD64",
+      "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "numpy": "1.26.4",
+      "scipy": "1.11.4",
+      "matplotlib": "3.8.2"
+    },
+    "notes": "Isolates retention of a certified continuation under controlled planning faults.",
+    "configuration_sha256": "ab87f901f10824d1e45921fde52eb583acce0b7204350de65691bc101aaae460"
+  }
+}

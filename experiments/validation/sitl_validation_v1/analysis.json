@@ -1,0 +1,732 @@
+{
+  "conditions": {
+    "sixdof_nominal": {
+      "label": "6-DoF airframe, no other perturbation",
+      "plant": "sixdof",
+      "attempted": 32,
+      "executed": 32,
+      "completed": 0,
+      "completion": {
+        "successes": 0,
+        "cases": 32,
+        "proportion": 0.0,
+        "ci_lower": 0.0,
+        "ci_upper": 0.10888116067935288,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 0,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "outcomes": {
+        "tube_exit": 32
+      },
+      "tube_exit_step": {
+        "count": 32,
+        "mean": 5.1875,
+        "median": 5.0,
+        "p75": 5.0,
+        "p95": 6.0,
+        "p99": 6.0,
+        "max": 6.0,
+        "min": 5.0
+      },
+      "tracking_error_max": {
+        "count": 32,
+        "mean": 0.960751680698148,
+        "median": 0.9712309629931904,
+        "p75": 1.0172733418073436,
+        "p95": 1.0675422470874683,
+        "p99": 1.0922173990321322,
+        "max": 1.1012429179312275,
+        "min": 0.7164693915440531
+      },
+      "commanded_jerk_max": {
+        "count": 32,
+        "mean": 14.162535889469021,
+        "median": 14.48619472749306,
+        "p75": 14.856229205253884,
+        "p95": 15.372259021123357,
+        "p99": 15.46374817148217,
+        "max": 15.503868447799345,
+        "min": 10.545862054138619
+      },
+      "minimum_pairwise_separation_margin": {
+        "count": 32,
+        "mean": 1.7213069070534819,
+        "median": 1.8664302151656413,
+        "p75": 2.3089990035713206,
+        "p95": 2.5753184734374233,
+        "p99": 2.661075051099028,
+        "max": 2.6875171904384714,
+        "min": 0.33839075115594386
+      }
+    },
+    "di_nominal": {
+      "label": "certified plant (control)",
+      "plant": "double_integrator",
+      "attempted": 32,
+      "executed": 32,
+      "completed": 32,
+      "completion": {
+        "successes": 32,
+        "cases": 32,
+        "proportion": 1.0,
+        "ci_lower": 0.8911188393206472,
+        "ci_upper": 1.0,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 0,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "outcomes": {
+        "completed": 32
+      },
+      "tube_exit_step": {
+        "count": 0
+      },
+      "tracking_error_max": {
+        "count": 32,
+        "mean": 0.005300970684627719,
+        "median": 0.005503062432827541,
+        "p75": 0.005928216995556828,
+        "p95": 0.006602857470418493,
+        "p99": 0.007295627803597757,
+        "max": 0.00746425122103449,
+        "min": 0.003488553431780338
+      },
+      "commanded_jerk_max": {
+        "count": 32,
+        "mean": 13.266845408743789,
+        "median": 13.48742352925612,
+        "p75": 13.83123747585548,
+        "p95": 14.092501816837688,
+        "p99": 14.253673722532364,
+        "max": 14.31368283120475,
+        "min": 9.928893087853153
+      },
+      "minimum_pairwise_separation_margin": {
+        "count": 32,
+        "mean": 1.147973046938917,
+        "median": 1.1118340776819386,
+        "p75": 1.5152466948222205,
+        "p95": 1.973514012669393,
+        "p99": 2.045194091934638,
+        "max": 2.065495757890402,
+        "min": 0.33837805327464987
+      }
+    },
+    "di_delay_1": {
+      "label": "observation delay, 1 sample (20 ms)",
+      "plant": "double_integrator",
+      "attempted": 32,
+      "executed": 32,
+      "completed": 32,
+      "completion": {
+        "successes": 32,
+        "cases": 32,
+        "proportion": 1.0,
+        "ci_lower": 0.8911188393206472,
+        "ci_upper": 1.0,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 0,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "outcomes": {
+        "completed": 32
+      },
+      "tube_exit_step": {
+        "count": 0
+      },
+      "tracking_error_max": {
+        "count": 32,
+        "mean": 0.005494855934475244,
+        "median": 0.005701058172526159,
+        "p75": 0.00614360051324426,
+        "p95": 0.00689015524596856,
+        "p99": 0.007590511108677669,
+        "max": 0.007741099289649876,
+        "min": 0.0035904037166162085
+      },
+      "commanded_jerk_max": {
+        "count": 32,
+        "mean": 13.576457265782972,
+        "median": 13.854521093381791,
+        "p75": 14.165772463271646,
+        "p95": 14.39796337075761,
+        "p99": 14.60282876483831,
+        "max": 14.684722184508395,
+        "min": 10.100535580421498
+      },
+      "minimum_pairwise_separation_margin": {
+        "count": 32,
+        "mean": 1.14636941339957,
+        "median": 1.1101191593892001,
+        "p75": 1.512319558382287,
+        "p95": 1.9710897915730707,
+        "p99": 2.041863150968976,
+        "max": 2.0614799154265437,
+        "min": 0.33837805327464987
+      }
+    },
+    "di_delay_2": {
+      "label": "observation delay, 2 samples (40 ms)",
+      "plant": "double_integrator",
+      "attempted": 32,
+      "executed": 32,
+      "completed": 0,
+      "completion": {
+        "successes": 0,
+        "cases": 32,
+        "proportion": 0.0,
+        "ci_lower": 0.0,
+        "ci_upper": 0.10888116067935288,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 0,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "outcomes": {
+        "tube_exit": 32
+      },
+      "tube_exit_step": {
+        "count": 32,
+        "mean": 7.25,
+        "median": 7.0,
+        "p75": 7.25,
+        "p95": 8.0,
+        "p99": 8.0,
+        "max": 8.0,
+        "min": 7.0
+      },
+      "tracking_error_max": {
+        "count": 32,
+        "mean": 0.003132885211638471,
+        "median": 0.0031304332126959053,
+        "p75": 0.0033677192316195347,
+        "p95": 0.0036739575375785436,
+        "p99": 0.003831224688477103,
+        "max": 0.003846754499646971,
+        "min": 0.00206665596617934
+      },
+      "commanded_jerk_max": {
+        "count": 32,
+        "mean": 13.700658572783134,
+        "median": 13.991773946743765,
+        "p75": 14.344955738851876,
+        "p95": 14.695451841854913,
+        "p99": 14.851518505651091,
+        "max": 14.90578163522391,
+        "min": 10.294451717416392
+      },
+      "minimum_pairwise_separation_margin": {
+        "count": 32,
+        "mean": 1.7192748122358668,
+        "median": 1.8607348281259957,
+        "p75": 2.307420303410243,
+        "p95": 2.5741834723908097,
+        "p99": 2.66047477719128,
+        "max": 2.6866600043266926,
+        "min": 0.33837805327464987
+      }
+    },
+    "di_delay_4": {
+      "label": "observation delay, 4 samples (80 ms)",
+      "plant": "double_integrator",
+      "attempted": 32,
+      "executed": 32,
+      "completed": 0,
+      "completion": {
+        "successes": 0,
+        "cases": 32,
+        "proportion": 0.0,
+        "ci_lower": 0.0,
+        "ci_upper": 0.10888116067935288,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 0,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "outcomes": {
+        "tube_exit": 32
+      },
+      "tube_exit_step": {
+        "count": 32,
+        "mean": 5.15625,
+        "median": 5.0,
+        "p75": 5.0,
+        "p95": 6.0,
+        "p99": 6.0,
+        "max": 6.0,
+        "min": 5.0
+      },
+      "tracking_error_max": {
+        "count": 32,
+        "mean": 0.0022000722367575103,
+        "median": 0.0022052835383905896,
+        "p75": 0.0023436303783397716,
+        "p95": 0.0026390969135841515,
+        "p99": 0.0027785653423075545,
+        "max": 0.0028321484965817476,
+        "min": 0.0014380370064824924
+      },
+      "commanded_jerk_max": {
+        "count": 32,
+        "mean": 14.170560495296378,
+        "median": 14.582038416765739,
+        "p75": 14.853149328062884,
+        "p95": 15.369708764376867,
+        "p99": 15.470808353763454,
+        "max": 15.497100942189304,
+        "min": 10.596763342700212
+      },
+      "minimum_pairwise_separation_margin": {
+        "count": 32,
+        "mean": 1.7208854207550475,
+        "median": 1.8652108047446583,
+        "p75": 2.308724671550537,
+        "p95": 2.575298142526563,
+        "p99": 2.6610411144711676,
+        "max": 2.6874807829931964,
+        "min": 0.33837805327464987
+      }
+    },
+    "di_lag_20ms": {
+      "label": "command lag, 20 ms",
+      "plant": "double_integrator",
+      "attempted": 32,
+      "executed": 32,
+      "completed": 32,
+      "completion": {
+        "successes": 32,
+        "cases": 32,
+        "proportion": 1.0,
+        "ci_lower": 0.8911188393206472,
+        "ci_upper": 1.0,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 0,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "outcomes": {
+        "completed": 32
+      },
+      "tube_exit_step": {
+        "count": 0
+      },
+      "tracking_error_max": {
+        "count": 32,
+        "mean": 0.00526512671734224,
+        "median": 0.005514656988318872,
+        "p75": 0.005836416712189792,
+        "p95": 0.006641001686278644,
+        "p99": 0.007415779288424378,
+        "max": 0.007603447567712669,
+        "min": 0.003348349921446346
+      },
+      "commanded_jerk_max": {
+        "count": 32,
+        "mean": 12.998721391738215,
+        "median": 13.46744787898465,
+        "p75": 13.693818137652645,
+        "p95": 14.020060751466866,
+        "p99": 14.225813299683688,
+        "max": 14.313198948294497,
+        "min": 9.862478710480644
+      },
+      "minimum_pairwise_separation_margin": {
+        "count": 32,
+        "mean": 1.146355327597067,
+        "median": 1.1103720880059016,
+        "p75": 1.512554720706393,
+        "p95": 1.971068991661808,
+        "p99": 2.0424812611321723,
+        "max": 2.0624956807260912,
+        "min": 0.3383770052947963
+      }
+    },
+    "di_lag_50ms": {
+      "label": "command lag, 50 ms",
+      "plant": "double_integrator",
+      "attempted": 32,
+      "executed": 32,
+      "completed": 0,
+      "completion": {
+        "successes": 0,
+        "cases": 32,
+        "proportion": 0.0,
+        "ci_lower": 0.0,
+        "ci_upper": 0.10888116067935288,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 0,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "outcomes": {
+        "tube_exit": 32
+      },
+      "tube_exit_step": {
+        "count": 32,
+        "mean": 7.625,
+        "median": 8.0,
+        "p75": 8.0,
+        "p95": 8.0,
+        "p99": 8.690000000000001,
+        "max": 9.0,
+        "min": 7.0
+      },
+      "tracking_error_max": {
+        "count": 32,
+        "mean": 0.002194416944362331,
+        "median": 0.0021639253988388063,
+        "p75": 0.002433851018950839,
+        "p95": 0.0026843541614015123,
+        "p99": 0.002796677864979462,
+        "max": 0.002837199980259585,
+        "min": 0.0016338807563794867
+      },
+      "commanded_jerk_max": {
+        "count": 32,
+        "mean": 11.307783325151775,
+        "median": 11.592047456112564,
+        "p75": 12.071757671583402,
+        "p95": 12.601096657903792,
+        "p99": 12.69902326283637,
+        "max": 12.737812075451535,
+        "min": 8.693957300987668
+      },
+      "minimum_pairwise_separation_margin": {
+        "count": 32,
+        "mean": 1.7200831909002874,
+        "median": 1.8632589523670289,
+        "p75": 2.3077644317475814,
+        "p95": 2.5753058087570495,
+        "p99": 2.6610640000192514,
+        "max": 2.687515279728579,
+        "min": 0.3383765562536891
+      }
+    },
+    "di_mass_p10": {
+      "label": "plant mass +10 %",
+      "plant": "double_integrator",
+      "attempted": 32,
+      "executed": 32,
+      "completed": 12,
+      "completion": {
+        "successes": 12,
+        "cases": 32,
+        "proportion": 0.375,
+        "ci_lower": 0.2110003164239929,
+        "ci_upper": 0.5630775449030734,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 0,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "outcomes": {
+        "completed": 12,
+        "tube_exit": 20
+      },
+      "tube_exit_step": {
+        "count": 20,
+        "mean": 20.95,
+        "median": 20.0,
+        "p75": 21.25,
+        "p95": 24.05,
+        "p99": 24.81,
+        "max": 25.0,
+        "min": 19.0
+      },
+      "tracking_error_max": {
+        "count": 32,
+        "mean": 0.25887765633682724,
+        "median": 0.2708145578089913,
+        "p75": 0.29161347138547766,
+        "p95": 0.3181385529094765,
+        "p99": 0.3353257629845388,
+        "max": 0.3395941901832788,
+        "min": 0.17362658818882407
+      },
+      "commanded_jerk_max": {
+        "count": 32,
+        "mean": 13.247910883289686,
+        "median": 13.471722491208538,
+        "p75": 13.81255618178265,
+        "p95": 14.091286625696979,
+        "p99": 14.2388620822738,
+        "max": 14.295419188141395,
+        "min": 9.909303711756992
+      },
+      "minimum_pairwise_separation_margin": {
+        "count": 32,
+        "mean": 1.5208666016641779,
+        "median": 1.7513217904297553,
+        "p75": 1.907375709978627,
+        "p95": 2.1027766719052323,
+        "p99": 2.165663949010412,
+        "max": 2.1778092515255416,
+        "min": 0.3383778627102336
+      }
+    },
+    "di_thrust_m10": {
+      "label": "realised thrust -10 %",
+      "plant": "double_integrator",
+      "attempted": 32,
+      "executed": 32,
+      "completed": 10,
+      "completion": {
+        "successes": 10,
+        "cases": 32,
+        "proportion": 0.3125,
+        "ci_lower": 0.16118472408820056,
+        "ci_upper": 0.5000775816321696,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 0,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "outcomes": {
+        "completed": 10,
+        "tube_exit": 22
+      },
+      "tube_exit_step": {
+        "count": 22,
+        "mean": 19.681818181818183,
+        "median": 19.0,
+        "p75": 20.0,
+        "p95": 23.9,
+        "p99": 25.58,
+        "max": 26.0,
+        "min": 18.0
+      },
+      "tracking_error_max": {
+        "count": 32,
+        "mean": 0.284816729677942,
+        "median": 0.298248439160998,
+        "p75": 0.32119547844517793,
+        "p95": 0.349958374351966,
+        "p99": 0.3693549743947658,
+        "max": 0.37404978498722347,
+        "min": 0.1910322126029334
+      },
+      "commanded_jerk_max": {
+        "count": 32,
+        "mean": 13.247553561393651,
+        "median": 13.473750211468783,
+        "p75": 13.810692163447097,
+        "p95": 14.091520352289152,
+        "p99": 14.237383849910733,
+        "max": 14.293595494186691,
+        "min": 9.907346456999111
+      },
+      "minimum_pairwise_separation_margin": {
+        "count": 32,
+        "mean": 1.561405006432413,
+        "median": 1.7783150869175675,
+        "p75": 1.925689600091986,
+        "p95": 2.224607949001199,
+        "p99": 2.37961797225624,
+        "max": 2.4326793798895006,
+        "min": 0.338377843654345
+      }
+    },
+    "di_drag_bias": {
+      "label": "unmodelled drag, 0.30 s$^{-1}$",
+      "plant": "double_integrator",
+      "attempted": 32,
+      "executed": 32,
+      "completed": 8,
+      "completion": {
+        "successes": 8,
+        "cases": 32,
+        "proportion": 0.25,
+        "ci_lower": 0.1146160051025882,
+        "ci_upper": 0.4340493749222426,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 0,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "outcomes": {
+        "completed": 8,
+        "tube_exit": 24
+      },
+      "tube_exit_step": {
+        "count": 24,
+        "mean": 32.708333333333336,
+        "median": 32.0,
+        "p75": 33.25,
+        "p95": 37.849999999999994,
+        "p99": 41.849999999999994,
+        "max": 43.0,
+        "min": 29.0
+      },
+      "tracking_error_max": {
+        "count": 32,
+        "mean": 0.2607382373149059,
+        "median": 0.26753980634060476,
+        "p75": 0.29932254375752637,
+        "p95": 0.3533507095735783,
+        "p99": 0.373822590519732,
+        "max": 0.37942651681154516,
+        "min": 0.17664906447264533
+      },
+      "commanded_jerk_max": {
+        "count": 32,
+        "mean": 13.251535314170848,
+        "median": 13.501775758689273,
+        "p75": 13.83266932162826,
+        "p95": 14.069402874198072,
+        "p99": 14.256355510778072,
+        "max": 14.333187962723951,
+        "min": 9.95451913749154
+      },
+      "minimum_pairwise_separation_margin": {
+        "count": 32,
+        "mean": 1.4595879809843733,
+        "median": 1.6106103658183848,
+        "p75": 1.9415085308179445,
+        "p95": 2.114539929741208,
+        "p99": 2.205504165613819,
+        "max": 2.2462001589231813,
+        "min": 0.33837648664314646
+      }
+    }
+  },
+  "control_condition": "di_nominal",
+  "control_is_clean": true,
+  "abstraction_gap": {
+    "declared_process_bound_mps2": 0.03,
+    "observed_tracking_error_mps2": {
+      "count": 32,
+      "mean": 0.960751680698148,
+      "median": 0.9712309629931904,
+      "p75": 1.0172733418073436,
+      "p95": 1.0675422470874683,
+      "p99": 1.0922173990321322,
+      "max": 1.1012429179312275,
+      "min": 0.7164693915440531
+    },
+    "ratio_to_declared_bound": {
+      "count": 32,
+      "mean": 32.0250560232716,
+      "median": 32.37436543310635,
+      "p75": 33.90911139357812,
+      "p95": 35.58474156958228,
+      "p99": 36.40724663440441,
+      "max": 36.70809726437425,
+      "min": 23.882313051468437
+    },
+    "commanded_jerk_mps3": {
+      "count": 32,
+      "mean": 14.162535889469021,
+      "median": 14.48619472749306,
+      "p75": 14.856229205253884,
+      "p95": 15.372259021123357,
+      "p99": 15.46374817148217,
+      "max": 15.503868447799345,
+      "min": 10.545862054138619
+    },
+    "peak_error_to_peak_jerk_ratio_s": {
+      "count": 32,
+      "mean": 0.06791344449473485,
+      "median": 0.06739912726184534,
+      "p75": 0.06875413621994016,
+      "p95": 0.07586505488526125,
+      "p99": 0.07925416904870362,
+      "max": 0.0801202286742319,
+      "min": 0.06132746001942963
+    },
+    "airframe_calibration": {
+      "attitude_time_constant_s": 0.11156951913418454,
+      "calibration_jerks_mps3": [
+        0.5,
+        1.0,
+        2.0,
+        4.0
+      ],
+      "steady_deficits_mps2": [
+        0.06176136993436868,
+        0.12267434810020081,
+        0.23889902424975107,
+        0.4348748000086335
+      ],
+      "max_fit_residual_mps2": 0.01575998598138198,
+      "method": "least squares through the origin of steady acceleration deficit against constant commanded jerk, low-jerk ramps only"
+    },
+    "max_trackable_jerk_mps3": 0.2688906453376305,
+    "safety_margin_preserved": true,
+    "note": "The tracking error is the acceleration the airframe failed to deliver within one sample, not a position error. Physical separation was never lost in these runs; what fails is the certificate's applicability, because the velocity tube is sized for a process bound the airframe exceeds."
+  },
+  "tolerance_boundaries": {
+    "observation_delay": {
+      "largest_fully_tolerated": "di_delay_1",
+      "smallest_fully_refused": "di_delay_2"
+    },
+    "command_lag": {
+      "largest_fully_tolerated": "di_lag_20ms",
+      "smallest_fully_refused": "di_lag_50ms"
+    },
+    "graded_mismatch_completions": {
+      "di_mass_p10": 12,
+      "di_thrust_m10": 10,
+      "di_drag_bias": 8
+    }
+  },
+  "claim_boundary": "These results describe a software 6-DoF harness with a declared, unidentified airframe. They are not hardware validation and are not a validated model of any specific vehicle. They substitute a more demanding simulation for a less demanding one.",
+  "pooling_policy": "The 6-DoF and certified-plant conditions answer different questions and are never pooled. Perturbation rows are read only if the certified-plant control completed every case.",
+  "tier": "validation",
+  "source_summary_sha256": "8a6546d33808b4af6b142f997a5fe3472151581fccb6e217df3c538407e75e39",
+  "provenance": {
+    "provenance_version": 1,
+    "tier": "validation",
+    "campaign": "sitl_validation_v1",
+    "seed_domain": {
+      "tier": "ablations",
+      "scenario_seeds": [
+        77000,
+        77499
+      ],
+      "noise_seeds": [
+        77500,
+        77999
+      ]
+    },
+    "protected": false,
+    "created_utc": "2026-08-05T07:34:37+00:00",
+    "git_commit": "af8623b5bc02a5e6a3573e3b98410068f2b9f1cf",
+    "implementation_sha256": "77f4738bca214e3721f3c78381c328014e60bbb754d8b7f5dc2678e0d7acddeb",
+    "environment": {
+      "python": "3.12.4",
+      "implementation": "CPython",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "machine": "AMD64",
+      "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "numpy": "1.26.4",
+      "scipy": "1.11.4",
+      "matplotlib": "3.8.2"
+    },
+    "notes": "6-DoF multirotor SITL with tracking-error accounting and delay/lag/mismatch injection.",
+    "configuration_sha256": "43a392024187da8e52c1e87e1d78f9f4923a08faf1fff3a8986260ff877feed5"
+  },
+  "airframe": {
+    "mass_kg": 0.9,
+    "inertia_kg_m2": [
+      0.0049,
+      0.0049,
+      0.0088
+    ],
+    "thrust_to_weight": 2.6,
+    "inner_substeps_per_sample": 40
+  }
+}

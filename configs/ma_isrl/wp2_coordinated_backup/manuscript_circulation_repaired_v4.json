@@ -1,0 +1,54 @@
+{
+  "protocol": "wp2_manuscript_circulation_repaired_v4",
+  "frozen_date": "2026-07-29",
+  "protected_seeds_accessed": false,
+  "development_seed_range": [55971, 55974],
+  "protected_seed_range": [60000, 64999],
+  "sample_period_seconds": 0.02,
+  "control_deadline_ms": 20.0,
+  "uncertainty": {
+    "position_error_inf_m": 0.005,
+    "velocity_error_inf_mps": 0.01,
+    "process_acceleration_inf_mps2": 0.03
+  },
+  "cases": [
+    {"case_id": "n2_crossing_55971", "agents": 2, "family": "fixed_two_crossing", "seed": 55971, "duration_seconds": 35.0},
+    {"case_id": "n4_terminal_dense_55972", "agents": 4, "family": "fixed_four_terminal_dense", "seed": 55972, "duration_seconds": 55.0},
+    {"case_id": "n6_radial_obstacle_55973", "agents": 6, "family": "radial_obstacle", "seed": 55973, "duration_seconds": 80.0},
+    {"case_id": "n8_radial_obstacle_55974", "agents": 8, "family": "radial_obstacle", "seed": 55974, "duration_seconds": 100.0}
+  ],
+  "conditions": [
+    {"id": "L_DR", "kind": "equal_responsibility_hocbf", "scope_agents": [2, 4, 6, 8]},
+    {"id": "L_CE", "kind": "waypoint_aware_circulation_embedded_hocbf_adaptation", "scope_agents": [2, 4, 6, 8]},
+    {"id": "P", "kind": "complete_v6_hybrid", "scope_agents": [2, 4, 6, 8]}
+  ],
+  "proposed": {
+    "mission_prefix_steps": 25,
+    "handoff_lead_steps": 25,
+    "maximum_plan_steps": 300,
+    "expansion_quota_per_sample": 16,
+    "terminal_guidance_slack_m": 0.02,
+    "route_center_clearance_m": 0.25,
+    "measurement_suffix_tube_reset_enabled": true
+  },
+  "proposed_hard_rules": {
+    "true_pairwise_violation_count": 0,
+    "true_obstacle_violation_count": 0,
+    "fallback_count": 0,
+    "deadline_miss_count": 0,
+    "backup_availability_fraction": 1.0,
+    "goal_success_fraction": 1.0,
+    "waypoint_success_fraction": 1.0,
+    "deadlock_count": 0,
+    "maximum_case_p99_control_ms": 20.0,
+    "maximum_case_max_control_ms": 20.0,
+    "maximum_incremental_expansions_per_sample": 16
+  },
+  "interpretation": {
+    "purpose": "Evaluate the waypoint-aware repair without reusing any V3 development seed.",
+    "repair": "The 0.3 m circulation-release test now follows the active waypoint and clears its latch when the nominal navigation target changes.",
+    "baseline_policy": "Baseline failures are descriptive; only the proposed controller has frozen pass/fail rules.",
+    "modeling_note": "L_CE preserves the published circulation law but adapts its first-order planar velocity constraint to the UAV horizontal acceleration and slew-reachable input set.",
+    "protected_execution": "This pilot cannot authorize or access protected seeds."
+  }
+}

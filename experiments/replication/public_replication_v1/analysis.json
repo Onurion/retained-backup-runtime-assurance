@@ -1,0 +1,868 @@
+{
+  "protocol": "wp2_public_replication_v1",
+  "tier": "replication",
+  "status": "complete",
+  "source_summary": "experiments/replication/public_replication_v1/summary.json",
+  "source_summary_sha256": "498131d0ff58f914d0761067fab3c13b372b3d305d83a7ba2efbfcff1a297c00",
+  "provenance": {
+    "provenance_version": 1,
+    "tier": "replication",
+    "campaign": "public_replication_v1",
+    "seed_domain": {
+      "tier": "replication",
+      "scenario_seeds": [
+        80000,
+        82499
+      ],
+      "noise_seeds": [
+        82500,
+        84999
+      ]
+    },
+    "protected": false,
+    "created_utc": "2026-08-04T16:03:47+00:00",
+    "git_commit": "585bdd57470353c930d9c2dc32fb045f0ea278ab",
+    "implementation_sha256": "77f4738bca214e3721f3c78381c328014e60bbb754d8b7f5dc2678e0d7acddeb",
+    "environment": {
+      "python": "3.12.4",
+      "implementation": "CPython",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "machine": "AMD64",
+      "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "numpy": "1.26.4",
+      "scipy": "1.11.4",
+      "matplotlib": "3.8.2"
+    },
+    "notes": "Public replication of the frozen protected campaign's five primary conditions on independently drawn seeds, with complete raw trajectory archives.",
+    "configuration_sha256": "8f10ab69f1a39f76ce00e32a466171eeac603194f7768535974ada8aca74b836"
+  },
+  "relationship_to_protected": {
+    "protected_campaign": "wp2_safety_manuscript_protected_v3",
+    "protected_is_rerun": false,
+    "conditions": "imported verbatim from the frozen protected runner, not reimplemented",
+    "controller_settings": "identical",
+    "uncertainty": "identical",
+    "durations": "identical",
+    "only_difference": "independently drawn scenario and noise seeds from a disjoint public domain",
+    "reporting": "Protected and replication results are reported side by side and are never pooled. A discrepancy is explained, not suppressed."
+  },
+  "paired_case_count": 40,
+  "route_generation": {
+    "attempts": 40,
+    "admitted": 40,
+    "rejected": 0,
+    "admission_fraction": 1.0,
+    "rejection_reasons": {},
+    "generator_failures": 0,
+    "terminal_preflight_failures": 0,
+    "route_clearance_failures": 0,
+    "manual_exclusions": 0,
+    "note": "Every attempted seed appears in the denominator. No seed is discarded, replaced, reordered, or hand-selected."
+  },
+  "conditions": {
+    "P": {
+      "label": "Proposed retained-backup architecture",
+      "cases": 40,
+      "executed": 40,
+      "exceptions": 0,
+      "exposure_control_samples": 130000,
+      "safe_plus_goal_completion": {
+        "successes": 40,
+        "cases": 40,
+        "proportion": 1.0,
+        "ci_lower": 0.9119026971211976,
+        "ci_upper": 1.0,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 130000,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "goal_completion": {
+        "successes": 40,
+        "cases": 40,
+        "proportion": 1.0,
+        "ci_lower": 0.9119026971211976,
+        "ci_upper": 1.0,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 130000,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "unsafe_cases": 0,
+      "uncertified_fallback_cases": 0,
+      "deadlock_cases": 0,
+      "goal_incomplete_cases": 0,
+      "lost_continuation_cases": 0,
+      "actuation_infeasible_cases": 0,
+      "dense_cases": 20,
+      "dense_safe_plus_goal": 20.0,
+      "case_p99_control_ms": {
+        "count": 40,
+        "mean": 2.9371505519520724,
+        "median": 3.1494835001649335,
+        "p75": 3.4797319970675735,
+        "p95": 3.6760508142760955,
+        "p99": 3.8710124306671787,
+        "max": 3.9811339881271133,
+        "min": 1.2739570083795115
+      },
+      "case_max_control_ms": {
+        "count": 40,
+        "mean": 4.410939991066698,
+        "median": 3.671549988212064,
+        "p75": 4.318999999668449,
+        "p95": 6.475890011643052,
+        "p99": 17.77016297564841,
+        "max": 23.326999973505735,
+        "min": 1.6755000106059015
+      },
+      "control_threshold_exceedances_total": 1,
+      "time_to_goal_s": {
+        "count": 40,
+        "mean": 20.555500000000002,
+        "median": 17.86,
+        "p75": 26.44,
+        "p95": 27.543,
+        "p99": 27.6976,
+        "max": 27.76,
+        "min": 12.9
+      },
+      "total_path_length_m": {
+        "count": 40,
+        "mean": 31.093026357667895,
+        "median": 29.70109013288987,
+        "p75": 43.1543885569495,
+        "p95": 56.35556528390076,
+        "p99": 56.54189881038014,
+        "max": 56.634622233194555,
+        "min": 8.59626184235113
+      }
+    },
+    "N": {
+      "label": "Nominal route tracking, safety disabled",
+      "cases": 40,
+      "executed": 40,
+      "exceptions": 0,
+      "exposure_control_samples": 130000,
+      "safe_plus_goal_completion": {
+        "successes": 24,
+        "cases": 40,
+        "proportion": 0.6,
+        "ci_lower": 0.4332670521932967,
+        "ci_upper": 0.7513500134122563,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 130000,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "goal_completion": {
+        "successes": 40,
+        "cases": 40,
+        "proportion": 1.0,
+        "ci_lower": 0.9119026971211976,
+        "ci_upper": 1.0,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 130000,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "unsafe_cases": 16,
+      "uncertified_fallback_cases": 0,
+      "deadlock_cases": 0,
+      "goal_incomplete_cases": 0,
+      "lost_continuation_cases": 40,
+      "actuation_infeasible_cases": 0,
+      "dense_cases": 20,
+      "dense_safe_plus_goal": 8.0,
+      "case_p99_control_ms": {
+        "count": 40,
+        "mean": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "case_max_control_ms": {
+        "count": 40,
+        "mean": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "control_threshold_exceedances_total": 0,
+      "time_to_goal_s": {
+        "count": 40,
+        "mean": 30.916499999999996,
+        "median": 26.08,
+        "p75": 50.295,
+        "p95": 63.443000000000005,
+        "p99": 63.6464,
+        "max": 63.74,
+        "min": 3.3200000000000003
+      },
+      "total_path_length_m": {
+        "count": 40,
+        "mean": 36.30988947296909,
+        "median": 34.13391925773196,
+        "p75": 48.67350440935387,
+        "p95": 64.00002103462666,
+        "p99": 64.64717655774444,
+        "max": 64.87469626684056,
+        "min": 10.660718710816921
+      }
+    },
+    "D0": {
+      "label": "Independent one-command stopping backup",
+      "cases": 40,
+      "executed": 36,
+      "exceptions": 4,
+      "exposure_control_samples": 112500,
+      "safe_plus_goal_completion": {
+        "successes": 18,
+        "cases": 36,
+        "proportion": 0.5,
+        "ci_lower": 0.32922179945771035,
+        "ci_upper": 0.6707782005422896,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 112500,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "goal_completion": {
+        "successes": 18,
+        "cases": 36,
+        "proportion": 0.5,
+        "ci_lower": 0.32922179945771035,
+        "ci_upper": 0.6707782005422896,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 112500,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "unsafe_cases": 0,
+      "uncertified_fallback_cases": 0,
+      "deadlock_cases": 17,
+      "goal_incomplete_cases": 18,
+      "lost_continuation_cases": 0,
+      "actuation_infeasible_cases": 0,
+      "dense_cases": 17,
+      "dense_safe_plus_goal": 7.0,
+      "case_p99_control_ms": {
+        "count": 36,
+        "mean": 16.740330713590893,
+        "median": 17.35949646536028,
+        "p75": 17.52386025065789,
+        "p95": 18.270030985586345,
+        "p99": 18.35042139343568,
+        "max": 18.384264996275306,
+        "min": 5.96825301356148
+      },
+      "case_max_control_ms": {
+        "count": 36,
+        "mean": 18.05571389074127,
+        "median": 17.986649967497215,
+        "p75": 18.281149983522482,
+        "p95": 23.78847502404824,
+        "p99": 27.405464969342567,
+        "max": 28.96509994752705,
+        "min": 8.563300012610853
+      },
+      "control_threshold_exceedances_total": 5,
+      "time_to_goal_s": {
+        "count": 18,
+        "mean": 36.66444444444445,
+        "median": 33.33,
+        "p75": 54.59,
+        "p95": 64.297,
+        "p99": 67.81939999999999,
+        "max": 68.7,
+        "min": 14.1
+      },
+      "total_path_length_m": {
+        "count": 36,
+        "mean": 53.69837823411104,
+        "median": 38.682308333697506,
+        "p75": 77.22774265953706,
+        "p95": 125.87143075689502,
+        "p99": 164.68512210144712,
+        "max": 170.00438858607998,
+        "min": 8.155107883561428
+      }
+    },
+    "L_DR": {
+      "label": "Equal-responsibility robust HOCBF",
+      "cases": 40,
+      "executed": 40,
+      "exceptions": 0,
+      "exposure_control_samples": 130000,
+      "safe_plus_goal_completion": {
+        "successes": 34,
+        "cases": 40,
+        "proportion": 0.85,
+        "ci_lower": 0.7016473331604236,
+        "ci_upper": 0.9428977418454741,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 130000,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "goal_completion": {
+        "successes": 34,
+        "cases": 40,
+        "proportion": 0.85,
+        "ci_lower": 0.7016473331604236,
+        "ci_upper": 0.9428977418454741,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 130000,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "unsafe_cases": 0,
+      "uncertified_fallback_cases": 4,
+      "deadlock_cases": 6,
+      "goal_incomplete_cases": 6,
+      "lost_continuation_cases": 40,
+      "actuation_infeasible_cases": 0,
+      "dense_cases": 20,
+      "dense_safe_plus_goal": 14.0,
+      "case_p99_control_ms": {
+        "count": 40,
+        "mean": 4.105610355385579,
+        "median": 3.9461119830957623,
+        "p75": 5.161437489296075,
+        "p95": 6.911054642288946,
+        "p99": 8.376992401387545,
+        "max": 9.020422999165026,
+        "min": 1.3630139891756698
+      },
+      "case_max_control_ms": {
+        "count": 40,
+        "mean": 10.778494998521637,
+        "median": 5.264299979899079,
+        "p75": 7.412725011818111,
+        "p95": 42.121589952148454,
+        "p99": 92.59098000125957,
+        "max": 115.47930003143847,
+        "min": 1.9936999888159335
+      },
+      "control_threshold_exceedances_total": 32,
+      "time_to_goal_s": {
+        "count": 34,
+        "mean": 33.81470588235294,
+        "median": 19.310000000000002,
+        "p75": 50.135,
+        "p95": 74.35499999999999,
+        "p99": 84.36080000000001,
+        "max": 87.08,
+        "min": 12.32
+      },
+      "total_path_length_m": {
+        "count": 40,
+        "mean": 46.27016009645858,
+        "median": 43.2274819915112,
+        "p75": 57.477487918885586,
+        "p95": 96.65227905537104,
+        "p99": 109.32987188227636,
+        "max": 114.58823851823624,
+        "min": 11.390123736761755
+      }
+    },
+    "L_CE": {
+      "label": "Adapted acceleration-level circulation HOCBF",
+      "cases": 40,
+      "executed": 40,
+      "exceptions": 0,
+      "exposure_control_samples": 130000,
+      "safe_plus_goal_completion": {
+        "successes": 10,
+        "cases": 40,
+        "proportion": 0.25,
+        "ci_lower": 0.126914798932845,
+        "ci_upper": 0.4119619801514298,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 130000,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "goal_completion": {
+        "successes": 10,
+        "cases": 40,
+        "proportion": 0.25,
+        "ci_lower": 0.126914798932845,
+        "ci_upper": 0.4119619801514298,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 130000,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "unsafe_cases": 1,
+      "uncertified_fallback_cases": 11,
+      "deadlock_cases": 0,
+      "goal_incomplete_cases": 30,
+      "lost_continuation_cases": 40,
+      "actuation_infeasible_cases": 0,
+      "dense_cases": 20,
+      "dense_safe_plus_goal": 0.0,
+      "case_p99_control_ms": {
+        "count": 40,
+        "mean": 7.037760197170424,
+        "median": 6.481965467100965,
+        "p75": 7.6334239965945,
+        "p95": 10.465905271325026,
+        "p99": 29.753715007414463,
+        "max": 41.562954013352126,
+        "min": 1.8497789988759905
+      },
+      "case_max_control_ms": {
+        "count": 40,
+        "mean": 17.994600000383798,
+        "median": 11.916650022612885,
+        "p75": 22.66129999770783,
+        "p95": 59.63344500050879,
+        "p99": 81.6164309933083,
+        "max": 94.0913999802433,
+        "min": 2.2544999956153333
+      },
+      "control_threshold_exceedances_total": 129,
+      "time_to_goal_s": {
+        "count": 11,
+        "mean": 16.296363636363637,
+        "median": 15.46,
+        "p75": 17.630000000000003,
+        "p95": 21.22,
+        "p99": 22.836000000000002,
+        "max": 23.240000000000002,
+        "min": 12.92
+      },
+      "total_path_length_m": {
+        "count": 40,
+        "mean": 187.64253589296746,
+        "median": 200.00625101664127,
+        "p75": 312.2175507876841,
+        "p95": 381.0509316571864,
+        "p99": 426.2949076443525,
+        "max": 427.41987840386366,
+        "min": 11.390123736761755
+      }
+    }
+  },
+  "paired_effects": {
+    "N": {
+      "comparison": "P minus N",
+      "paired_cases": 40,
+      "excluded_for_baseline_exception": 0,
+      "safe_plus_goal_completion": {
+        "pairs": 40,
+        "treatment_successes": 40,
+        "control_successes": 24,
+        "discordant_pairs": 16,
+        "risk_difference": 0.4,
+        "ci_lower": 0.25,
+        "ci_upper": 0.55,
+        "confidence": 0.95,
+        "method": "paired_percentile_bootstrap",
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260804
+      },
+      "goal_completion": {
+        "pairs": 40,
+        "treatment_successes": 40,
+        "control_successes": 40,
+        "discordant_pairs": 0,
+        "risk_difference": 0.0,
+        "ci_lower": -0.0721575245055146,
+        "ci_upper": 0.0721575245055146,
+        "confidence": 0.95,
+        "method": "exact_zero_discordant_bound",
+        "interpretation": "No pair disagreed, so the observed risk difference is exactly zero and a bootstrap interval would be degenerate. The reported interval is the exact bound implied by zero discordant pairs in 40 trials; it is not evidence that the two arms are identical, only that any difference is smaller than the bound."
+      },
+      "case_p99_control_ms": {
+        "pairs": 40,
+        "treatment_median": 3.1494835001649335,
+        "control_median": 0.0,
+        "median_paired_difference": 3.1494835001649335,
+        "mean_paired_difference": 2.9371505519520724,
+        "ci_lower": 2.972417019482236,
+        "ci_upper": 3.3415905077708885,
+        "confidence": 0.95,
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260804,
+        "improved_pairs": 0,
+        "worsened_pairs": 40,
+        "tied_pairs": 0,
+        "standardised_mean_difference": 3.9520525318371185,
+        "matched_pair_win_fraction": 0.0,
+        "wilcoxon_statistic": 0.0,
+        "wilcoxon_p": 1.8189894035458565e-12,
+        "interpretation_note": "A small p-value with many paired cases does not establish practical or general algorithmic superiority. Read the effect size, the interval and the implementation conditions together."
+      }
+    },
+    "D0": {
+      "comparison": "P minus D0",
+      "paired_cases": 36,
+      "excluded_for_baseline_exception": 4,
+      "safe_plus_goal_completion": {
+        "pairs": 36,
+        "treatment_successes": 36,
+        "control_successes": 18,
+        "discordant_pairs": 18,
+        "risk_difference": 0.5,
+        "ci_lower": 0.33333333333333337,
+        "ci_upper": 0.6666666666666667,
+        "confidence": 0.95,
+        "method": "paired_percentile_bootstrap",
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260804
+      },
+      "goal_completion": {
+        "pairs": 36,
+        "treatment_successes": 36,
+        "control_successes": 18,
+        "discordant_pairs": 18,
+        "risk_difference": 0.5,
+        "ci_lower": 0.33333333333333337,
+        "ci_upper": 0.6666666666666667,
+        "confidence": 0.95,
+        "method": "paired_percentile_bootstrap",
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260804
+      },
+      "case_p99_control_ms": {
+        "pairs": 36,
+        "treatment_median": 3.1494835001649335,
+        "control_median": 17.35949646536028,
+        "median_paired_difference": -14.25966302282177,
+        "mean_paired_difference": -13.794364128682194,
+        "ci_lower": -14.395653495448641,
+        "ci_upper": -14.026068505190779,
+        "confidence": 0.95,
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260804,
+        "improved_pairs": 36,
+        "worsened_pairs": 0,
+        "tied_pairs": 0,
+        "standardised_mean_difference": -6.61490965391963,
+        "matched_pair_win_fraction": 1.0,
+        "wilcoxon_statistic": 0.0,
+        "wilcoxon_p": 2.9103830456733704e-11,
+        "interpretation_note": "A small p-value with many paired cases does not establish practical or general algorithmic superiority. Read the effect size, the interval and the implementation conditions together."
+      }
+    },
+    "L_DR": {
+      "comparison": "P minus L_DR",
+      "paired_cases": 40,
+      "excluded_for_baseline_exception": 0,
+      "safe_plus_goal_completion": {
+        "pairs": 40,
+        "treatment_successes": 40,
+        "control_successes": 34,
+        "discordant_pairs": 6,
+        "risk_difference": 0.15000000000000002,
+        "ci_lower": 0.050000000000000044,
+        "ci_upper": 0.275,
+        "confidence": 0.95,
+        "method": "paired_percentile_bootstrap",
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260804
+      },
+      "goal_completion": {
+        "pairs": 40,
+        "treatment_successes": 40,
+        "control_successes": 34,
+        "discordant_pairs": 6,
+        "risk_difference": 0.15000000000000002,
+        "ci_lower": 0.050000000000000044,
+        "ci_upper": 0.275,
+        "confidence": 0.95,
+        "method": "paired_percentile_bootstrap",
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260804
+      },
+      "case_p99_control_ms": {
+        "pairs": 40,
+        "treatment_median": 3.1494835001649335,
+        "control_median": 3.9461119830957623,
+        "median_paired_difference": -1.2513144974946044,
+        "mean_paired_difference": -1.1684598034335067,
+        "ci_lower": -1.547234508034305,
+        "ci_upper": -0.12179299636045426,
+        "confidence": 0.95,
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260804,
+        "improved_pairs": 30,
+        "worsened_pairs": 10,
+        "tied_pairs": 0,
+        "standardised_mean_difference": -0.738034437879718,
+        "matched_pair_win_fraction": 0.75,
+        "wilcoxon_statistic": 131.0,
+        "wilcoxon_p": 8.252464976976626e-05,
+        "interpretation_note": "A small p-value with many paired cases does not establish practical or general algorithmic superiority. Read the effect size, the interval and the implementation conditions together."
+      }
+    },
+    "L_CE": {
+      "comparison": "P minus L_CE",
+      "paired_cases": 40,
+      "excluded_for_baseline_exception": 0,
+      "safe_plus_goal_completion": {
+        "pairs": 40,
+        "treatment_successes": 40,
+        "control_successes": 10,
+        "discordant_pairs": 30,
+        "risk_difference": 0.75,
+        "ci_lower": 0.6,
+        "ci_upper": 0.875,
+        "confidence": 0.95,
+        "method": "paired_percentile_bootstrap",
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260804
+      },
+      "goal_completion": {
+        "pairs": 40,
+        "treatment_successes": 40,
+        "control_successes": 10,
+        "discordant_pairs": 30,
+        "risk_difference": 0.75,
+        "ci_lower": 0.6,
+        "ci_upper": 0.875,
+        "confidence": 0.95,
+        "method": "paired_percentile_bootstrap",
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260804
+      },
+      "case_p99_control_ms": {
+        "pairs": 40,
+        "treatment_median": 3.1494835001649335,
+        "control_median": 6.481965467100965,
+        "median_paired_difference": -3.6567305066273548,
+        "mean_paired_difference": -4.100609645218351,
+        "ci_lower": -3.9440754678798826,
+        "ci_upper": -2.0976689943927327,
+        "confidence": 0.95,
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260804,
+        "improved_pairs": 37,
+        "worsened_pairs": 3,
+        "tied_pairs": 0,
+        "standardised_mean_difference": -0.6759071327287579,
+        "matched_pair_win_fraction": 0.925,
+        "wilcoxon_statistic": 7.0,
+        "wilcoxon_p": 3.456079866737127e-11,
+        "interpretation_note": "A small p-value with many paired cases does not establish practical or general algorithmic superiority. Read the effect size, the interval and the implementation conditions together."
+      }
+    },
+    "holm_adjusted_p": {
+      "N:case_p99_control_ms": 7.275957614183426e-12,
+      "D0:case_p99_control_ms": 8.731149137020111e-11,
+      "L_CE:case_p99_control_ms": 8.731149137020111e-11,
+      "L_DR:case_p99_control_ms": 8.252464976976626e-05
+    }
+  },
+  "trajectory_verification": {
+    "manifest_present": true,
+    "integrity_problems": [],
+    "recomputed_rows": 196,
+    "recomputation_disagreements": [],
+    "cases_with_pairwise_separation_respected": 179,
+    "cases_with_obstacle_separation_respected": 196,
+    "cases_checked": 196,
+    "by_condition": {
+      "P": {
+        "checked": 40,
+        "pairwise_respected": 40,
+        "obstacle_respected": 40
+      },
+      "N": {
+        "checked": 40,
+        "pairwise_respected": 24,
+        "obstacle_respected": 40
+      },
+      "D0": {
+        "checked": 36,
+        "pairwise_respected": 36,
+        "obstacle_respected": 36
+      },
+      "L_DR": {
+        "checked": 40,
+        "pairwise_respected": 40,
+        "obstacle_respected": 40
+      },
+      "L_CE": {
+        "checked": 40,
+        "pairwise_respected": 39,
+        "obstacle_respected": 40
+      }
+    },
+    "note": "Minimum true pairwise separation is recomputed from the archived true state, independently of the simulator's reported barrier values, and the two are cross-checked to 1 mm. Trajectories are stored as float32, so agreement is expected at about seven significant digits. The aggregate count mixes conditions and must be read per condition: the nominal condition has its safety filter disabled and is *expected* to violate separation, so an aggregate below 100% is the recomputation working, not failing."
+  },
+  "protected_comparison": {
+    "pooling": "none",
+    "note": "Protected and replication results are reported side by side and are never combined. No denominator, interval or effect is computed across both campaigns. The protected column is read from the frozen protected analysis; the replication column from this campaign only.",
+    "protected_available": true,
+    "protected_source": "results/ma_isrl/wp2/manuscript_protected_v3/manuscript_package/manuscript_analysis.json",
+    "protected_source_sha256": "3df2196b993812d9169ca344890eeac2ea65aa3031896da5bdadcfc6a489335d",
+    "conditions": [
+      {
+        "condition": "P",
+        "label": "Proposed retained-backup architecture",
+        "protected": {
+          "cases": 211,
+          "unsafe": 0,
+          "deadlocks": 0,
+          "goals": 211,
+          "safe_plus_goal": 211,
+          "exceptions": 0,
+          "fallback": 0
+        },
+        "replication": {
+          "cases": 40,
+          "unsafe": 0,
+          "deadlocks": 0,
+          "goals": 40,
+          "safe_plus_goal": 40,
+          "exceptions": 0,
+          "fallback": 0
+        }
+      },
+      {
+        "condition": "N",
+        "label": "Nominal route tracking, safety disabled",
+        "protected": {
+          "cases": 211,
+          "unsafe": 81,
+          "deadlocks": 0,
+          "goals": 211,
+          "safe_plus_goal": 130,
+          "exceptions": 0,
+          "fallback": 0
+        },
+        "replication": {
+          "cases": 40,
+          "unsafe": 16,
+          "deadlocks": 0,
+          "goals": 40,
+          "safe_plus_goal": 24,
+          "exceptions": 0,
+          "fallback": 0
+        }
+      },
+      {
+        "condition": "D0",
+        "label": "Independent one-command stopping backup",
+        "protected": {
+          "cases": 211,
+          "unsafe": 0,
+          "deadlocks": 95,
+          "goals": 90,
+          "safe_plus_goal": 90,
+          "exceptions": 13,
+          "fallback": 0
+        },
+        "replication": {
+          "cases": 36,
+          "unsafe": 0,
+          "deadlocks": 17,
+          "goals": 18,
+          "safe_plus_goal": 18,
+          "exceptions": 4,
+          "fallback": 0
+        }
+      },
+      {
+        "condition": "L_DR",
+        "label": "Equal-responsibility robust HOCBF",
+        "protected": {
+          "cases": 211,
+          "unsafe": 3,
+          "deadlocks": 37,
+          "goals": 173,
+          "safe_plus_goal": 158,
+          "exceptions": 0,
+          "fallback": 27
+        },
+        "replication": {
+          "cases": 40,
+          "unsafe": 0,
+          "deadlocks": 6,
+          "goals": 34,
+          "safe_plus_goal": 34,
+          "exceptions": 0,
+          "fallback": 4
+        }
+      },
+      {
+        "condition": "L_CE",
+        "label": "Adapted acceleration-level circulation HOCBF",
+        "protected": {
+          "cases": 211,
+          "unsafe": 6,
+          "deadlocks": 1,
+          "goals": 57,
+          "safe_plus_goal": 57,
+          "exceptions": 0,
+          "fallback": 69
+        },
+        "replication": {
+          "cases": 40,
+          "unsafe": 1,
+          "deadlocks": 0,
+          "goals": 10,
+          "safe_plus_goal": 10,
+          "exceptions": 0,
+          "fallback": 11
+        }
+      }
+    ]
+  },
+  "qualitative_verdict": {
+    "pre_registered_claims": [
+      "The proposed architecture completes every case safely, with an executable certified continuation at every control sample.",
+      "Nominal route tracking completes missions but violates a true constraint in a substantial fraction of cases.",
+      "Independent stopping preserves safety but loses progress, deadlocking in dense cases.",
+      "The equal-responsibility HOCBF partially loses progress.",
+      "The adapted acceleration-level circulation transfer performs poorly on routed second-order tasks."
+    ],
+    "findings": [
+      {
+        "claim": "The proposed architecture completes every case safely, with an executable certified continuation at every control sample.",
+        "replicated": true,
+        "observed": "40/40 safe+goal, 0 unsafe, 0 lost continuation"
+      },
+      {
+        "claim": "Nominal route tracking violates a true constraint in a substantial fraction of cases.",
+        "replicated": true,
+        "observed": "16/40 unsafe"
+      },
+      {
+        "claim": "Independent stopping preserves safety but loses progress, deadlocking in dense cases.",
+        "replicated": true,
+        "observed": "0 unsafe, 17/36 deadlocked, 18 goals"
+      },
+      {
+        "claim": "The equal-responsibility HOCBF partially loses progress.",
+        "replicated": true,
+        "observed": "34/40 goals, 6 deadlocked"
+      },
+      {
+        "claim": "The adapted acceleration-level circulation transfer performs poorly on routed second-order tasks.",
+        "replicated": true,
+        "observed": "10/40 goals"
+      }
+    ],
+    "all_replicated": true
+  }
+}

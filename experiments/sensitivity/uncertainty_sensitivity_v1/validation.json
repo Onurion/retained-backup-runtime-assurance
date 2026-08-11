@@ -1,0 +1,79 @@
+{
+  "protocol": "wp2_uncertainty_sensitivity_v1",
+  "scales": [
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "realisations": [
+    "uniform",
+    "bound_constant",
+    "bound_alternating",
+    "bound_converging"
+  ],
+  "cases": [
+    {
+      "case_id": "u_n2_crossing_75100",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 75100,
+      "noise_seed": 75600,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "u_n2_obstacle_75101",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 75101,
+      "noise_seed": 75601,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "u_n4_intersection_75102",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 75102,
+      "noise_seed": 75602,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "u_n4_obstacle_75103",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 75103,
+      "noise_seed": 75603,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "u_n6_intersection_75104",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 75104,
+      "noise_seed": 75604,
+      "duration_seconds": 60.0
+    },
+    {
+      "case_id": "u_n8_obstacle_75105",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 75105,
+      "noise_seed": 75605,
+      "duration_seconds": 60.0
+    }
+  ],
+  "base_uncertainty": {
+    "position_error_inf_m": 0.005,
+    "velocity_error_inf_mps": 0.01,
+    "process_acceleration_inf_mps2": 0.03,
+    "sample_period_seconds": 0.02
+  },
+  "excluded_and_why": {
+    "observation_delay": "No injection point: the simulator forms the measurement as true state plus a bounded additive sequence, and a d-sample delay is a trajectory-dependent transformation, not an additive sequence.",
+    "command_delay_and_actuator_lag": "No injection point: the applied command is integrated directly; a lag would have to be inserted inside the frozen execution loop.",
+    "disturbance_bound_mismatch": "Refused by construction: multi_uav.py:2988 rejects any declared or injected uncertainty exceeding the certificate bounds, which is the correct behaviour for the certificate but forecloses a bound-mismatch study through the public interface.",
+    "plant_planner_model_mismatch": "Not separable: the same UAVParams object supplies both the simulated plant and the certificate, so the two cannot be given different drag, effectiveness or wind values.",
+    "unblocking_change": "Each of the above needs a new keyword argument inside simulate_multi_uav. That file is frozen because the protected campaign binds its implementation identity to the SHA-256 of src/ma_isrl/*.py. Unblocking requires snapshotting the protected-era package, repointing the protected validators at the snapshot, and then extending the live simulator (requires-author-review)."
+  },
+  "interpretation": "Empirical robustness inside the declared uncertainty set. This is sensitivity under worst-case realisations, not a delay-robustness or mismatch-robustness guarantee."
+}

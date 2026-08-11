@@ -1,0 +1,16 @@
+# Exact runtime and test environment used to produce every artifact in
+# experiments/. Recorded on 2026-08-04 from the declared host.
+#
+#   Python      3.12.4 (CPython)
+#   Platform    Windows-10-10.0.19045-SP0
+#
+# Install with:
+#   python -m pip install -r requirements-lock.txt
+#
+# The pinned versions are the ones actually used. Newer minor versions are very
+# likely to work; exact bitwise reproduction of floating-point results is only
+# claimed for these versions on this platform (see REPRODUCIBILITY.md).
+numpy==1.26.4
+scipy==1.11.4
+matplotlib==3.8.2
+pytest==9.0.3

@@ -1,0 +1,86 @@
+{
+  "status": "frozen_before_development_execution",
+  "frozen_date": "2026-07-27",
+  "scope": "development_only_not_protected",
+  "condition_order": ["B0", "B1", "B2", "P", "L"],
+  "conditions": {
+    "B0": "Frozen LQI, safety disabled",
+    "B1": "Ordinary continuous-time pairwise/obstacle HOCBF-QP with zero empirical margin",
+    "B2": "Robust sampled-data HOCBF-QP with physical-HOCBF-only initial admission",
+    "P": "Full RRS-HOCBF-QP with robust measured-state and augmented rate-box admission",
+    "L": "Goncalves-class acceleration-field CBF-QP: ordinary distance HOCBF plus hard component-speed and acceleration constraints"
+  },
+  "literature_baseline": {
+    "label": "GAF-CBF-class matched baseline",
+    "primary_source": "Goncalves et al., Robotics and Autonomous Systems 172 (2024), 104601",
+    "doi": "10.1016/j.robot.2023.104601",
+    "reproduction_boundary": "Class-level matched implementation, not author-code or exact-parameter reproduction; retains the common plant slew limit for actuator fairness."
+  },
+  "controller": {
+    "sample_period_seconds": 0.02,
+    "deadline_ms": 20.0,
+    "velocity_norm_bound_mps": 5.0,
+    "feasibility_reserve_fraction": 0.5,
+    "feasibility_reserve_cap": 0.4,
+    "empirical_distance_buffer_m": 0.0,
+    "empirical_hocbf_margin": 0.0
+  },
+  "uncertainty_bounds": {
+    "position_error_inf_m": 0.005,
+    "velocity_error_inf_mps": 0.01,
+    "process_acceleration_inf_mps2": 0.03
+  },
+  "noise_seed_offset": 10000000,
+  "durations_seconds": {
+    "mission": 50.0,
+    "uncertainty_boundary": 5.0,
+    "rate_stress": 1.0
+  },
+  "randomized_families": {
+    "two_uav_crossing": {"first_seed": 50000, "count": 8, "mechanism": "mission"},
+    "two_uav_obstacle": {"first_seed": 50100, "count": 8, "mechanism": "mission"},
+    "four_uav_intersection": {"first_seed": 50200, "count": 8, "mechanism": "mission"},
+    "four_uav_obstacle": {"first_seed": 50300, "count": 8, "mechanism": "mission"},
+    "six_uav_intersection": {"first_seed": 50400, "count": 8, "mechanism": "mission", "duration_seconds": 90.0},
+    "six_uav_obstacle": {"first_seed": 50500, "count": 8, "mechanism": "mission", "duration_seconds": 90.0},
+    "eight_uav_intersection": {"first_seed": 50600, "count": 8, "mechanism": "mission", "duration_seconds": 110.0},
+    "eight_uav_obstacle": {"first_seed": 50700, "count": 8, "mechanism": "mission", "duration_seconds": 110.0},
+    "uncertainty_boundary": {"first_seed": 50800, "count": 8, "mechanism": "uncertainty_boundary"},
+    "rate_stress": {"first_seed": 50900, "count": 8, "mechanism": "rate_stress"}
+  },
+  "fixed_cases": [
+    {"name": "two_uav_symmetric", "seed": 51000},
+    {"name": "two_uav_swap", "seed": 51001},
+    {"name": "two_uav_bottleneck", "seed": 51002},
+    {"name": "four_uav_intersection", "seed": 51003},
+    {"name": "four_uav_obstacle", "seed": 51004},
+    {"name": "four_uav_dense_start", "seed": 51005}
+  ],
+  "thresholds": {
+    "barrier_violation_tolerance": -0.000001,
+    "minimum_pointwise_feasibility_margin": -0.000002,
+    "minimum_b1_uncertainty_violation_cases": 1,
+    "minimum_b2_rate_failure_cases": 1,
+    "minimum_proposed_mission_goal_success_fraction": 0.95,
+    "maximum_case_p99_solve_ms": 20.0,
+    "maximum_deadline_miss_fraction": 0.0,
+    "maximum_action_or_slew_ratio": 1.000001
+  },
+  "seed_policy": {
+    "development_first": 50000,
+    "development_last": 54999,
+    "protected_first": 60000,
+    "protected_last": 64999,
+    "protected_access": "forbidden"
+  },
+  "notes": [
+    "Safety is always judged from true states.",
+    "All five conditions receive identical plant, initial state, and disturbance sequences.",
+    "The uncertainty-boundary profile uses fixed worst-direction errors at, but never above, the declared infinity-norm bounds.",
+    "Rate-stress cases include the previous command in the initial augmented state.",
+    "Six- and eight-UAV radial cases use a 1.4 m waypoint ring and serialize opposite-agent exchange pairs at fixed 18-second intervals as the declared empirical liveness layer.",
+    "A proposed-method admission rejection is expected only in the prespecified rate-stress family.",
+    "A negative online certificate or fallback in any admitted proposed-method case is a hard failure.",
+    "Pilot mode is implementation QA only and cannot satisfy or change the frozen development criteria."
+  ]
+}

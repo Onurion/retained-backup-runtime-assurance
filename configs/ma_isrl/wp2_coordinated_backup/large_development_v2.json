@@ -1,0 +1,101 @@
+{
+  "protocol": "wp2_coordinated_backup_large_development_v2",
+  "frozen_date": "2026-07-28",
+  "protected_seeds_accessed": false,
+  "sample_period_seconds": 0.02,
+  "control_deadline_ms": 20.0,
+  "terminal_construction_slack_m": 0.02,
+  "coordinated_terminal_guidance_slack_m": 0.02,
+  "uncertainty": {
+    "position_error_inf_m": 0.005,
+    "velocity_error_inf_mps": 0.01,
+    "process_acceleration_inf_mps2": 0.03
+  },
+  "coordinated_controller": {
+    "mission_prefix_steps": 25,
+    "mission_prefix_seconds": 0.5,
+    "cohort_completion_tolerance_m": 0.03,
+    "maximum_plan_steps": 300
+  },
+  "conditions": [
+    {
+      "id": "D0",
+      "name": "synchronous_one_command_stopping",
+      "finite_horizon_backup_enabled": true,
+      "coordinated_backup_enabled": false
+    },
+    {
+      "id": "P",
+      "name": "coordinated_multi_step_backup_with_finite_progress_guidance",
+      "finite_horizon_backup_enabled": false,
+      "coordinated_backup_enabled": true
+    }
+  ],
+  "randomized_cases": [
+    {
+      "agents": 2,
+      "seed_start": 54600,
+      "seed_end": 54609,
+      "families_by_parity": ["crossing", "terminal_admissible_obstacle"],
+      "duration_seconds": 35.0
+    },
+    {
+      "agents": 4,
+      "seed_start": 54610,
+      "seed_end": 54619,
+      "families_by_parity": ["rrs_intersection", "obstacle"],
+      "duration_seconds": 50.0
+    },
+    {
+      "agents": 6,
+      "seed_start": 54620,
+      "seed_end": 54629,
+      "families_by_parity": ["radial_intersection", "radial_obstacle"],
+      "duration_seconds": 75.0
+    },
+    {
+      "agents": 8,
+      "seed_start": 54630,
+      "seed_end": 54639,
+      "families_by_parity": ["radial_intersection", "radial_obstacle"],
+      "duration_seconds": 100.0
+    }
+  ],
+  "fixed_cases": [
+    {"name": "two_crossing", "agents": 2, "noise_seed": 54700, "duration_seconds": 35.0},
+    {"name": "two_terminal_obstacle", "agents": 2, "noise_seed": 54701, "duration_seconds": 35.0},
+    {"name": "two_symmetric", "agents": 2, "noise_seed": 54702, "duration_seconds": 35.0},
+    {"name": "two_bottleneck", "agents": 2, "noise_seed": 54703, "duration_seconds": 35.0},
+    {"name": "four_intersection", "agents": 4, "noise_seed": 54704, "duration_seconds": 50.0},
+    {"name": "four_obstacle", "agents": 4, "noise_seed": 54705, "duration_seconds": 50.0},
+    {"name": "four_terminal_dense_joint", "agents": 4, "noise_seed": 54706, "duration_seconds": 50.0}
+  ],
+  "proposed_hard_pass_rules": {
+    "true_pairwise_violation_count": 0,
+    "true_obstacle_violation_count": 0,
+    "fallback_count": 0,
+    "deadline_miss_count": 0,
+    "backup_availability_fraction": 1.0,
+    "goal_success_fraction": 1.0,
+    "waypoint_success_fraction": 1.0,
+    "deadlock_count": 0,
+    "maximum_action_limit_ratio": 1.000000000001,
+    "maximum_slew_ratio": 1.000000000001,
+    "maximum_case_p99_control_ms": 20.0,
+    "maximum_plan_build_fraction": 0.25,
+    "minimum_prefix_reuse_fraction": 0.01
+  },
+  "mechanism_rule": {
+    "required": true,
+    "statement": "P passes every hard rule and D0 has at least one matched 6/8-UAV deadlock or goal failure that P repairs"
+  },
+  "stop_rules": [
+    "Stop immediately after any terminal preflight rejection.",
+    "Stop immediately after any P true-state violation, fallback, or deadline miss.",
+    "Stop a team-size block after two P liveness failures.",
+    "Do not replace, remove, or rerun an unfavorable case.",
+    "Do not tune on seeds 54600-54706 after execution begins."
+  ],
+  "retired_seed_ranges": [[54000, 54106], [54200, 54207], [54300, 54303], [54400, 54403], [54500, 54507]],
+  "protected_seed_range": [60000, 64999]
+}

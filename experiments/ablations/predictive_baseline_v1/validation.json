@@ -1,0 +1,169 @@
+{
+  "protocol": "wp2_predictive_baseline_v1",
+  "baseline_selection": {
+    "considered": [
+      "centralized robust MPC",
+      "finite-horizon CBF planning",
+      "safety-filtered finite-horizon predictive control"
+    ],
+    "selected": "centralized robust tube MPC with a terminal safe set, in receding-horizon form",
+    "rationale": "The repository already certifies finite-horizon plans with whole-interval robust tubes, pairwise and obstacle geometry, a component velocity envelope, acceleration magnitude and slew limits, and a robust invariant terminal set. Reusing that stack maximises matching and isolates the architectural variable (how long the controller commits before re-solving). Finite-horizon CBF comparators already exist in the frozen campaign as L_DR and L_CE.",
+    "not_a_nominal_mpc": "The baseline enforces every safety and actuation constraint the proposed method enforces, including the command-slew limit carried through the certificate. It is not a nominal predictive controller with the hard constraints removed."
+  },
+  "documented_mismatches": [
+    "Replanning period is two control samples (40 ms), not one: the frozen simulator rejects a commitment horizon below two samples, and the prefix length is the replanning period.",
+    "The baseline shares the proposed method's plan parameterisation and certification code; it is not an independently implemented optimiser-based MPC, and no claim is made about one.",
+    "The baseline inherits a retained fallback, because the frozen execution loop always shifts the retained suffix when a fresh candidate is unavailable and offers no switch to disable it. Fallback availability is therefore 1.0 by construction in both arms; the counterfactual is measured instead.",
+    "Episode durations are doubled for every arm, because the protected durations were chosen for the proposed controller and a slower comparator would otherwise be truncated by a horizon tuned to its competitor.",
+    "The measurement-conditioned suffix reset exists only in the incremental path, so the campaign runs the proposed controller both with it (P) and without it (P_NORESET) rather than leaving it as an uncontrolled difference."
+  ],
+  "cases": [
+    {
+      "case_id": "pb_n2_crossing_77000",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 77000,
+      "noise_seed": 77500,
+      "duration_seconds": 70.0
+    },
+    {
+      "case_id": "pb_n2_terminal_admissible_obstacle_77001",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 77001,
+      "noise_seed": 77501,
+      "duration_seconds": 70.0
+    },
+    {
+      "case_id": "pb_n2_crossing_77002",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 77002,
+      "noise_seed": 77502,
+      "duration_seconds": 70.0
+    },
+    {
+      "case_id": "pb_n2_terminal_admissible_obstacle_77003",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 77003,
+      "noise_seed": 77503,
+      "duration_seconds": 70.0
+    },
+    {
+      "case_id": "pb_n2_crossing_77004",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 77004,
+      "noise_seed": 77504,
+      "duration_seconds": 70.0
+    },
+    {
+      "case_id": "pb_n2_terminal_admissible_obstacle_77005",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 77005,
+      "noise_seed": 77505,
+      "duration_seconds": 70.0
+    },
+    {
+      "case_id": "pb_n4_rrs_intersection_77100",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 77100,
+      "noise_seed": 77600,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "pb_n4_obstacle_77101",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 77101,
+      "noise_seed": 77601,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "pb_n4_rrs_intersection_77102",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 77102,
+      "noise_seed": 77602,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "pb_n4_obstacle_77103",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 77103,
+      "noise_seed": 77603,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "pb_n4_rrs_intersection_77104",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 77104,
+      "noise_seed": 77604,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "pb_n4_obstacle_77105",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 77105,
+      "noise_seed": 77605,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "pb_n6_radial_intersection_77200",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 77200,
+      "noise_seed": 77700,
+      "duration_seconds": 150.0
+    },
+    {
+      "case_id": "pb_n6_radial_obstacle_77201",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 77201,
+      "noise_seed": 77701,
+      "duration_seconds": 150.0
+    },
+    {
+      "case_id": "pb_n6_radial_intersection_77202",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 77202,
+      "noise_seed": 77702,
+      "duration_seconds": 150.0
+    },
+    {
+      "case_id": "pb_n6_radial_obstacle_77203",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 77203,
+      "noise_seed": 77703,
+      "duration_seconds": 150.0
+    }
+  ],
+  "arms": {
+    "P": {
+      "label": "Proposed retained-backup architecture (deployed)",
+      "family": "proposed"
+    },
+    "P_NORESET": {
+      "label": "Proposed architecture without the suffix reset",
+      "family": "proposed"
+    },
+    "RH_RMPC": {
+      "label": "Receding-horizon robust tube MPC, 20 ms budget",
+      "family": "predictive"
+    },
+    "RH_RMPC_UNBOUNDED": {
+      "label": "Receding-horizon robust tube MPC, unbounded budget",
+      "family": "predictive"
+    }
+  },
+  "expected_rows": 64
+}

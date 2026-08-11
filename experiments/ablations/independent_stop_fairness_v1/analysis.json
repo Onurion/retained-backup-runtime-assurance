@@ -1,0 +1,213 @@
+{
+  "protocol": "wp2_independent_stop_fairness_v1",
+  "tier": "ablations",
+  "status": "complete",
+  "source_summary_sha256": "de7acfd97eed13ee1765db7d326f63f2c848d90e3ee7a52ce5137326b2ee4538",
+  "provenance": {
+    "provenance_version": 1,
+    "tier": "ablations",
+    "campaign": "independent_stop_fairness_v1",
+    "seed_domain": {
+      "tier": "ablations",
+      "scenario_seeds": [
+        77000,
+        77499
+      ],
+      "noise_seeds": [
+        77500,
+        77999
+      ]
+    },
+    "protected": false,
+    "created_utc": "2026-08-04T20:51:09+00:00",
+    "git_commit": "894bcf9c5bdbc697094059f31e93a91df388bdaf",
+    "implementation_sha256": "77f4738bca214e3721f3c78381c328014e60bbb754d8b7f5dc2678e0d7acddeb",
+    "environment": {
+      "python": "3.12.4",
+      "implementation": "CPython",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "machine": "AMD64",
+      "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "numpy": "1.26.4",
+      "scipy": "1.11.4",
+      "matplotlib": "3.8.2"
+    },
+    "notes": "Independent-stopping baseline fairness and reproducibility audit.",
+    "configuration_sha256": "d44755768d12408658ec3af7f2da3d1b71cb6eae08875e512769fb33a58ca7e8"
+  },
+  "diagnosis": {
+    "filter_respects_rate_box": "_dynamic_bounds returns previous +/- rate*T intersected with the magnitude box, and the emergency path projects through project_action against the same previous command.",
+    "executed_commands_respect_rate_box": "Over the surviving prefix of a failing case, zero applied-command steps exceed the rate box and the largest observed step is exactly 1.0000 of the allowance.",
+    "not_compute_starvation": "The failure reproduces identically with an effectively unbounded planning budget, with the same clearance value.",
+    "originating_path": "Neither the terminal-hover path nor the emergency fallback is active at the failure. The observed overshoot is about 2.6 times the single-step allowance, consistent with an action that is rate-feasible with respect to the predicted next command rather than the command being applied now.",
+    "characterisation": "A baseline-construction defect in how the reactive filter is composed with the one-command admission plan, not evidence that slew-feasible independent stopping is impossible. It occurs before execution, so it never produces an unsafe or actuation-infeasible trajectory.",
+    "repair_blocked_because": "The composition lives inside simulate_multi_uav, and src/ma_isrl is frozen because the protected campaign binds its implementation identity to the SHA-256 of that directory."
+  },
+  "slew_failure_message": "candidate command violates the current slew box",
+  "repeats": 3,
+  "arms": {
+    "D0": {
+      "rows": 36,
+      "failure_categories": {
+        "baseline_construction_failure": 5,
+        "conceptual_task_failure": 4,
+        "safety_failure": 0,
+        "actuation_infeasibility": 0,
+        "deadlock": 20,
+        "other_exception": 0,
+        "completed": 7
+      },
+      "baseline_construction_failures": 5,
+      "baseline_construction_failure_rate": 0.1388888888888889,
+      "executed_rows": 31,
+      "safe_plus_goal_among_executed": {
+        "successes": 7,
+        "cases": 31,
+        "proportion": 0.22580645161290322,
+        "ci_lower": 0.09594216834575112,
+        "ci_upper": 0.41096386613867325,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 0,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "deadlocks_among_executed": 20,
+      "unsafe_among_executed": 0,
+      "actuation_infeasible_among_executed": 0,
+      "case_p99_control_ms": {
+        "count": 31,
+        "mean": 16.48596006453097,
+        "median": 17.47391499229707,
+        "p75": 17.516471967392135,
+        "p95": 17.55011251894757,
+        "p99": 17.557584182941355,
+        "max": 17.560654954286292,
+        "min": 10.183415060164387
+      },
+      "reproducibility": {
+        "cases": 12,
+        "cases_reproducible": 2,
+        "cases_varying": 10,
+        "varying_case_ids": [
+          "is_n4_obstacle_77301",
+          "is_n4_obstacle_77303",
+          "is_n4_rrs_intersection_77300",
+          "is_n6_radial_intersection_77310",
+          "is_n6_radial_intersection_77312",
+          "is_n6_radial_obstacle_77313",
+          "is_n8_radial_intersection_77320",
+          "is_n8_radial_intersection_77322",
+          "is_n8_radial_obstacle_77321",
+          "is_n8_radial_obstacle_77323"
+        ],
+        "distinct_outcomes_per_varying_case": {
+          "is_n4_rrs_intersection_77300": 3,
+          "is_n4_obstacle_77301": 2,
+          "is_n4_obstacle_77303": 3,
+          "is_n6_radial_intersection_77310": 3,
+          "is_n6_radial_intersection_77312": 3,
+          "is_n6_radial_obstacle_77313": 3,
+          "is_n8_radial_intersection_77320": 3,
+          "is_n8_radial_obstacle_77321": 3,
+          "is_n8_radial_intersection_77322": 3,
+          "is_n8_radial_obstacle_77323": 3
+        }
+      }
+    },
+    "D0_UNBOUNDED": {
+      "rows": 36,
+      "failure_categories": {
+        "baseline_construction_failure": 6,
+        "conceptual_task_failure": 0,
+        "safety_failure": 0,
+        "actuation_infeasibility": 0,
+        "deadlock": 21,
+        "other_exception": 0,
+        "completed": 9
+      },
+      "baseline_construction_failures": 6,
+      "baseline_construction_failure_rate": 0.16666666666666666,
+      "executed_rows": 30,
+      "safe_plus_goal_among_executed": {
+        "successes": 9,
+        "cases": 30,
+        "proportion": 0.3,
+        "ci_lower": 0.1473451847547011,
+        "ci_upper": 0.4939590414625537,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 0,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "deadlocks_among_executed": 21,
+      "unsafe_among_executed": 0,
+      "actuation_infeasible_among_executed": 0,
+      "case_p99_control_ms": {
+        "count": 30,
+        "mean": 36.22443840840908,
+        "median": 40.868997996149005,
+        "p75": 46.97499253088609,
+        "p95": 49.738661936455145,
+        "p99": 51.64133140824841,
+        "max": 52.33177501300804,
+        "min": 10.88594700209796
+      },
+      "reproducibility": {
+        "cases": 12,
+        "cases_reproducible": 12,
+        "cases_varying": 0,
+        "varying_case_ids": [],
+        "distinct_outcomes_per_varying_case": {}
+      }
+    },
+    "P": {
+      "rows": 36,
+      "failure_categories": {
+        "baseline_construction_failure": 0,
+        "conceptual_task_failure": 0,
+        "safety_failure": 0,
+        "actuation_infeasibility": 0,
+        "deadlock": 0,
+        "other_exception": 0,
+        "completed": 36
+      },
+      "baseline_construction_failures": 0,
+      "baseline_construction_failure_rate": 0.0,
+      "executed_rows": 36,
+      "safe_plus_goal_among_executed": {
+        "successes": 36,
+        "cases": 36,
+        "proportion": 1.0,
+        "ci_lower": 0.902606244085508,
+        "ci_upper": 1.0,
+        "confidence": 0.95,
+        "interval": "exact_clopper_pearson",
+        "experimental_unit": "case",
+        "exposure_control_samples": 0,
+        "exposure_note": "Control samples are reported as exposure only. Consecutive samples within a trajectory are dependent and are not treated as independent Bernoulli trials."
+      },
+      "deadlocks_among_executed": 0,
+      "unsafe_among_executed": 0,
+      "actuation_infeasible_among_executed": 0,
+      "case_p99_control_ms": {
+        "count": 36,
+        "mean": 2.079973142826929,
+        "median": 2.1188440098194397,
+        "p75": 2.2430860095482754,
+        "p95": 2.320572752942101,
+        "p99": 2.3970366977155195,
+        "max": 2.406184985884463,
+        "min": 1.7705000069690868
+      },
+      "reproducibility": {
+        "cases": 12,
+        "cases_reproducible": 12,
+        "cases_varying": 0,
+        "varying_case_ids": [],
+        "distinct_outcomes_per_varying_case": {}
+      }
+    }
+  }
+}

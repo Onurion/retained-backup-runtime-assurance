@@ -1,0 +1,45 @@
+{
+  "recorded_date": "2026-07-29",
+  "timing_host": {
+    "operating_system": "Microsoft Windows 10 Home Single Language",
+    "os_version": "10.0.19045",
+    "os_build": "19045",
+    "architecture": "64-bit",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "physical_cores": 14,
+    "logical_processors": 20,
+    "physical_memory_gib": 31.71,
+    "power_scheme": "Balanced",
+    "power_scheme_guid": "381b4222-f694-41f0-9685-ff5bb260df2e"
+  },
+  "software": {
+    "python_implementation": "CPython",
+    "python_version": "3.12.4",
+    "numpy_version": "1.26.4",
+    "scipy_version": "1.11.4",
+    "pytest_version": "9.0.3",
+    "blas": "OpenBLAS 0.3.23.dev, 64-bit integer interface"
+  },
+  "runtime_contract": {
+    "processes": 1,
+    "parallel_case_execution": false,
+    "omp_num_threads": 1,
+    "openblas_num_threads": 1,
+    "mkl_num_threads": 1,
+    "sample_period_seconds": 0.02,
+    "deadline_ms": 20.0,
+    "timing_includes": "safety filter and online incremental planning work reported by the simulator",
+    "execution_note": "Run on AC power with nonessential foreground applications closed; record any deviation before the first protected rollout."
+  },
+  "checkpoint_runtime_contract": {
+    "status_reader": "read_wp2_protected_status.py",
+    "direct_live_reads_prohibited": true,
+    "cooperative_lock_file": "summary.json.lock",
+    "replace_attempts": 80
+  },
+  "workspace_versioning": {
+    "git_repository_available": false,
+    "version_method": "sha256 over the frozen V3 implementation manifest",
+    "implementation_sha256": "e9614b83b7c36a1a9623466c6d84e38e8f369c3cf01884ccf7dd731910df97cb"
+  }
+}

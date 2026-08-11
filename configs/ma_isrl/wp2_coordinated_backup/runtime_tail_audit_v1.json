@@ -1,0 +1,34 @@
+{
+  "protocol": "wp2_runtime_tail_development_v1",
+  "frozen_date": "2026-07-29",
+  "protected_seeds_accessed": false,
+  "protected_seed_range": [60000, 64999],
+  "development_scenario_seeds": [70200, 70249],
+  "noise_seed_offset": 1000,
+  "case_count": 50,
+  "agents": 4,
+  "family": "obstacle",
+  "duration_seconds": 50.0,
+  "sample_period_seconds": 0.02,
+  "control_deadline_ms": 20.0,
+  "top_timing_samples_per_case": 20,
+  "route_center_clearance_m": 0.25,
+  "uncertainty": {
+    "position_error_inf_m": 0.005,
+    "velocity_error_inf_mps": 0.01,
+    "process_acceleration_inf_mps2": 0.03
+  },
+  "controller": {
+    "mission_prefix_steps": 25,
+    "terminal_guidance_slack_m": 0.02,
+    "handoff_lead_steps": 25,
+    "expansion_quota_per_sample": 16,
+    "measurement_suffix_tube_reset_enabled": true
+  },
+  "rules": [
+    "Execute every fresh case once and retain all outcomes.",
+    "Continue after timing failures to characterize the tail.",
+    "Stop after any safety violation, fallback, or backup-availability failure.",
+    "Do not access or replay any protected seed."
+  ]
+}

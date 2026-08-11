@@ -1,0 +1,11 @@
+{
+  "protocol": "wp2_safety_manuscript_protected_v2",
+  "configuration_sha256": "2a39d87fb7c3ca39d7e8617a8d0de03348b00eba64e3c6e33835a4b8054efdf6",
+  "implementation_sha256": "587ff6a5db65a8731d195fd1b1aca215d9520933cee7d558c4101ad3bdeef55b",
+  "hardware_record_sha256": "ff50fbc7b1f4e6af4549c90470bb5e0f1322897f45951c02d6c0ce82ac67f912",
+  "manifest_sha256": "bb7f8a51cf5f1f578e8c296a7120ff5dc34a3039be58837ac3cf45e6103e6272",
+  "approved": true,
+  "signed_by": "Onur",
+  "signed_at": "2026-07-29T14:21:48+03:00",
+  "declaration": "I approve one-way protected execution without tuning, replacement, deletion, or rerun."
+}

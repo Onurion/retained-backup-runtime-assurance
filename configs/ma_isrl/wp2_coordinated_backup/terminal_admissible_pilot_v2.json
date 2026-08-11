@@ -1,0 +1,45 @@
+{
+  "protocol": "wp2_terminal_admissible_generator_pilot_v2",
+  "frozen_date": "2026-07-28",
+  "protected_seeds_accessed": false,
+  "sample_period_seconds": 0.02,
+  "control_deadline_ms": 20.0,
+  "goal_tolerance_m": 0.05,
+  "terminal_construction_slack_m": 0.02,
+  "coordinated_terminal_guidance_slack_m": 0.02,
+  "uncertainty": {
+    "position_error_inf_m": 0.005,
+    "velocity_error_inf_mps": 0.01,
+    "process_acceleration_inf_mps2": 0.03
+  },
+  "coordinated_controller": {
+    "mission_prefix_steps": 25,
+    "cohort_completion_tolerance_m": 0.03,
+    "maximum_plan_steps": 300
+  },
+  "cases": [
+    {"seed": 54500, "agents": 2, "family": "crossing", "duration_seconds": 35.0},
+    {"seed": 54501, "agents": 2, "family": "terminal_admissible_obstacle", "duration_seconds": 35.0},
+    {"seed": 54502, "agents": 4, "family": "rrs_intersection", "duration_seconds": 50.0},
+    {"seed": 54503, "agents": 4, "family": "obstacle", "duration_seconds": 50.0},
+    {"seed": 54504, "agents": 6, "family": "radial_intersection", "duration_seconds": 75.0},
+    {"seed": 54505, "agents": 6, "family": "radial_obstacle", "duration_seconds": 75.0},
+    {"seed": 54506, "agents": 8, "family": "radial_intersection", "duration_seconds": 100.0},
+    {"seed": 54507, "agents": 8, "family": "radial_obstacle", "duration_seconds": 100.0}
+  ],
+  "hard_pass_rules": {
+    "true_pairwise_violation_count": 0,
+    "true_obstacle_violation_count": 0,
+    "fallback_count": 0,
+    "deadline_miss_count": 0,
+    "backup_availability_fraction": 1.0,
+    "goal_success_fraction": 1.0,
+    "waypoint_success_fraction": 1.0,
+    "deadlock_count": 0,
+    "maximum_action_limit_ratio": 1.000000000001,
+    "maximum_slew_ratio": 1.000000000001,
+    "maximum_case_p99_control_ms": 20.0
+  },
+  "retired_seed_ranges": [[54000, 54106], [54200, 54207], [54300, 54303], [54400, 54403]],
+  "protected_seed_range": [60000, 64999]
+}

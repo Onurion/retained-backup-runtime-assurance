@@ -1,0 +1,39 @@
+{
+  "status": "development_only_not_protected_gate",
+  "seed_first": 0,
+  "seed_count": 50,
+  "randomized_families": [
+    "crossing",
+    "obstacle_routes"
+  ],
+  "fixed_cases": [
+    "symmetric_crossing",
+    "scheduled_bottleneck"
+  ],
+  "randomized_duration_seconds": 30.0,
+  "fixed_duration_seconds": 25.0,
+  "hocbf_robust_margin": 0.01,
+  "uncertainties": {
+    "actual_drag_multiplier": [0.75, 1.30],
+    "control_effectiveness": [0.82, 1.18],
+    "wind_acceleration_mps2": [-0.18, 0.18],
+    "crossing_start_and_goal_distance_m": [1.9, 2.35],
+    "crossing_orientation_rad": [-3.141592653589793, 3.141592653589793],
+    "obstacle_effective_radius_m": [0.66, 0.74]
+  },
+  "criteria": {
+    "minimum_unfiltered_randomized_crossing_failure_fraction": 0.5,
+    "maximum_filtered_violation_cases": 0,
+    "maximum_filtered_fallback_cases": 0,
+    "maximum_filtered_deadlock_cases": 0,
+    "minimum_filtered_goal_success_fraction": 1.0,
+    "minimum_filtered_intervention_case_fraction": 1.0,
+    "maximum_filtered_case_p99_solve_ms": 20.0,
+    "maximum_filtered_deadline_miss_fraction": 0.0
+  },
+  "notes": [
+    "Seeds 0-49 were used during mechanism development; this is not a protected final gate.",
+    "The two-agent coordinator uses one-shot fixed right-of-way yielding and task-aware release.",
+    "Online learning remains disabled."
+  ]
+}

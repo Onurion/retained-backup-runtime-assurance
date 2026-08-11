@@ -1,0 +1,37 @@
+{
+  "status": "development_only_not_frozen_gate",
+  "agent_count": 2,
+  "controller": "independent frozen local LQI",
+  "safety_filter": "centralized hard pairwise and obstacle HOCBF QP",
+  "dt_seconds": 0.02,
+  "duration_seconds": 20.0,
+  "vehicle_radius_m": 0.30,
+  "separation_margin_m": 0.15,
+  "minimum_center_distance_m": 0.75,
+  "acceleration_limit_mps2": 3.0,
+  "acceleration_slew_limit_mps3": 12.0,
+  "hocbf_alpha_1": 2.0,
+  "hocbf_alpha_2": 2.0,
+  "hocbf_robust_margin": 0.01,
+  "qp_deadline_ms": 20.0,
+  "fixed_priority_weights": [1.5, 1.0],
+  "scenarios": [
+    "two_uav_perpendicular_crossing",
+    "two_uav_waypoint_swap",
+    "two_uav_obstacle_lanes"
+  ],
+  "development_checks": [
+    "matched unfiltered crossing violates pairwise separation",
+    "matched unfiltered obstacle lanes violate the obstacle boundary",
+    "filtered cases have zero hard-constraint violations",
+    "filtered cases use no fallback and meet the 20 ms deadline",
+    "both UAVs reach their final goals without deadlock"
+  ],
+  "notes": [
+    "This is a deterministic implementation gate, not the final multi-seed WP2 gate.",
+    "The admissible initial set requires h >= 0 and psi_1 = h_dot + alpha_1 h >= 0 for every hard constraint.",
+    "Fixed right-of-way weights break symmetric yielding without relaxing constraints.",
+    "The two-agent coordinator uses one-shot holding and releases on geometric clearance or priority-task completion.",
+    "Learning is intentionally disabled throughout WP2."
+  ]
+}

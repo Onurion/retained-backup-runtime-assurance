@@ -1,0 +1,83 @@
+{
+  "protocol": "wp2_four_uav_route_contract_pilot_v1",
+  "frozen_date": "2026-07-28",
+  "protected_seeds_accessed": false,
+  "sample_period_seconds": 0.02,
+  "control_deadline_ms": 20.0,
+  "coordinated_terminal_guidance_slack_m": 0.02,
+  "uncertainty": {
+    "position_error_inf_m": 0.005,
+    "velocity_error_inf_mps": 0.01,
+    "process_acceleration_inf_mps2": 0.03
+  },
+  "planner": {
+    "mission_prefix_steps": 25,
+    "handoff_lead_steps": 25,
+    "maximum_plan_steps": 300,
+    "expansion_quota_per_sample": 16,
+    "measurement_suffix_tube_reset_enabled": true
+  },
+  "route_contract": {
+    "waypoints_per_route": 2,
+    "entry_exit_advance_m": 0.5,
+    "cohort_policy": "deterministic_mutual_exchange_pairs"
+  },
+  "cases": [
+    {
+      "seed": 54910,
+      "agents": 4,
+      "family": "obstacle",
+      "duration_seconds": 50.0
+    },
+    {
+      "seed": 54911,
+      "agents": 4,
+      "family": "obstacle",
+      "duration_seconds": 50.0
+    },
+    {
+      "seed": 54912,
+      "agents": 4,
+      "family": "obstacle",
+      "duration_seconds": 50.0
+    },
+    {
+      "seed": 54913,
+      "agents": 4,
+      "family": "obstacle",
+      "duration_seconds": 50.0
+    }
+  ],
+  "hard_pass_rules": {
+    "true_pairwise_violation_count": 0,
+    "true_obstacle_violation_count": 0,
+    "fallback_count": 0,
+    "deadline_miss_count": 0,
+    "backup_availability_fraction": 1.0,
+    "goal_success_fraction": 1.0,
+    "waypoint_success_fraction": 1.0,
+    "deadlock_count": 0,
+    "maximum_action_limit_ratio": 1.000000000001,
+    "maximum_slew_ratio": 1.000000000001,
+    "maximum_case_p99_control_ms": 20.0,
+    "maximum_incremental_expansions_per_sample": 16,
+    "minimum_handoff_count": 1
+  },
+  "retired_seed_ranges": [
+    [54000, 54106],
+    [54200, 54207],
+    [54300, 54303],
+    [54400, 54403],
+    [54500, 54507],
+    [54600, 54706],
+    [54800, 54803],
+    [54900, 54903]
+  ],
+  "protected_seed_range": [60000, 64999],
+  "stop_rules": [
+    "Preflight all four terminal certificates before mission execution.",
+    "Stop immediately after a true-state violation, fallback, deadline miss, backup loss, or route/reset contract failure.",
+    "Do not replace, remove, or rerun an unfavorable case.",
+    "Retire seeds 54910-54913 after first access regardless of outcome."
+  ]
+}

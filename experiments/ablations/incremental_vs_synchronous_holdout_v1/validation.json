@@ -1,0 +1,546 @@
+{
+  "protocol": "wp2_incremental_vs_synchronous_holdout_v1",
+  "cases": [
+    {
+      "case_id": "h_n2_crossing_70000",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 70000,
+      "noise_seed": 70500,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_terminal_admissible_obstacle_70001",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 70001,
+      "noise_seed": 70501,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_crossing_70002",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 70002,
+      "noise_seed": 70502,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_terminal_admissible_obstacle_70003",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 70003,
+      "noise_seed": 70503,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_crossing_70004",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 70004,
+      "noise_seed": 70504,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_terminal_admissible_obstacle_70005",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 70005,
+      "noise_seed": 70505,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_crossing_70006",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 70006,
+      "noise_seed": 70506,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_terminal_admissible_obstacle_70007",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 70007,
+      "noise_seed": 70507,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_crossing_70008",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 70008,
+      "noise_seed": 70508,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_terminal_admissible_obstacle_70009",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 70009,
+      "noise_seed": 70509,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_crossing_70010",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 70010,
+      "noise_seed": 70510,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_terminal_admissible_obstacle_70011",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 70011,
+      "noise_seed": 70511,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_crossing_70012",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 70012,
+      "noise_seed": 70512,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_terminal_admissible_obstacle_70013",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 70013,
+      "noise_seed": 70513,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_crossing_70014",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 70014,
+      "noise_seed": 70514,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_terminal_admissible_obstacle_70015",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 70015,
+      "noise_seed": 70515,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_crossing_70016",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 70016,
+      "noise_seed": 70516,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_terminal_admissible_obstacle_70017",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 70017,
+      "noise_seed": 70517,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_crossing_70018",
+      "agents": 2,
+      "family": "crossing",
+      "scenario_seed": 70018,
+      "noise_seed": 70518,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n2_terminal_admissible_obstacle_70019",
+      "agents": 2,
+      "family": "terminal_admissible_obstacle",
+      "scenario_seed": 70019,
+      "noise_seed": 70519,
+      "duration_seconds": 35.0
+    },
+    {
+      "case_id": "h_n4_rrs_intersection_70100",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 70100,
+      "noise_seed": 70600,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_obstacle_70101",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 70101,
+      "noise_seed": 70601,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_rrs_intersection_70102",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 70102,
+      "noise_seed": 70602,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_obstacle_70103",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 70103,
+      "noise_seed": 70603,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_rrs_intersection_70104",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 70104,
+      "noise_seed": 70604,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_obstacle_70105",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 70105,
+      "noise_seed": 70605,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_rrs_intersection_70106",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 70106,
+      "noise_seed": 70606,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_obstacle_70107",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 70107,
+      "noise_seed": 70607,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_rrs_intersection_70108",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 70108,
+      "noise_seed": 70608,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_obstacle_70109",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 70109,
+      "noise_seed": 70609,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_rrs_intersection_70110",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 70110,
+      "noise_seed": 70610,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_obstacle_70111",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 70111,
+      "noise_seed": 70611,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_rrs_intersection_70112",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 70112,
+      "noise_seed": 70612,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_obstacle_70113",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 70113,
+      "noise_seed": 70613,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_rrs_intersection_70114",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 70114,
+      "noise_seed": 70614,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_obstacle_70115",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 70115,
+      "noise_seed": 70615,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_rrs_intersection_70116",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 70116,
+      "noise_seed": 70616,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_obstacle_70117",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 70117,
+      "noise_seed": 70617,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_rrs_intersection_70118",
+      "agents": 4,
+      "family": "rrs_intersection",
+      "scenario_seed": 70118,
+      "noise_seed": 70618,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n4_obstacle_70119",
+      "agents": 4,
+      "family": "obstacle",
+      "scenario_seed": 70119,
+      "noise_seed": 70619,
+      "duration_seconds": 50.0
+    },
+    {
+      "case_id": "h_n6_radial_intersection_70200",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 70200,
+      "noise_seed": 70700,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "h_n6_radial_obstacle_70201",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 70201,
+      "noise_seed": 70701,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "h_n6_radial_intersection_70202",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 70202,
+      "noise_seed": 70702,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "h_n6_radial_obstacle_70203",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 70203,
+      "noise_seed": 70703,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "h_n6_radial_intersection_70204",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 70204,
+      "noise_seed": 70704,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "h_n6_radial_obstacle_70205",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 70205,
+      "noise_seed": 70705,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "h_n6_radial_intersection_70206",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 70206,
+      "noise_seed": 70706,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "h_n6_radial_obstacle_70207",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 70207,
+      "noise_seed": 70707,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "h_n6_radial_intersection_70208",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 70208,
+      "noise_seed": 70708,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "h_n6_radial_obstacle_70209",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 70209,
+      "noise_seed": 70709,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "h_n6_radial_intersection_70210",
+      "agents": 6,
+      "family": "radial_intersection",
+      "scenario_seed": 70210,
+      "noise_seed": 70710,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "h_n6_radial_obstacle_70211",
+      "agents": 6,
+      "family": "radial_obstacle",
+      "scenario_seed": 70211,
+      "noise_seed": 70711,
+      "duration_seconds": 75.0
+    },
+    {
+      "case_id": "h_n8_radial_intersection_70300",
+      "agents": 8,
+      "family": "radial_intersection",
+      "scenario_seed": 70300,
+      "noise_seed": 70800,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "h_n8_radial_obstacle_70301",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 70301,
+      "noise_seed": 70801,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "h_n8_radial_intersection_70302",
+      "agents": 8,
+      "family": "radial_intersection",
+      "scenario_seed": 70302,
+      "noise_seed": 70802,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "h_n8_radial_obstacle_70303",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 70303,
+      "noise_seed": 70803,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "h_n8_radial_intersection_70304",
+      "agents": 8,
+      "family": "radial_intersection",
+      "scenario_seed": 70304,
+      "noise_seed": 70804,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "h_n8_radial_obstacle_70305",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 70305,
+      "noise_seed": 70805,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "h_n8_radial_intersection_70306",
+      "agents": 8,
+      "family": "radial_intersection",
+      "scenario_seed": 70306,
+      "noise_seed": 70806,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "h_n8_radial_obstacle_70307",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 70307,
+      "noise_seed": 70807,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "h_n8_radial_intersection_70308",
+      "agents": 8,
+      "family": "radial_intersection",
+      "scenario_seed": 70308,
+      "noise_seed": 70808,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "h_n8_radial_obstacle_70309",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 70309,
+      "noise_seed": 70809,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "h_n8_radial_intersection_70310",
+      "agents": 8,
+      "family": "radial_intersection",
+      "scenario_seed": 70310,
+      "noise_seed": 70810,
+      "duration_seconds": 100.0
+    },
+    {
+      "case_id": "h_n8_radial_obstacle_70311",
+      "agents": 8,
+      "family": "radial_obstacle",
+      "scenario_seed": 70311,
+      "noise_seed": 70811,
+      "duration_seconds": 100.0
+    }
+  ],
+  "arms": {
+    "I": {
+      "label": "Incremental (retained, quota-bounded)",
+      "matched": true
+    },
+    "I_UNBOUNDED": {
+      "label": "Incremental, unbounded deadline bookkeeping (identity check)",
+      "matched": true
+    },
+    "S_DEADLINE": {
+      "label": "Synchronous, 20 ms control-period budget",
+      "matched": true
+    },
+    "S_BLOCKING": {
+      "label": "Synchronous, blocking until the plan completes",
+      "matched": true
+    },
+    "P_REFERENCE": {
+      "label": "Deployed proposed controller (incremental + suffix reset)",
+      "matched": false
+    }
+  },
+  "matched_arms": [
+    "I",
+    "I_UNBOUNDED",
+    "S_BLOCKING",
+    "S_DEADLINE"
+  ],
+  "expected_rows": 320
+}
